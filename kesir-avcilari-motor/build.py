@@ -281,17 +281,18 @@ def notice_board(x, y, w, h, lines):
         o += T(px+pw/2, yy, t, fs, col, 800, fam=DISP if fs >= 24 else FONT)
     return o
 
-def classroom(w, h, board=None, fy=None):
-    """Sınıf: duvar, yeşil tahta (isteğe bağlı yazı), pencere."""
+def classroom(w, h, board=None, fy=None, box=None, window=True, bfs=26):
+    """Sınıf: duvar, yeşil tahta (isteğe bağlı yazı), pencere. box = (x, y, w, h) tahtanın yeri."""
     fy = fy or h - 40
     o = f'<rect width="{w}" height="{h}" fill="#F4EBDD"></rect>'
     o += f'<rect y="{fy}" width="{w}" height="{h-fy}" fill="#C9A77E" {S}></rect>'
-    bx, by, bw, bh = w*0.2, 30, w*0.6, min(170, fy*0.5)
+    bx, by, bw, bh = box or (w*0.2, 30, w*0.6, min(170, fy*0.5))
     o += f'<rect x="{bx-8}" y="{by-8}" width="{bw+16}" height="{bh+16}" rx="4" fill="#8A5A34" {S}></rect><rect x="{bx}" y="{by}" width="{bw}" height="{bh}" fill="#2F5D50" {S}></rect>'
     if board:
         for i, t in enumerate(board):
-            o += T(bx+bw/2, by+38+i*34, t, 26, "#FFFFFF", 800, fam=DISP)
-    o += f'<rect x="{w-110}" y="40" width="80" height="110" fill="#BFE3F5" {S}></rect><path d="M{w-70} 40 V150 M{w-110} 95 H{w-30}" stroke="{INK}" stroke-width="2"></path>'
+            o += T(bx+bw/2, (by+38+i*34) if bfs == 26 else round(by+bfs*1.45+i*bfs*1.3, 1), t, bfs, "#FFFFFF", 800, fam=DISP)
+    if window:
+        o += f'<rect x="{w-110}" y="40" width="80" height="110" fill="#BFE3F5" {S}></rect><path d="M{w-70} 40 V150 M{w-110} 95 H{w-30}" stroke="{INK}" stroke-width="2"></path>'
     return o
 
 def home_room(w, h, ty):
@@ -414,4 +415,140 @@ def open_book(cx, cy, w, h, left_lines=(), right_lines=()):
                 o += f'<path d="M{cx+side*14} {yy} H{cx+side*(w/2-14)}" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"></path>'
             else:
                 o += T(cx+side*w/4, yy+5, ln[0], 14, ln[1], 900)
+    return o
+
+
+# =====================================================================
+# 5. sınıf · Tema 1 · Bölüm 2 için eklenenler
+# =====================================================================
+def paper(x, y, w, h, lines, fs=18, rot=0, lined=True, fill="#FFFFFF", pad=16, lh=1.55):
+    """Kâğıt/defter sayfası. lines = [(metin, renk, kalın_mı)] ya da düz metin; sola yaslı."""
+    tr = f'transform="rotate({rot} {x+w/2} {y+h/2})"' if rot else ''
+    o = f'<g {tr}><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{fill}" {S}></rect>'
+    if lined:
+        o += ''.join(f'<path d="M{x+6} {yy} H{x+w-6}" stroke="#DBEAFE" stroke-width="1.5"></path>' for yy in range(int(y+fs*lh+pad), int(y+h-4), int(fs*lh)))
+        o += f'<path d="M{x+pad*0.7} {y+3} V{y+h-3}" stroke="#FCA5A5" stroke-width="1.5"></path>'
+    yy = y + pad + fs
+    for ln in lines:
+        if isinstance(ln, str):
+            ln = (ln, INK, False)
+        t, col, bold = (list(ln) + [False])[:3]
+        o += T(x+pad*1.3, yy, t, fs, col, 900 if bold else 700, anchor="start")
+        yy += fs * lh
+    return o + '</g>'
+
+def two_cols(x, y, w, h, left, right, fs=17, lt="VERİLENLER", rt="İSTENEN"):
+    """Defterde iki sütun: verilenler | istenen."""
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="#FFFFFF" {S}></rect>'
+    o += f'<path d="M{x+w*0.58} {y+8} V{y+h-8} M{x+8} {y+40} H{x+w-8}" stroke="{INK}" stroke-width="2"></path>'
+    o += T(x+w*0.29, y+28, lt, 15, INDIGO, 900) + T(x+w*0.79, y+28, rt, 15, ORANGE, 900)
+    for i, t in enumerate(left):
+        o += T(x+14, y+66+i*fs*1.6, t, fs, INK, 800, anchor="start")
+    for i, t in enumerate(right):
+        o += T(x+w*0.58+12, y+66+i*fs*1.6, t, fs, ORANGE, 900, anchor="start")
+    return o
+
+def person(x, y, s=1, col=ORANGE):
+    """Koltuk şeması için küçük insan simgesi (baş + gövde)."""
+    return (f'<circle cx="{x}" cy="{y-5*s}" r="{4*s}" fill="{col}" stroke="{INK}" stroke-width="1.2"></circle>'
+            f'<path d="M{x-6*s} {y+7*s} Q{x-6*s} {y} {x} {y} Q{x+6*s} {y} {x+6*s} {y+7*s} Z" fill="{col}" stroke="{INK}" stroke-width="1.2"></path>')
+
+def seat_block(x, y, filled=16, cell=22, cols=4, rows=4, label=None, col=ORANGE):
+    """Minibüs koltuk şeması: 4 x 4 = 16 koltuk, ilk 'filled' tanesi dolu."""
+    w, h = cols*cell + 16, rows*cell + 30
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="#FEF9C3" {S}></rect>'
+    o += f'<rect x="{x+w-22}" y="{y+5}" width="14" height="12" rx="3" fill="#BFDBFE" stroke="{INK}" stroke-width="1.4"></rect>'
+    for k in range(cols*rows):
+        cx, cy = x + 8 + (k % cols)*cell, y + 22 + (k // cols)*cell
+        o += f'<rect x="{cx+2}" y="{cy+2}" width="{cell-4}" height="{cell-4}" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"></rect>'
+        if k < filled:
+            o += person(cx+cell/2, cy+cell/2+1, cell/22, col)
+    if label:
+        o += T(x+w/2, y+h+20, label, 15, INK, 900)
+    return o
+
+def division(x, y, a, b, q, r, fs=30, hi_r=True):
+    """Bölme işlemi (Türkçe yazılış): sol üstte bölünen, sağda bölen, altında bölüm; solda çıkarma ve kalan."""
+    cw = fs*0.62
+    o = T(x, y, str(a), fs, INK, 900, anchor="end")
+    o += f'<path d="M{x+10} {y-fs} V{y+fs*1.9} M{x+10} {y+10} H{x+10+cw*max(len(str(b)),len(str(q)))+22}" stroke="{INK}" stroke-width="2.6"></path>'
+    o += T(x+20, y, str(b), fs, INK, 900, anchor="start") + T(x+20, y+fs+14, str(q), fs, INDIGO, 900, anchor="start")
+    o += T(x, y+fs+10, f"−{b*q}", fs, INK, 800, anchor="end")
+    o += f'<path d="M{x-cw*len(str(a))-14} {y+fs+20} H{x}" stroke="{INK}" stroke-width="2"></path>'
+    o += T(x, y+2*fs+24, str(r), fs, ORANGE if hi_r else INK, 900, anchor="end")
+    if hi_r:
+        o += f'<circle cx="{x-cw*len(str(r))/2}" cy="{y+2*fs+24-fs*0.35}" r="{fs*0.62}" fill="none" stroke="{ORANGE}" stroke-width="2.6"></circle>'
+    return o
+
+def minibus(x, y, s=1.0, col="#FACC15", label=None):
+    """Minibüs (yandan); (x, y) sol üst."""
+    w, h = 190*s, 92*s
+    o = f'<path d="M{x} {y+h-18*s} V{y+14*s} Q{x} {y} {x+14*s} {y} H{x+w-34*s} Q{x+w-10*s} {y} {x+w} {y+34*s} V{y+h-18*s} Z" fill="{col}" {S}></path>'
+    for i in range(4):
+        o += f'<rect x="{x+12*s+i*36*s}" y="{y+12*s}" width="{28*s}" height="{26*s}" rx="{4*s}" fill="#BFDBFE" stroke="{INK}" stroke-width="1.6"></rect>'
+    o += f'<path d="M{x+w-30*s} {y+12*s} L{x+w-12*s} {y+12*s} L{x+w-4*s} {y+38*s} L{x+w-30*s} {y+38*s} Z" fill="#BFDBFE" stroke="{INK}" stroke-width="1.6"></path>'
+    o += f'<rect x="{x}" y="{y+h-30*s}" width="{w}" height="{12*s}" fill="#FFFFFF" opacity=".55"></rect>'
+    for wx in (x+38*s, x+w-40*s):
+        o += f'<circle cx="{wx}" cy="{y+h-16*s}" r="{15*s}" fill="#334155" {S}></circle><circle cx="{wx}" cy="{y+h-16*s}" r="{6*s}" fill="#CBD5E1"></circle>'
+    if label:
+        o += f'<circle cx="{x+w*0.45}" cy="{y+h*0.62}" r="{16*s}" fill="#FFFFFF" {S}></circle>' + T(x+w*0.45, y+h*0.62+6*s, label, 17*s, INK, 900)
+    return o
+
+def school_front(w, h, gy):
+    """Okul önü: gökyüzü, okul binası, kaldırım."""
+    o = sky(w, h)
+    o += f'<rect x="{w*0.05}" y="{gy-260}" width="{w*0.9}" height="260" fill="#FDE6C8" {S}></rect>'
+    o += f'<rect x="{w*0.5-90}" y="{gy-250}" width="180" height="34" rx="6" fill="{INDIGO}" {S}></rect>' + T(w*0.5, gy-226, "ORTAOKULU", 20, "#FFFFFF", 800, fam=DISP)
+    for i in range(int(w*0.9//90)):
+        o += f'<rect x="{w*0.05+20+i*90}" y="{gy-200}" width="54" height="50" fill="#BFD7F0" {S}></rect>'
+    o += f'<rect y="{gy}" width="{w}" height="{h-gy}" fill="#CBD5E1" {S}></rect><path d="M0 {gy+18} H{w}" stroke="#94A3B8" stroke-width="2"></path>'
+    return o
+
+def water_crate(x, y, n=12, s=1.0):
+    """12'lik su kolisi (üstten görünüş), (x, y) sol üst."""
+    cols, rows, c = 4, 3, 24*s
+    o = f'<rect x="{x}" y="{y}" width="{cols*c+10*s}" height="{rows*c+10*s}" rx="4" fill="#E0F2FE" {S}></rect>'
+    for k in range(min(n, cols*rows)):
+        cx, cy = x + 5*s + (k % cols)*c + c/2, y + 5*s + (k // cols)*c + c/2
+        o += f'<circle cx="{cx}" cy="{cy}" r="{9*s}" fill="#7DD3FC" stroke="{INK}" stroke-width="1.3"></circle><circle cx="{cx}" cy="{cy}" r="{4*s}" fill="#0284C7"></circle>'
+    return o
+
+def pogaca_tray(x, y, n=12, s=1.0):
+    """12 yerlik poğaça tepsisi; n tane poğaça."""
+    cols, rows, c = 4, 3, 26*s
+    o = f'<rect x="{x}" y="{y}" width="{cols*c+12*s}" height="{rows*c+12*s}" rx="6" fill="#CBD5E1" {S}></rect>'
+    for k in range(cols*rows):
+        cx, cy = x + 6*s + (k % cols)*c + c/2, y + 6*s + (k // cols)*c + c/2
+        if k < n:
+            o += f'<ellipse cx="{cx}" cy="{cy}" rx="{10*s}" ry="{8*s}" fill="#E9B95C" stroke="{INK}" stroke-width="1.3"></ellipse><path d="M{cx-5*s} {cy-2*s} Q{cx} {cy-6*s} {cx+5*s} {cy-2*s}" stroke="#B97A2E" stroke-width="1.4" fill="none"></path>'
+        else:
+            o += f'<ellipse cx="{cx}" cy="{cy}" rx="{10*s}" ry="{8*s}" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3"></ellipse>'
+    return o
+
+def cinema_rows(x, y, rows, per_row, n, cw=40, rh=34, lab="#475569"):
+    """Sinema koltukları: her sırada per_row koltuk, ilk n tanesi dolu."""
+    o = ''
+    for r in range(rows):
+        o += T(x-10, y+r*rh+rh*0.62, f"{r+1}. sıra", 14, lab, 900, anchor="end")
+        for c in range(per_row):
+            k = r*per_row + c
+            cx, cy = x + c*cw, y + r*rh
+            o += f'<path d="M{cx+3} {cy+rh-6} V{cy+8} Q{cx+3} {cy+3} {cx+8} {cy+3} H{cx+cw-8} Q{cx+cw-3} {cy+3} {cx+cw-3} {cy+8} V{cy+rh-6} Z" fill="{"#C7D2FE" if k < n else "#FFFFFF"}" stroke="{INK}" stroke-width="1.5"></path>'
+            if k < n:
+                o += person(cx+cw/2, cy+rh/2+2, 1.0, ORANGE if k == n-1 and n % per_row else INDIGO)
+    return o
+
+
+def col_add(xr, y, nums, result, fs=24, op="+", gap=1.35):
+    """Alt alta işlem: sayılar sağa yaslı, son satırın solunda işlem işareti, çizgi, sonuç turuncu.
+    xr = sağ kenar, y = ilk satırın taban çizgisi."""
+    o = ''
+    lh = fs * gap
+    width = max(len(n) for n in nums + [result]) * fs * 0.62
+    for i, n in enumerate(nums):
+        o += T(xr, y + i*lh, n, fs, INK, 900, anchor="end", extra='font-variant-numeric="tabular-nums"')
+    o += T(xr - width - fs*0.5, y + (len(nums)-1)*lh, op, fs, INK, 900, anchor="end")
+    ly = y + (len(nums)-1)*lh + fs*0.42
+    o += f'<path d="M{xr - width - fs*0.9} {ly} H{xr+4}" stroke="{INK}" stroke-width="2.4"></path>'
+    o += T(xr, y + len(nums)*lh + fs*0.15, result, fs, ORANGE, 900, anchor="end", extra='font-variant-numeric="tabular-nums"')
     return o

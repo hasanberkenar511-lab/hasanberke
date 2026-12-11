@@ -1,0 +1,193 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T16:27:54Z"
+ },
+ "title": "5. Sınıf · Tema 1 – Sayılar ve Nicelikler (1)",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 1 · Bilim şenliği yaklaşıyor"
+  },
+  "Sayfa2.dc.html": {
+   "x": 980,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 2 · Ansiklopedideki sayılar"
+  },
+  "Sayfa3.dc.html": {
+   "x": 1960,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 3 · Bölük tablosu"
+  },
+  "Sayfa4.dc.html": {
+   "x": 2940,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 4 · Neptün nereye kaçtı?"
+  },
+  "Sayfa5.dc.html": {
+   "x": 3920,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 5 · Okurken kaybolan sıfırlar"
+  },
+  "Sayfa6.dc.html": {
+   "x": 4900,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 6 · Bölük avı"
+  },
+  "Sayfa7.dc.html": {
+   "x": 5880,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 7 · Kuralı bulduk"
+  },
+  "Sayfa8.dc.html": {
+   "x": 6860,
+   "y": 0,
+   "w": 900,
+   "h": 1272,
+   "title": "B1 · Sayfa 8 · Sıra sende"
+  },
+  "B2Sayfa1.dc.html": {
+   "x": 0,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 1 · Bilim müzesine gidiyoruz"
+  },
+  "B2Sayfa2.dc.html": {
+   "x": 980,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 2 · Verilenler ve istenen"
+  },
+  "B2Sayfa3.dc.html": {
+   "x": 1960,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 3 · Tahmin ve şema"
+  },
+  "B2Sayfa4.dc.html": {
+   "x": 2940,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 4 · Kalan 1 kişi"
+  },
+  "B2Sayfa5.dc.html": {
+   "x": 3920,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 5 · Masraf ve kısa yol"
+  },
+  "B2Sayfa6.dc.html": {
+   "x": 4900,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 6 · Bütçe yetiyor mu?"
+  },
+  "B2Sayfa7.dc.html": {
+   "x": 5880,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 7 · Kalanı yorumlamak"
+  },
+  "B2Sayfa8.dc.html": {
+   "x": 6860,
+   "y": 2560,
+   "w": 900,
+   "h": 1272,
+   "title": "B2 · Sayfa 8 · Sıra sende"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Sayfa2.dc.html",
+  "Sayfa3.dc.html",
+  "Sayfa4.dc.html",
+  "Sayfa5.dc.html",
+  "Sayfa6.dc.html",
+  "Sayfa7.dc.html",
+  "Sayfa8.dc.html",
+  "B2Sayfa1.dc.html",
+  "B2Sayfa2.dc.html",
+  "B2Sayfa3.dc.html",
+  "B2Sayfa4.dc.html",
+  "B2Sayfa5.dc.html",
+  "B2Sayfa6.dc.html",
+  "B2Sayfa7.dc.html",
+  "B2Sayfa8.dc.html"
+ ],
+ "notes": {
+  "baslik": {
+   "x": 0,
+   "y": -300,
+   "text": "Bölüm 1 · Dev Sayılar Standı · MAT.5.1.1 · 32 kare",
+   "kind": "title1",
+   "maxW": 7740
+  },
+  "ogretmen": {
+   "x": 0,
+   "y": 1400,
+   "w": 680,
+   "fill": "orange",
+   "size": "m",
+   "text": "ÖĞRETMEN NOTU · BÖLÜM 1\n\nÖğrenme çıktısı (TYMM): MAT.5.1.1 – Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme.\n\nSüreç bileşenleri: a) sayfa 1–2 ve 6 · b) sayfa 3 · c) sayfa 4–5 · ç) sayfa 6–8.\n\nBağlam: 5-B'nin bilim şenliği standı. Gezegen uzaklıkları, sinir hücresi sayısı, hesap makinesiyle üretilen sayılar.\n\nTemsil: bölük tablosu (birler, binler, milyonlar, milyarlar; her bölükte Y-O-B).\n\nYanılgı: Deniz 'dört milyar beş yüz milyon'u 4 500 000 yazar, boş bölüğü atlar. Kartlar karşılaştırılınca Neptün Güneş'ten yakın çıkar; bölük tablosu yanılgıyı çözer.\n\nGenelleme (27. kare): Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.\n\nNot: Ay, Güneş ve Neptün uzaklıkları ortalama değerlerdir; sinir hücresi sayısı bir tahmindir. Kütüphane afişindeki hedef kurgusaldır. 32. kare çıkış etkinliğidir."
+  },
+  "sorular": {
+   "x": 760,
+   "y": 1400,
+   "w": 600,
+   "fill": "teal",
+   "size": "m",
+   "text": "TARTIŞMA SORULARI · BÖLÜM 1\n\n1. Deniz'in 4 500 000 yazmasının nedeni neydi? Yanılgıyı ilk hangi ipucu ortaya çıkardı?\n2. 7 000 000 012 sayısını okurken neden 'milyon' ve 'bin' sözcüklerini söylemeyiz? Yazarken neden sıfırları yazarız?\n3. Dört bölüklü bir sayı en az kaç, en çok kaç basamaklıdır?\n4. On iki basamaklı en büyük ve en küçük sayıyı yazıp okuyun."
+  },
+  "baslik2": {
+   "x": 0,
+   "y": 2260,
+   "text": "Bölüm 2 · Gezi Planlama Ekibi · MAT.5.1.2 · 32 kare",
+   "kind": "title1",
+   "maxW": 7740
+  },
+  "ogretmen2": {
+   "x": 0,
+   "y": 3960,
+   "w": 680,
+   "fill": "orange",
+   "size": "m",
+   "text": "ÖĞRETMEN NOTU · BÖLÜM 2\n\nÖğrenme çıktısı (TYMM): MAT.5.1.2 – Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme.\n\nSüreç bileşenleri: a–b sayfa 1–2 · c, ç, d sayfa 3 · e, f sayfa 4 · e, g sayfa 5 · f sayfa 6 · ğ, h sayfa 7–8.\n\nBağlam: 5-B'nin bilim müzesi gezisi (33 kişi, 16 kişilik minibüsler).\n\nYanılgı: Elif 33 ÷ 16 = 2, kalan 1 bulup '2 minibüs yeter' der; koltuk şeması 1 kişinin dışarıda kaldığını gösterir.\n\nGenelleme (27. kare): Kalanı sorunun ne istediğine göre yorumlarız.\n\nFiyatlar 2026 gerçek fiyatlarıdır (minibüs 14 000 TL, öğrenci grup bileti 160 TL, yetişkin 450 TL, tabldot 245 TL, su 15 TL). Öğrenci sayısı ve 50 000 TL bütçe kurgusaldır."
+  },
+  "sorular2": {
+   "x": 760,
+   "y": 3960,
+   "w": 600,
+   "fill": "teal",
+   "size": "m",
+   "text": "TARTIŞMA SORULARI · BÖLÜM 2\n\n1. Elif neden '2 minibüs yeter' dedi? Hatasını ne gösterdi?\n2. Su kolisinde kalanı bir koli daha diye, poğaça tepsisinde ise saymadan yorumladık. Neden?\n3. 14 000 × 3 işlemini zihinden nasıl kolayca yaparsınız?\n4. Bütçe yemeğe yetmeyince ekip ne yaptı? Siz başka hangi çözümü önerirdiniz?"
+  }
+ },
+ "designSystems": []
+}

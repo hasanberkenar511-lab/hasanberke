@@ -11,6 +11,7 @@ TYMM matematik çizgi roman serisinin (1–7. sınıf) karakterlerini ve sayfala
 | `build.py` | Sayfa ve kare altyapısı: mekânlar (bahçe, mutfak, kermes, defter), nesneler (tepsi, kurdele, sayı doğrusu, kurabiye, sürahi), konuşma balonları ve kuyrukları, anlatıcı kutusu, kavram notu bandı, sayfa şablonu. |
 | `pages.py` | Örnek bölümün 4 sayfası ve 16 karesi. Yeni bölümler bu dosya örnek alınarak yazılır. |
 | `bolum_5_1_1.py` | 5. sınıf Tema 1, Bölüm 1: **Dev Sayılar Standı** (MAT.5.1.1), 32 kare / 8 sayfa. Çıktısı `cikti/tuval/5-1-1-dev-sayilar/`. |
+| `bolum_5_1_2.py` | 5. sınıf Tema 1, Bölüm 2: **Gezi Planlama Ekibi** (MAT.5.1.2), 32 kare / 8 sayfa. Çıktısı `cikti/tuval/5-1-2-gezi-planlama/`. Temanın ortak tuval dizini: `cikti/tuval/5-tema1-canvas.json`. |
 | `preview.py` | Sayfaları tarayıcıda açar, balon yüksekliklerini ölçüp `heights.json`'a yazar ve önizleme görsellerini (`cikti/onizleme`) üretir. |
 | `pdf.py` | 4 sayfayı 17 × 24 cm boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
 | `plan_calc.py` | Seri planındaki bölüm, kare ve sayfa hesapları. |
@@ -40,7 +41,7 @@ python preview.py 5-1-1-dev-sayilar
 python pdf.py 5-1-1-dev-sayilar "5-1-1 Dev Sayilar Standi"
 ```
 
-`build.py`'deki `page()` artık kitap başlığı, öğrenme çıktısı kodu ve alt bilgi alır (`series`, `code`, `footer`, `grade`). 5. sınıf Tema 1 için eklenen mekânlar: `corridor`, `classroom`, `home_room`, `gym_stand` + `stand_front`; nesneler: `btable` (bölük tablosu), `ncard` (sayı kartı), `calculator`, `book`, `open_book`, `planet`, `notice_board`.
+`build.py`'deki `page()` artık kitap başlığı, öğrenme çıktısı kodu ve alt bilgi alır (`series`, `code`, `footer`, `grade`). 5. sınıf Tema 1 için eklenen mekânlar: `corridor`, `classroom`, `home_room`, `gym_stand` + `stand_front`; nesneler: `btable` (bölük tablosu), `ncard` (sayı kartı), `calculator`, `book`, `open_book`, `planet`, `notice_board`. Bölüm 2 için: `school_front`, `minibus`, `seat_block` (koltuk şeması), `division` (bölme işlemi), `col_add` (alt alta işlem), `paper`, `two_cols` (verilenler/istenen), `water_crate`, `pogaca_tray`, `cinema_rows`, `person`.
 
 Chrome başka bir yerdeyse: `CHROME_PATH=/yol/chrome python preview.py`
 
