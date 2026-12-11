@@ -199,7 +199,8 @@ def who(c):
 DEFS = f'''<pattern id="tiles" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#FFF8EE"></rect><path d="M0 0.5 H22 M0.5 0 V22" stroke="#E8D3B5" stroke-width="1.5"></path></pattern>
 {char_symbols()}'''
 
-def page(fname, title, chapter, pnum, panels_html, extra_top=""):
+def page(fname, title, chapter, pnum, panels_html, extra_top="",
+         series="KERMESTEKİ KESİRLER", code="MAT.5.1.3", footer="Kesirleri farklı biçimlerde temsil etme", grade=5):
     return f'''<!doctype html>
 <html lang="tr">
 <head>
@@ -230,15 +231,15 @@ a{{color:{INDIGO}}}a:hover{{color:{INDIGO_D}}}
 <div style="width: 900px; height: 1272px; position: relative; overflow: hidden; background: #FFFDF8; font-family: Nunito, sans-serif; color: {INK}">
 <svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>{DEFS}</defs></svg>
 <div style="position: absolute; left: 40px; right: 40px; top: 10px; height: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 15px">
-<span style="font-weight: 900; letter-spacing: 2px; color: {INDIGO}">KERMESTEKİ KESİRLER</span>
+<span style="font-weight: 900; letter-spacing: 2px; color: {INDIGO}">{series}</span>
 <span style="font-weight: 700; color: #475569">{chapter}</span>
 </div>
 {extra_top}
 {panels_html}
 <div style="position: absolute; left: 40px; right: 40px; bottom: 12px; height: 28px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 700; color: #475569">
-<span>TYMM · Matematik 5 · MAT.5.1.3</span>
+<span>TYMM · Matematik {grade} · {code}</span>
 <span style="width: 28px; height: 28px; border-radius: 50%; background: {INK}; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 13px">{pnum}</span>
-<span>Kesirleri farklı biçimlerde temsil etme</span>
+<span>{footer}</span>
 </div>
 </div>
 </x-dc>
@@ -252,3 +253,165 @@ return {{}};
 </body>
 </html>
 '''
+
+# =====================================================================
+# 5. sınıf · Tema 1 için eklenen mekânlar ve nesneler
+# =====================================================================
+def bunting(w, y0=0, step=52):
+    n = int(w // step) + 1
+    o = ''.join(f'<path d="M{i*step} {y0} L{i*step+step} {y0} L{i*step+step} {y0+40} Q{i*step+step*0.75} {y0+54} {i*step+step/2} {y0+40} Q{i*step+step/4} {y0+54} {i*step} {y0+40} Z" fill="{ORANGE if i%2==0 else "#FFF7ED"}" {S}></path>' for i in range(n))
+    return o
+
+def corridor(w, h, fy):
+    """Okul koridoru: duvar, lambri, zemin. fy = zemin çizgisi."""
+    o = f'<rect width="{w}" height="{h}" fill="#E6EDF7"></rect>'
+    o += f'<rect y="{fy-90}" width="{w}" height="90" fill="#C7D2FE" {S}></rect><path d="M0 {fy-96} H{w}" stroke="{INK}" stroke-width="2"></path>'
+    o += f'<rect y="{fy}" width="{w}" height="{h-fy}" fill="#D6C3A5" {S}></rect>'
+    o += ''.join(f'<path d="M{x} {fy} L{x-60} {h}" stroke="#BFA888" stroke-width="2"></path>' for x in range(80, int(w)+80, 140))
+    return o
+
+def notice_board(x, y, w, h, lines):
+    """Mantar pano + üstünde afiş. lines = [(metin, boyut, renk)]"""
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="#9A6238" {S}></rect><rect x="{x+10}" y="{y+10}" width="{w-20}" height="{h-20}" fill="#D9A066" {S}></rect>'
+    px, py, pw, ph = x+w*0.16, y+20, w*0.68, h-40
+    o += f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" fill="#FFFFFF" {S}></rect><circle cx="{px+pw/2}" cy="{py+6}" r="5" fill="#DC2626" {S}></circle>'
+    yy = py + 14
+    for t, fs, col in lines:
+        yy += fs * 1.15
+        o += T(px+pw/2, yy, t, fs, col, 800, fam=DISP if fs >= 24 else FONT)
+    return o
+
+def classroom(w, h, board=None, fy=None):
+    """Sınıf: duvar, yeşil tahta (isteğe bağlı yazı), pencere."""
+    fy = fy or h - 40
+    o = f'<rect width="{w}" height="{h}" fill="#F4EBDD"></rect>'
+    o += f'<rect y="{fy}" width="{w}" height="{h-fy}" fill="#C9A77E" {S}></rect>'
+    bx, by, bw, bh = w*0.2, 30, w*0.6, min(170, fy*0.5)
+    o += f'<rect x="{bx-8}" y="{by-8}" width="{bw+16}" height="{bh+16}" rx="4" fill="#8A5A34" {S}></rect><rect x="{bx}" y="{by}" width="{bw}" height="{bh}" fill="#2F5D50" {S}></rect>'
+    if board:
+        for i, t in enumerate(board):
+            o += T(bx+bw/2, by+38+i*34, t, 26, "#FFFFFF", 800, fam=DISP)
+    o += f'<rect x="{w-110}" y="40" width="80" height="110" fill="#BFE3F5" {S}></rect><path d="M{w-70} 40 V150 M{w-110} 95 H{w-30}" stroke="{INK}" stroke-width="2"></path>'
+    return o
+
+def home_room(w, h, ty):
+    """Nene'nin oturma odası: desenli duvar, kitaplık, lamba; ty = masa üstü."""
+    o = f'<rect width="{w}" height="{h}" fill="#FBEBD3"></rect>'
+    o += ''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="#E9C9A0"></circle>' for x in range(20, int(w), 44) for y in range(24, int(ty), 44))
+    sx = w - 150
+    o += f'<rect x="{sx}" y="30" width="120" height="{ty-30}" fill="#8A5A34" {S}></rect>'
+    cols = ["#DC2626", INDIGO, "#FACC15", "#0F766E", ORANGE]
+    for r in range(int((ty-50)//70)):
+        yy = 40 + r*70
+        o += f'<rect x="{sx+8}" y="{yy}" width="104" height="60" fill="#F7EFE2" {S}></rect>'
+        xx = sx + 12
+        for k in range(6):
+            bw_ = 12 + (k*5 % 4); bh_ = 44 - (k*7 % 10)
+            o += f'<rect x="{xx}" y="{yy+60-bh_}" width="{bw_}" height="{bh_}" fill="{cols[(k+r)%5]}" stroke="{INK}" stroke-width="1.5"></rect>'
+            xx += bw_ + 2
+    o += f'<path d="M60 {ty-150} L100 {ty-150} L112 {ty-110} L48 {ty-110} Z" fill="#FDE68A" {S}></path><path d="M80 {ty-110} V{ty}" stroke="{INK}" stroke-width="4"></path>'
+    o += f'<rect y="{ty}" width="{w}" height="14" fill="#B7794A" {S}></rect><rect y="{ty+14}" width="{w}" height="{h-ty}" fill="#E3B17E" {S}></rect>'
+    return o
+
+def planet(x, y, r, col, ring=False, hang=True):
+    o = f'<path d="M{x} 0 V{y-r}" stroke="#94A3B8" stroke-width="1.6"></path>' if hang else ''
+    o += f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}" {S}></circle><path d="M{x-r*0.6} {y-r*0.3} Q{x} {y-r*0.5} {x+r*0.6} {y-r*0.25}" stroke="#FFFFFF" stroke-width="2" fill="none" opacity=".5"></path>'
+    if ring:
+        o += f'<ellipse cx="{x}" cy="{y}" rx="{r*1.7}" ry="{r*0.45}" fill="none" stroke="{INK}" stroke-width="2.2"></ellipse>'
+    return o
+
+def gym_stand(w, h, ty, banner=None, planets=True):
+    """Spor salonunda bilim şenliği standı (arka plan); ty = stand masası üstü.
+    Masanın önü karakterlerden SONRA stand_front() ile çizilir."""
+    o = f'<rect width="{w}" height="{h}" fill="#EEF2F7"></rect>'
+    o += ''.join(f'<rect x="{x}" y="14" width="70" height="40" fill="#CFE5F7" {S}></rect>' for x in range(30, int(w)-60, 150))
+    o += bunting(w, 64)
+    if planets:
+        o += planet(w*0.12, 150, 22, "#F59E0B") + planet(w*0.88, 140, 18, "#60A5FA") + planet(w*0.78, 196, 14, "#F87171", ring=True)
+    if banner:
+        o += f'<rect x="{w/2-150}" y="{ty-205}" width="300" height="56" rx="10" fill="{INDIGO}" {S}></rect>' + T(w/2, ty-166, banner, 30, "#FFFFFF", 800, fam=DISP)
+    return o
+
+def stand_front(w, h, ty, label=None):
+    o = front_table(w, h, ty)
+    if label:
+        o += T(w/2, ty+46, label, 24, "#FFFFFF", 800, fam=DISP, extra=f'letter-spacing="2" stroke="{INDIGO}" stroke-width="10" paint-order="stroke"')
+    return o
+
+def ncard(cx, cy, num, label="", fs=24, rot=0, col=None, w=None, fill="#FFFFFF"):
+    """Sayı kartı. num düz metin; boşluklar bölük aralığı olarak kalır."""
+    col = col or INK
+    w = w or max(len(num)*fs*0.6+30, len(label)*7+24)
+    hh = 64 if label else 46
+    tr = f'transform="rotate({rot} {cx} {cy})"' if rot else ''
+    o = f'<g {tr}><rect x="{cx-w/2}" y="{cy-hh/2}" width="{w}" height="{hh}" rx="8" fill="{fill}" {S}></rect>'
+    if label:
+        o += T(cx, cy-hh/2+18, label, 12.5, "#475569", 800)
+        o += T(cx, cy+20, num, fs, col, 900)
+    else:
+        o += T(cx, cy+fs*0.36, num, fs, col, 900)
+    return o + '</g>'
+
+GROUP_COLS = {"MİLYARLAR": "#7C3AED", "MİLYONLAR": "#0F766E", "BİNLER": INDIGO, "BİRLER": ORANGE}
+
+def btable(x, y, groups, cw=30, hh=24, rh=40, hi=(), empty=(), paper=True, sub=True, dfs=24):
+    """Bölük tablosu. groups: soldan sağa [(bölük adı, rakamlar)], rakamlar ≤3 karakter,
+    sağa yaslanır; "" = boş bölük. hi = turuncu vurgulanan bölük sıraları, empty = kesik çizgili bölükler."""
+    gap = 8; gw = 3*cw
+    W = len(groups)*gw + (len(groups)-1)*gap
+    H = hh + (16 if sub else 0) + rh
+    o = ''
+    if paper:
+        o += f'<rect x="{x-14}" y="{y-12}" width="{W+28}" height="{H+24}" rx="6" fill="#FFFDF5" {S}></rect>'
+    for gi, (name, dg) in enumerate(groups):
+        gx = x + gi*(gw+gap)
+        c = GROUP_COLS.get(name, "#64748B")
+        o += f'<rect x="{gx}" y="{y}" width="{gw}" height="{hh}" rx="4" fill="{c}" {S}></rect>'
+        o += T(gx+gw/2, y+hh*0.7, name, min(12.5, gw/len(name)*1.3), "#FFFFFF", 900)
+        yy = y + hh
+        if sub:
+            for k, l in enumerate("YOB"):
+                o += T(gx+cw*k+cw/2, yy+12, l, 11, "#475569", 900)
+            yy += 16
+        ds = dg.rjust(3)
+        for k in range(3):
+            dash = ' stroke-dasharray="5 4"' if gi in empty else ''
+            fill = "#F1F5F9" if gi in empty else "#FFFFFF"
+            o += f'<rect x="{gx+cw*k}" y="{yy}" width="{cw}" height="{rh}" fill="{fill}" stroke="{INK}" stroke-width="1.8"{dash}></rect>'
+            if ds[k] != " ":
+                o += T(gx+cw*k+cw/2, yy+rh/2+dfs*0.36, ds[k], dfs, ORANGE if gi in hi else INK, 900)
+    return o
+
+def calculator(x, y, disp, s=1.0):
+    """Hesap makinesi; (x, y) sol üst köşe."""
+    w, h = 150*s, 190*s
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{14*s}" fill="#334155" {S}></rect>'
+    o += f'<rect x="{x+10*s}" y="{y+12*s}" width="{w-20*s}" height="{40*s}" rx="{5*s}" fill="#D9F99D" {S}></rect>'
+    fs = min(22*s, (w-34*s)/max(len(disp), 1)*1.75)
+    o += T(x+w-16*s, y+12*s+28*s, disp, round(fs, 1), INK, 900, anchor="end", extra='font-variant-numeric="tabular-nums"')
+    for r in range(4):
+        for c in range(4):
+            bx, by = x+16*s+c*31*s, y+66*s+r*29*s
+            o += f'<rect x="{bx}" y="{by}" width="{24*s}" height="{21*s}" rx="{5*s}" fill="{ORANGE if c == 3 else "#E2E8F0"}" stroke="{INK}" stroke-width="1.4"></rect>'
+    return o
+
+def book(x, y, w, h, col="#9D174D", title=""):
+    """Kapalı kalın kitap (ön yüz), (x, y) sol üst."""
+    o = f'<rect x="{x+6}" y="{y+6}" width="{w}" height="{h}" rx="4" fill="#F5F0E6" {S}></rect>'
+    o += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{col}" {S}></rect><rect x="{x}" y="{y}" width="{w*0.12}" height="{h}" fill="#000" opacity=".18"></rect>'
+    if title:
+        o += f'<rect x="{x+w*0.2}" y="{y+h*0.2}" width="{w*0.7}" height="{h*0.22}" rx="3" fill="#FDE68A" {S}></rect>' + T(x+w*0.55, y+h*0.2+h*0.15, title, min(14, h*0.14), INK, 900)
+    return o
+
+def open_book(cx, cy, w, h, left_lines=(), right_lines=()):
+    """Açık kitap; satırlar [(metin, renk)] ya da None = gri çizgi."""
+    o = f'<path d="M{cx} {cy-h/2+6} Q{cx-w/4} {cy-h/2-8} {cx-w/2} {cy-h/2} L{cx-w/2} {cy+h/2} Q{cx-w/4} {cy+h/2-12} {cx} {cy+h/2} Z" fill="#FFFDF5" {S}></path>'
+    o += f'<path d="M{cx} {cy-h/2+6} Q{cx+w/4} {cy-h/2-8} {cx+w/2} {cy-h/2} L{cx+w/2} {cy+h/2} Q{cx+w/4} {cy+h/2-12} {cx} {cy+h/2} Z" fill="#FFFDF5" {S}></path>'
+    for side, lines in ((-1, left_lines), (1, right_lines)):
+        for i, ln in enumerate(lines):
+            yy = cy - h/2 + 26 + i*20
+            if ln is None:
+                o += f'<path d="M{cx+side*14} {yy} H{cx+side*(w/2-14)}" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"></path>'
+            else:
+                o += T(cx+side*w/4, yy+5, ln[0], 14, ln[1], 900)
+    return o

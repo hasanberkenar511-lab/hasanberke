@@ -10,6 +10,7 @@ TYMM matematik çizgi roman serisinin (1–7. sınıf) karakterlerini ve sayfala
 | `chars.py` | Karakter seti: Elif, Deniz, Can, Nene, Ayşe Öğretmen. Gövde, kol pozları (`down`, `point`, `wave`, `hold`), ifadeler (`neutral`, `happy`, `talk`, `surprised`, `think`, `proud`), bakış yönü ve aynalama. |
 | `build.py` | Sayfa ve kare altyapısı: mekânlar (bahçe, mutfak, kermes, defter), nesneler (tepsi, kurdele, sayı doğrusu, kurabiye, sürahi), konuşma balonları ve kuyrukları, anlatıcı kutusu, kavram notu bandı, sayfa şablonu. |
 | `pages.py` | Örnek bölümün 4 sayfası ve 16 karesi. Yeni bölümler bu dosya örnek alınarak yazılır. |
+| `bolum_5_1_1.py` | 5. sınıf Tema 1, Bölüm 1: **Dev Sayılar Standı** (MAT.5.1.1), 32 kare / 8 sayfa. Çıktısı `cikti/tuval/5-1-1-dev-sayilar/`. |
 | `preview.py` | Sayfaları tarayıcıda açar, balon yüksekliklerini ölçüp `heights.json`'a yazar ve önizleme görsellerini (`cikti/onizleme`) üretir. |
 | `pdf.py` | 4 sayfayı 17 × 24 cm boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
 | `plan_calc.py` | Seri planındaki bölüm, kare ve sayfa hesapları. |
@@ -28,6 +29,18 @@ python preview.py    # balonları ölçer + önizleme görselleri
 python pages.py      # ölçülen balon yükseklikleriyle kuyrukları düzeltir
 python pdf.py        # 17 x 24 cm PDF (cikti/pdf)
 ```
+
+Yeni bölümler kendi klasörüne yazılır; önizleme ve PDF'e klasör adını verin:
+
+```bash
+python bolum_5_1_1.py
+python preview.py 5-1-1-dev-sayilar
+python bolum_5_1_1.py
+python preview.py 5-1-1-dev-sayilar
+python pdf.py 5-1-1-dev-sayilar "5-1-1 Dev Sayilar Standi"
+```
+
+`build.py`'deki `page()` artık kitap başlığı, öğrenme çıktısı kodu ve alt bilgi alır (`series`, `code`, `footer`, `grade`). 5. sınıf Tema 1 için eklenen mekânlar: `corridor`, `classroom`, `home_room`, `gym_stand` + `stand_front`; nesneler: `btable` (bölük tablosu), `ncard` (sayı kartı), `calculator`, `book`, `open_book`, `planet`, `notice_board`.
 
 Chrome başka bir yerdeyse: `CHROME_PATH=/yol/chrome python preview.py`
 
