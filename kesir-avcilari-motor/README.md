@@ -1,0 +1,41 @@
+# Kesir Avcıları – Çizim Motoru
+
+TYMM matematik çizgi roman serisinin (1–7. sınıf) karakterlerini ve sayfalarını çizen kod.
+İlk örnek bölüm: **Kermesteki Kesirler** (5. sınıf, MAT.5.1.3).
+
+## Klasör yapısı
+
+| Dosya / klasör | Ne işe yarar |
+| --- | --- |
+| `chars.py` | Karakter seti: Elif, Deniz, Can, Nene, Ayşe Öğretmen. Gövde, kol pozları (`down`, `point`, `wave`, `hold`), ifadeler (`neutral`, `happy`, `talk`, `surprised`, `think`, `proud`), bakış yönü ve aynalama. |
+| `build.py` | Sayfa ve kare altyapısı: mekânlar (bahçe, mutfak, kermes, defter), nesneler (tepsi, kurdele, sayı doğrusu, kurabiye, sürahi), konuşma balonları ve kuyrukları, anlatıcı kutusu, kavram notu bandı, sayfa şablonu. |
+| `pages.py` | Örnek bölümün 4 sayfası ve 16 karesi. Yeni bölümler bu dosya örnek alınarak yazılır. |
+| `preview.py` | Sayfaları tarayıcıda açar, balon yüksekliklerini ölçüp `heights.json`'a yazar ve önizleme görsellerini (`cikti/onizleme`) üretir. |
+| `pdf.py` | 4 sayfayı A4 boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
+| `plan_calc.py` | Seri planındaki bölüm, kare ve sayfa hesapları. |
+| `fonts/` | Nunito ve Baloo 2 yazı tipleri (SIL Open Font License). Türkçe karakterleri destekler. |
+| `cikti/tuval/` | Claude tasarım tuvaline yüklenen `.dc.html` sayfaları ve `canvas.json`. |
+
+## Çalıştırma
+
+```bash
+pip install -r requirements.txt
+python -m playwright install chromium      # Chrome kuruluysa gerekmez
+# Yazı tiplerini sisteme kurun: fonts/ klasöründeki iki dosyaya çift tıklayın.
+
+python pages.py      # sayfaları üretir (cikti/tuval)
+python preview.py    # balonları ölçer + önizleme görselleri
+python pages.py      # ölçülen balon yükseklikleriyle kuyrukları düzeltir
+python pdf.py        # A4 PDF (cikti/pdf)
+```
+
+Chrome başka bir yerdeyse: `CHROME_PATH=/yol/chrome python preview.py`
+
+## Yeni bir bölüm eklemek
+
+1. `pages.py` içindeki bir `pageN()` fonksiyonunu kopyalayın.
+2. Her kare için `panel(kimlik, x, y, genişlik, yükseklik, sahne, balonlar, cap=..., tag=..., num=...)` çağırın.
+3. Karakterleri `char("elif", merkez_x, üst_y, ölçek, ifade, bakış, kol_pozu, flip=...)` ile yerleştirin. Bu fonksiyon, balon kuyruğu için konum bilgisini de döndürür: `who(karakter)`.
+4. Balonlar: `b("metin", x, y, genişlik, who(karakter))`. Metin içinde `<b>3/4</b>` vurgu yapar.
+
+Claude ile devam ederken bu klasörü paylaşmanız yeterlidir. Claude buradan okuyup kaldığı yerden devam eder.
