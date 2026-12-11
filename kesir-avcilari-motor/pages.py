@@ -35,21 +35,21 @@ def page1():
     sc += el[0] + de[0]
     title = (f'<div style="position: absolute; left: 22px; top: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px">'
              f'<h1 style="margin: 0; font-family: {DISP}; font-weight: 800; font-size: 60px; line-height: 1; color: {ORANGE}; text-shadow: 3px 3px 0 {INK}; letter-spacing: 0.5px">Kermesteki Kesirler</h1>'
-             f'<span style="background: {INDIGO}; color: #fff; font-weight: 900; font-size: 14px; padding: 4px 12px; border-radius: 999px; border: 2px solid {INK}">Bölüm 1 · Tepsi bölünüyor</span></div>')
+             f'<span style="background: {INDIGO}; color: #fff; font-weight: 900; font-size: 17px; padding: 4px 12px; border-radius: 999px; border: 2px solid {INK}">Bölüm 1 · Tepsi bölünüyor</span></div>')
     P.append(panel("p1", 40, 40, w, h, sc, [
-        b("Nenemin ıspanaklı böreğini kermese götürelim!", 40, 146, 250, who(el)),
-        b("Olur, ama birazı evde kalsın. Nenem de yesin!", 560, 108, 230, who(de)),
+        b("Nenemin ıspanaklı böreğini kermese götürelim!", 40, 146, 300, who(el)),
+        b("Olur, ama birazı evde kalsın. Nenem de yesin!", 520, 108, 290, who(de)),
     ], cap=("bl", "Pazartesi sabahı, okul bahçesindeki panoda yeni bir duyuru var."), extra_html=title, num=1))
 
     # 2 — mutfak, tepsi
     w, h = 403, 360
-    ne = char("nene", 335, 62, 1.3, "talk", -1, "point", flip=True)
+    ne = char("nene", 335, 112, 1.3, "talk", -1, "point", flip=True)
     el = char("elif", 62, 150, 1.2, "happy", 1, "down")
     sc = kitchen(w, h, 262) + ne[0] + el[0] + counter(w, h, 262) + tray_persp(190, 222, 112, 140, 266)
     P.append(panel("p2", 40, 524, w, h, sc, [
-        b("Tepsiyi 4 eş parçaya kestim. Bak, hepsi aynı büyüklükte!", 112, 40, 168, who(ne)),
-        b("Mmm, ne güzel kokuyor!", 8, 52, 108, who(el)),
-    ], cap=("tl", "O akşam, nenenin mutfağında…"), tag="<b>Bütün</b> = 4 eş parça", num=2))
+        b("Tepsiyi 4 eş parçaya kestim. Hepsi aynı büyüklükte!", 112, 44, 172, who(ne)),
+        b("Mmm!", 10, 60, 90, who(el)),
+    ], cap=("tl", "O akşam, mutfakta…"), tag="<b>Bütün</b> = 4 eş parça", num=2))
 
     # 3 — tepsi yakın plan
     w, h = 403, 360
@@ -70,7 +70,7 @@ def page1():
             sc += T(qx+q/2, qy+34, "1/4", 22, INK, 900) + T(qx+q/2, qy+q-12, "ev", 12, INK, 800)
     sc += el[0]
     P.append(panel("p3", 457, 524, w, h, sc, [
-        b("Her dilim <b>1/4</b>. Kermese 3 dilim gidiyor, yani <b>3/4</b>!", 152, 12, 240, who(el)),
+        b("Her dilim <b>1/4</b>. Kermese 3 dilim gidiyor, yani <b>3/4</b>!", 92, 12, 300, who(el)),
     ], tag="<b>Alan modeli:</b> 3 tane 1/4 → 3/4", num=3))
 
     # 4 — Can geliyor
@@ -81,8 +81,8 @@ def page1():
     sc += f'<rect x="572" y="186" width="156" height="100" rx="8" fill="#FFFFFF" {S} transform="rotate(-3 650 236)"></rect>'
     sc += T(650, 236, "3/4", 46, ORANGE, 800, fam=DISP, extra='transform="rotate(-3 650 236)"') + T(650, 270, "dörtte üç", 20, INK, 900, extra='transform="rotate(-3 650 236)"')
     P.append(panel("p4", 40, 898, w, h, sc, [
-        b("“Dörtte üç” ne demek ki?", 206, 48, 150, who(ca)),
-        b("Böyle okunur. Yazılışı <b>3/4</b>: 4 eş parçadan 3'ü!", 362, 30, 222, who(el)),
+        b("“Dörtte üç” ne demek ki?", 196, 46, 168, who(ca)),
+        b("Böyle okunur. Yazılışı <b>3/4</b>: 4 eş parçadan 3'ü!", 376, 30, 212, who(el)),
     ], cap=("tl", "Kapı açıldı, küçük Can içeri daldı."),
        tag="<b>Söz:</b> dörtte üç · <b>Sembol:</b> 3/4 · <b>Payda 4:</b> eş parça sayısı · <b>Pay 3:</b> alınan parça", num=4))
     return "".join(P)
@@ -99,8 +99,8 @@ def page2():
     sc += f'<path d="M92 262 H256 M92 262 l8 -5 M92 262 l8 5 M256 262 l-8 -5 M256 262 l-8 5" stroke="{INK}" stroke-width="2.2" fill="none"></path>'
     sc += f'<rect x="138" y="246" width="72" height="24" rx="12" fill="#FFFFFF" {S}></rect>' + T(174, 263, "1 metre", 14, INK, 900)
     P.append(panel("p5", 40, 40, w, h, sc, [
-        b("Bu kurdele tam <b>1 metre</b>.", 10, 14, 150, who(ne)),
-        b("Paketi sarmaya <b>3/4</b> metresi yetiyor.", 172, 34, 158, who(de)),
+        b("Bu kurdele tam <b>1 metre</b>.", 8, 10, 152, who(ne)),
+        b("Paket için <b>3/4</b> metresi yeter.", 168, 10, 164, who(de)),
     ], cap=("bl", "Börek paketine kurdele lazım."), num=5))
 
     # 6
@@ -112,7 +112,7 @@ def page2():
     sc += scissors(257.5, 150, 1.15) + sfx(160, 160, "ŞAK!", 42, -12)
     sc += el[0]
     P.append(panel("p6", 394, 40, w, h, sc, [
-        b("0 ile 1 arasını 4 eş parçaya böldüm. 3. çizgiden keselim!", 196, 12, 260, who(el)),
+        b("0 ile 1 arasını 4 eş parçaya böldüm. 3. çizgiden keselim!", 176, 10, 280, who(el)),
     ], tag="<b>Sayı doğrusu:</b> 3/4 = 0'dan üç tane 1/4'lük adım", num=6))
 
     # 7
@@ -125,8 +125,8 @@ def page2():
         sc += f'<circle cx="{90+i*40}" cy="274" r="10" fill="#FFFFFF" stroke="{INK}" stroke-width="1.6"></circle>' + T(90+i*40, 279, str(i+1), 12, INK, 900)
     sc += f'<rect x="398" y="282" width="62" height="34" rx="8" fill="#FFFFFF" {S}></rect>' + T(429, 307, "6/8", 22, INDIGO, 900)
     P.append(panel("p7", 40, 414, w, h, sc, [
-        b("Ben 8 eş parçaya böldüm, 6'sını aldım. 6, 3'ten büyük; benimki daha uzun!", 292, 40, 270, who(ca)),
-        b("Emin misin? Gel, yan yana koyalım.", 586, 18, 210, who(de)),
+        b("Ben 8 eş parçaya böldüm, 6'sını aldım. 6, 3'ten büyük; benimki daha uzun!", 276, 36, 300, who(ca)),
+        b("Emin misin? Gel, yan yana koyalım.", 588, 14, 224, who(de)),
     ], cap=("tl", "Ertesi gün Can da kendi kurdelesini kesti."), num=7))
 
     # 8
@@ -140,8 +140,8 @@ def page2():
     sc += f'<circle cx="604" cy="112" r="14" fill="{ORANGE}" {S}></circle>' + T(604, 118, "=", 20, "#FFFFFF", 900)
     sc += el[0] + ca[0]
     P.append(panel("p8", 40, 828, w, h, sc, [
-        b("Bak! İkisi de aynı yerde bitiyor: <b>3/4 = 6/8</b>", 16, 16, 330, who(el)),
-        b("Vay canına!", 650, 214, 118, who(ca)),
+        b("Bak! İkisi de aynı yerde bitiyor: <b>3/4 = 6/8</b>", 16, 14, 420, who(el)),
+        b("Vay canına!", 640, 210, 140, who(ca)),
     ], tag="<b>Denk kesirler:</b> 3/4'ün payı ve paydası 2 ile çarpılınca 6/8 olur. Parçalar küçüldü, uzunluk aynı kaldı.", num=8))
     return "".join(P)
 
@@ -162,14 +162,14 @@ def page3():
             sc += cup(x, y, 16) if k < 9 else cookie(x, y, 16)
             k += 1
     P.append(panel("p9", 40, 40, w, h, sc, [
-        b("12 kurabiyenin 9'u satıldı bile!", 220, 74, 200, who(de)),
-        b("Yani satılan kısım <b>9/12</b>.", 436, 74, 190, who(el)),
+        b("12 kurabiyenin 9'u satıldı bile!", 206, 70, 216, who(de)),
+        b("Yani satılan kısım <b>9/12</b>.", 432, 70, 196, who(el)),
     ], cap=("tl", "Cuma sabahı kermes başladı!"), tag="<b>Çokluk modeli:</b> 12 kurabiyenin 9'u → 9/12", num=9))
 
     # 10
     w, h = 403, 420
     sc = notebook(w, h)
-    bx, by, bw, bhh = 92, 100, 206, 290
+    bx, by, bw, bhh = 92, 124, 206, 264
     sc += f'<rect x="{bx}" y="{by}" width="{bw}" height="{bhh}" rx="8" fill="#B07A4A" {S}></rect><rect x="{bx+10}" y="{by+10}" width="{bw-20}" height="{bhh-20}" fill="#F7E7CF" {S}></rect>'
     rh = (bhh - 20) / 4
     for r in range(4):
@@ -183,8 +183,8 @@ def page3():
     sc += f'<path d="M{bx+bw+8} {by+14} Q{bx+bw+20} {by+14} {bx+bw+20} {by+40} L{bx+bw+20} {by+105} L{bx+bw+28} {by+113} L{bx+bw+20} {by+121} L{bx+bw+20} {by+186} Q{bx+bw+20} {by+212} {bx+bw+8} {by+212}" fill="none" stroke="{ORANGE}" stroke-width="3"></path>'
     sc += T(bx+bw+32, by+118, "satıldı", 15, ORANGE, 900, anchor="start") + T(bx+bw+32, by+10+rh*3.5+5, "kaldı", 15, INK, 900, anchor="start")
     P.append(panel("p10", 40, 434, w, h, sc, [
-        b("3'erli gruplarsam 4 grup olur. 3 grubu satılmış: yine <b>3/4</b>!", 12, 12, 300, ((403, 60), None, 0)),
-    ], tag="<b>Denk kesir:</b> 9/12 → pay ve payda ÷ 3 → 3/4", num=10))
+        b("3'erli gruplarsam 4 grup olur. 3 grubu satılmış: yine <b>3/4</b>!", 10, 10, 360, ((403, 80), None, 0)),
+    ], tag="<b>Denk kesir:</b> 9/12 = 3/4 (÷ 3)", num=10))
 
     # 11
     w, h = 403, 420
@@ -195,8 +195,8 @@ def page3():
         sc += pitcher(x, 330, 46, 96, f)
         sc += T(x+23, 222, lab.strip("*"), 15, ORANGE if lab.startswith("*") else INK, 900)
     P.append(panel("p11", 457, 434, w, h, sc, [
-        b("Yarım yarım sayayım: 1, 2, 3, 4, 5 yarım… <b>5/2</b> sürahi!", 190, 74, 204, who(ca)),
-        b("Yani <b>2 tam 1/2</b> sürahi!", 10, 96, 168, who(de)),
+        b("1, 2, 3, 4, 5 yarım… <b>5/2</b> sürahi!", 186, 70, 210, who(ca)),
+        b("Yani <b>2 tam 1/2</b> sürahi!", 8, 70, 172, who(de)),
     ], cap=("tl", "Limonata köşesi"), tag="<b>Bileşik kesir</b> 5/2 = <b>tam sayılı kesir</b> 2 1/2", num=11))
 
     # 12
@@ -209,9 +209,9 @@ def page3():
     sc += f'<rect x="262" y="270" width="70" height="22" rx="4" fill="{ORANGE_L}" {S}></rect><path d="M297 270 V292" stroke="{RED}" stroke-width="2.5"></path>'
     sc += cookie(356, 280, 12) + cookie(382, 282, 12) + pitcher(460, 292, 28, 48, 0.7)
     P.append(panel("p12", 40, 868, w, h, sc, [
-        b("Bugün kaç farklı yerde kesir gördünüz?", 252, 22, 230, who(ay)),
-        b("Börekte, kurdelede, kurabiyede, limonatada… Her yerde!", 498, 16, 300, who(el)),
-    ], cap=("tl", "Ayşe Öğretmen kermese uğradı."), num=12))
+        b("Bugün kaç farklı yerde kesir gördünüz?", 232, 46, 256, who(ay)),
+        b("Börekte, kurdelede, kurabiyede, limonatada… Her yerde!", 504, 14, 308, who(el)),
+    ], cap=("tl", "Ayşe Öğretmen uğradı."), num=12))
     return "".join(P)
 
 # =================== SAYFA 4 ===================
@@ -238,7 +238,7 @@ def page4():
     sc += T(mx+pw/4, my+96, "3/4", 54, ORANGE, 800, fam=DISP) + T(mx+pw/4, my+132, "= 6/8 = 9/12", 20, INK, 900) + T(mx+pw/4, py0+ph-18, "sembol", 15, "#475569", 800)
     sc += de[0] + el[0]
     P.append(panel("p13", 40, 40, w, h, sc, [
-        b("Dört farklı görünüş, ama hepsi aynı büyüklük!", 176, 552, 270, who(de)),
+        b("Dört farklı görünüş, hepsi aynı büyüklük!", 168, 552, 292, who(de)),
     ], cap=("tl", "Kermesten sonra sınıfta bir poster hazırladılar."),
        tag="<b>Aynı kesir, dört gösterim:</b> model · sayı doğrusu · söz · sembol", num=13))
 
@@ -255,8 +255,8 @@ def page4():
     sc += T(138, 133, "3/4", 22, "#FFFFFF", 900)
     sc += ca[0] + el[0]
     P.append(panel("p14", 524, 40, w, h, sc, [
-        b("Peki 1/4 neden bu kadar önemli?", 8, 162, 156, who(ca)),
-        b("Hepsi ondan oluşur: <b>3/4</b> = üç tane <b>1/4</b>!", 172, 158, 156, who(el)),
+        b("1/4 neden bu kadar önemli?", 6, 152, 162, who(ca)),
+        b("<b>3/4</b> = üç tane <b>1/4</b>!", 172, 156, 158, who(el)),
     ], tag="<b>Genelleme:</b> Kesirler birim kesirden türetilir.", num=14))
 
     # 15
@@ -264,7 +264,7 @@ def page4():
     ne = char("nene", 44, 214, 1.1, "happy", 1, "point")
     de = char("deniz", 298, 224, 1.05, "proud", -1, "down")
     sc = f'<rect width="{w}" height="{h}" fill="#EEE7DC"></rect><rect y="372" width="{w}" height="41" fill="#C9A77E" {S}></rect>'
-    sx, sy, sw, shh = 92, 120, 152, 252
+    sx, sy, sw, shh = 92, 146, 152, 226
     sc += f'<rect x="{sx}" y="{sy}" width="{sw}" height="{shh}" rx="4" fill="#8A5A34" {S}></rect>'
     rh = (shh - 12) / 4
     cols = [RED, INDIGO, "#FACC15", TEAL, ORANGE, "#7C3AED"]
@@ -283,8 +283,8 @@ def page4():
     sc += T(sx+sw+14, sy+rh*1.5+6, "3/4", 16, INK, 900, anchor="start") if False else ""
     sc += ne[0] + de[0]
     P.append(panel("p15", 524, 467, w, h, sc, [
-        b("Aferin! Rafın <b>3/4</b>'ü yeni kitaplarla doldu.", 8, 10, 172, who(ne)),
-        b("Kalan <b>1/4</b> için bir kermes daha!", 186, 26, 142, who(de)),
+        b("Aferin! Rafın <b>3/4</b>'ü yeni kitaplarla doldu.", 6, 8, 176, who(ne)),
+        b("Kalan <b>1/4</b> için bir kermes daha!", 186, 8, 144, who(de)),
     ], cap=("bl", "Bir hafta sonra, okul kütüphanesi."), num=15))
 
     # 16
@@ -295,12 +295,12 @@ def page4():
     sc = f'<rect width="{w}" height="{h}" fill="#FFF7ED"></rect>'
     sc += ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" opacity=".35"></circle>' for x, y, r, c in [(600, 60, 30, ORANGE_L), (760, 40, 22, INDIGO_L), (700, 300, 40, ORANGE_L)])
     sc += el[0] + ca[0] + de[0]
-    box = lambda lab, col: (f'<div style="flex: 1; height: 118px; border: 2.5px dashed {col}; border-radius: 12px; background: #fff; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; font-weight: 900; font-size: 14px; color: {INK}">{lab}</div>')
+    box = lambda lab, col: (f'<div style="flex: 1; height: 104px; border: 2.5px dashed {col}; border-radius: 12px; background: #fff; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; font-weight: 900; font-size: 17px; color: {INK}">{lab}</div>')
     act = (f'<div style="position: absolute; left: 22px; top: 16px; width: 540px; display: flex; flex-direction: column; gap: 10px">'
-           f'<h2 style="margin: 0; font-family: {DISP}; font-weight: 800; font-size: 34px; line-height: 1; color: {ORANGE}; text-shadow: 2px 2px 0 {INK}">Sıra sende, kesir avcısı!</h2>'
-           f'<p style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.35">Evinde bir kesir bul: pizza dilimleri, bir çikolata, bir şerit ya da bir kutu kalem. Aynı kesri üç farklı biçimde göster.</p>'
+           f'<h2 style="margin: 0; font-family: {DISP}; font-weight: 800; font-size: 38px; line-height: 1; color: {ORANGE}; text-shadow: 2px 2px 0 {INK}">Sıra sende, kesir avcısı!</h2>'
+           f'<p style="margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3">Evinde bir kesir bul: pizza dilimleri, bir çikolata, bir şerit ya da bir kutu kalem. Aynı kesri üç farklı biçimde göster.</p>'
            f'<div style="display: flex; gap: 10px">{box("Model çiz", ORANGE)}{box("Sayı doğrusunda göster", TEAL)}{box("Söz ve sembolle yaz", INDIGO)}</div>'
-           f'<p style="margin: 0; font-size: 13.5px; font-weight: 800; color: {INDIGO}">Bonus: Bulduğun kesre denk bir kesir daha yaz!</p></div>')
+           f'<p style="margin: 0; font-size: 17px; font-weight: 800; color: {INDIGO}">Bonus: Bulduğun kesre denk bir kesir daha yaz!</p></div>')
     P.append(panel("p16", 40, 894, w, h, sc, [], extra_html=act, num=16))
     return "".join(P)
 

@@ -7,6 +7,12 @@ ORANGE = "#EA580C"; ORANGE_L = "#FDBA74"; INDIGO = "#4F46E5"; INDIGO_D = "#3730A
 FONT = "Nunito, 'Baloo 2', sans-serif"; DISP = "'Baloo 2', Nunito, sans-serif"
 S = f'stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"'
 
+# Baskı ölçüsü: 17 x 24 cm (900 px = 170 mm). 1 punto ≈ 1,87 px.
+BUB_FS = 20.5      # balon yazısı ≈ 11 punto
+CAP_FS = 17        # anlatıcı kutusu ≈ 9 punto
+TAG_FS = 17        # kavram notu ≈ 9 punto
+BUB_GROW = 1.0     # balon genişliği çarpanı
+
 HEIGHTS = {}
 try:
     HEIGHTS = json.load(open(os.path.join(BASE, "heights.json")))
@@ -121,7 +127,8 @@ def pitcher(x, by, w, h, frac):
     return o
 
 # ---------- balonlar ----------
-def est_h(text, w, fs=15.5):
+def est_h(text, w, fs=None):
+    fs = fs or BUB_FS
     import re
     plain = re.sub(r"<[^>]+>", "", text)
     cpl = max(6, int((w - 32) / (fs * 0.56)))
@@ -133,7 +140,7 @@ def est_h(text, w, fs=15.5):
             cur += 1 + len(word)
         else:
             lines += 1; cur = len(word)
-    return lines * fs * 1.28 + 22
+    return lines * fs * 1.25 + 24
 
 def tail(b, bh, tgt):
     bx, by, bw = b["x"], b["y"], b["w"]
@@ -163,6 +170,8 @@ def tail(b, bh, tgt):
 # ---------- panel ----------
 def panel(pid, x, y, w, h, scene, bubbles=(), cap=None, tag=None, extra_html="", num=None):
     tails = ""; bh_html = ""
+    bubbles = [dict(b_, w=min(round(b_["w"] * BUB_GROW), w - 16)) for b_ in bubbles]
+    bubbles = [dict(b_, x=max(8, min(b_["x"] - (b_["w"] - round(b_["w"] / BUB_GROW)) // 2, w - 8 - b_["w"]))) for b_ in bubbles]
     for i, b in enumerate(bubbles):
         key = f"{pid}-{i}"
         bh = HEIGHTS.get(key, est_h(b["t"], b["w"]))
@@ -207,26 +216,26 @@ body{{margin:0}}
 a{{color:{INDIGO}}}a:hover{{color:{INDIGO_D}}}
 .pn{{position:absolute;box-sizing:border-box;border:2.6px solid {INK};background:#fff;overflow:hidden}}
 .pn>svg{{position:absolute;left:0;top:0;display:block}}
-.bub{{position:absolute;box-sizing:border-box;background:#fff;border:2.2px solid {INK};border-radius:24px;padding:9px 14px;font-family:Nunito,sans-serif;font-weight:700;font-size:15.5px;line-height:1.28;text-align:center;color:{INK}}}
+.bub{{position:absolute;box-sizing:border-box;background:#fff;border:2.2px solid {INK};border-radius:24px;padding:9px 14px;font-family:Nunito,sans-serif;font-weight:700;font-size:{BUB_FS}px;line-height:1.25;text-align:center;color:{INK}}}
 .bub b{{color:#C2410C;font-weight:900}}
-.cap{{position:absolute;box-sizing:border-box;background:#FEF3C7;padding:6px 12px;font-family:Nunito,sans-serif;font-weight:800;font-style:italic;font-size:13.5px;line-height:1.3;color:{INK};max-width:70%}}
+.cap{{position:absolute;box-sizing:border-box;background:#FEF3C7;padding:6px 12px;font-family:Nunito,sans-serif;font-weight:800;font-style:italic;font-size:{CAP_FS}px;line-height:1.3;color:{INK};max-width:70%}}
 .cap-tl{{left:0;top:0;border-right:2.2px solid {INK};border-bottom:2.2px solid {INK}}}
 .cap-bl{{left:0;bottom:0;border-right:2.2px solid {INK};border-top:2.2px solid {INK}}}
 .cap-tr{{right:0;top:0;border-left:2.2px solid {INK};border-bottom:2.2px solid {INK}}}
-.tag{{position:absolute;left:0;bottom:0;box-sizing:border-box;max-width:88%;background:{INDIGO};color:#fff;border-top:2.2px solid {INK};border-right:2.2px solid {INK};border-top-right-radius:10px;padding:7px 12px;font-family:Nunito,sans-serif;font-weight:700;font-size:13px;line-height:1.3}}
+.tag{{position:absolute;left:0;bottom:0;box-sizing:border-box;max-width:88%;background:{INDIGO};color:#fff;border-top:2.2px solid {INK};border-right:2.2px solid {INK};border-top-right-radius:10px;padding:7px 12px;font-family:Nunito,sans-serif;font-weight:700;font-size:{TAG_FS}px;line-height:1.3}}
 .tag b{{color:#FED7AA;font-weight:900}}
 .pnum{{position:absolute;right:6px;bottom:6px;width:20px;height:20px;border-radius:50%;background:#fff;border:1.6px solid {INK};font-family:Nunito,sans-serif;font-weight:900;font-size:10.5px;display:flex;align-items:center;justify-content:center;color:{INK}}}
 </style>
 </helmet>
 <div style="width: 900px; height: 1272px; position: relative; overflow: hidden; background: #FFFDF8; font-family: Nunito, sans-serif; color: {INK}">
 <svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>{DEFS}</defs></svg>
-<div style="position: absolute; left: 40px; right: 40px; top: 12px; height: 22px; display: flex; justify-content: space-between; align-items: center; font-size: 12px">
+<div style="position: absolute; left: 40px; right: 40px; top: 10px; height: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 15px">
 <span style="font-weight: 900; letter-spacing: 2px; color: {INDIGO}">KERMESTEKİ KESİRLER</span>
 <span style="font-weight: 700; color: #475569">{chapter}</span>
 </div>
 {extra_top}
 {panels_html}
-<div style="position: absolute; left: 40px; right: 40px; bottom: 14px; height: 26px; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; font-weight: 700; color: #475569">
+<div style="position: absolute; left: 40px; right: 40px; bottom: 12px; height: 28px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 700; color: #475569">
 <span>TYMM · Matematik 5 · MAT.5.1.3</span>
 <span style="width: 28px; height: 28px; border-radius: 50%; background: {INK}; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 13px">{pnum}</span>
 <span>Kesirleri farklı biçimlerde temsil etme</span>

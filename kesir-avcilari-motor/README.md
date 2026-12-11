@@ -11,7 +11,7 @@ TYMM matematik çizgi roman serisinin (1–7. sınıf) karakterlerini ve sayfala
 | `build.py` | Sayfa ve kare altyapısı: mekânlar (bahçe, mutfak, kermes, defter), nesneler (tepsi, kurdele, sayı doğrusu, kurabiye, sürahi), konuşma balonları ve kuyrukları, anlatıcı kutusu, kavram notu bandı, sayfa şablonu. |
 | `pages.py` | Örnek bölümün 4 sayfası ve 16 karesi. Yeni bölümler bu dosya örnek alınarak yazılır. |
 | `preview.py` | Sayfaları tarayıcıda açar, balon yüksekliklerini ölçüp `heights.json`'a yazar ve önizleme görsellerini (`cikti/onizleme`) üretir. |
-| `pdf.py` | 4 sayfayı A4 boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
+| `pdf.py` | 4 sayfayı 17 × 24 cm boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
 | `plan_calc.py` | Seri planındaki bölüm, kare ve sayfa hesapları. |
 | `fonts/` | Nunito ve Baloo 2 yazı tipleri (SIL Open Font License). Türkçe karakterleri destekler. |
 | `cikti/tuval/` | Claude tasarım tuvaline yüklenen `.dc.html` sayfaları ve `canvas.json`. |
@@ -26,7 +26,7 @@ python -m playwright install chromium      # Chrome kuruluysa gerekmez
 python pages.py      # sayfaları üretir (cikti/tuval)
 python preview.py    # balonları ölçer + önizleme görselleri
 python pages.py      # ölçülen balon yükseklikleriyle kuyrukları düzeltir
-python pdf.py        # A4 PDF (cikti/pdf)
+python pdf.py        # 17 x 24 cm PDF (cikti/pdf)
 ```
 
 Chrome başka bir yerdeyse: `CHROME_PATH=/yol/chrome python preview.py`
@@ -39,3 +39,11 @@ Chrome başka bir yerdeyse: `CHROME_PATH=/yol/chrome python preview.py`
 4. Balonlar: `b("metin", x, y, genişlik, who(karakter))`. Metin içinde `<b>3/4</b>` vurgu yapar.
 
 Claude ile devam ederken bu klasörü paylaşmanız yeterlidir. Claude buradan okuyup kaldığı yerden devam eder.
+
+## Baskı ölçüsü
+
+Seri **17 × 24 cm** basılır. Sayfalar 900 × 1272 piksel çizilir (900 px = 170 mm), bu yüzden oran aynıdır ve okulda A4'e büyütülerek de basılabilir.
+Yazı boyları `build.py`'nin başındadır: balon `BUB_FS = 20.5` (≈11 punto), anlatıcı ve kavram notu 17 px (≈9 punto).
+İlkokul kitaplarında sayfa başına 3 kare ve ≈12 punto balon yazısı kullanılacak.
+
+`preview.py` her çalıştığında balon, anlatıcı kutusu ve kavram notlarının birbirine binip binmediğini ya da kareden taşıp taşmadığını kontrol eder ve sorunları listeler.
