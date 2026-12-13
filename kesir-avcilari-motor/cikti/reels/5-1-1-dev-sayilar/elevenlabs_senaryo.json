@@ -1,0 +1,80 @@
+{
+ "elif": {
+  "ids": [
+   "k02-bub1",
+   "k03-bub1",
+   "k06-bub0",
+   "k08-bub0",
+   "k09-bub0",
+   "k11-bub0",
+   "k14-bub1",
+   "k18-bub0",
+   "k19-bub0",
+   "k21-bub1",
+   "k25-bub0",
+   "k28-bub1",
+   "k30-bub1"
+  ],
+  "script": "[childlike voice] [curious] Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki? [long pause] [curious] Bu kaç ki şimdi? [long pause] [excited] Aya uzaklık, üç yüz seksen dört bin dört yüz kilometre. Bunu biliyorum! [long pause] Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım. [long pause] Sağdan üçer üçer ayırıyoruz: üç yüz seksen dört ve dört yüz. Soldaki bölüğün adı, bin. [long pause] Yüz kırk dokuz milyon altı yüz bin. [long pause] [curious] Neptün, Güneş'ten çok daha uzakta değil miydi? [long pause] Yedi milyar on iki. [long pause] O bölükler üç sıfır. Okurken adları söylenmiyor. [long pause] [excited] Yaklaşık seksen altı milyar! [long pause] Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir. [long pause] [excited] Bir milyon iki yüz elli bin kitap! [long pause] Tablo olmasa fark etmezdik."
+ },
+ "deniz": {
+  "ids": [
+   "k02-bub0",
+   "k04-bub0",
+   "k07-bub0",
+   "k10-bub0",
+   "k11-bub1",
+   "k12-bub1",
+   "k13-bub0",
+   "k15-bub0",
+   "k16-bub0",
+   "k18-bub1",
+   "k19-bub1",
+   "k20-bub1",
+   "k22-bub0",
+   "k23-bub1",
+   "k26-bub0",
+   "k30-bub0",
+   "k31-bub1"
+  ],
+  "script": "[excited] Uzay! Gezegenler, uzaklıklar, her şey! [long pause] [curious] Altı basamaktan büyük sayılar nasıl okunur? [long pause] [excited] Güneş'e uzaklık... şu kocaman sayı kadar kilometre! [long pause] Güneş'in sayısı üç bölük oldu. [long pause] [excited] Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz! [long pause] [excited] Milyar! [long pause] [excited] Dört milyar beş yüz milyon. Kolay, yazdım bile! [long pause] [excited] Benim yazdığım sayı dört milyon beş yüz bin okunuyor! [long pause] Boş kalan bölüğü üç sıfırla doldurmalıymışım. [long pause] [curious] Milyon ve bin nereye gitti? [long pause] [excited] Okurken kaybolan, yazarken kalıyor! [long pause] [excited] Milyon bölüğü boş, bin bölüğü sıfır sıfır üç! [long pause] [curious] Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı? [long pause] [excited] Dokuz yüz doksan dokuz milyar... dur, nefes alayım! [long pause] Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. Üç sıfır olan bölüğün adı söylenmez, yazarken yerine üç sıfır konur. [long pause] [excited] Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu! [long pause] [excited] Önce üçer üçer ayırmayı öğren!"
+ },
+ "can": {
+  "ids": [
+   "k03-bub0",
+   "k07-bub1",
+   "k10-bub1",
+   "k14-bub0",
+   "k16-bub1",
+   "k17-bub0",
+   "k23-bub0",
+   "k29-bub1",
+   "k31-bub0"
+  ],
+  "script": "[childlike voice] [excited] Abla, sıfıra basmaya devam ettim, ekran doldu! [long pause] [excited] Ben saydım: tam tamına dokuz basamak! [long pause] [excited] Tabloya yeni bir oda açıldı! [long pause] [excited] Güneş'inki daha uzun ama! [long pause] [excited] Sıfırlar yer tutuyor! [long pause] [excited] Size bir bilmece kartı yaptım. Bunu kimse okuyamaz! [long pause] [excited] En büyük on iki basamaklı sayı bu! [long pause] [excited] Milyarlarca! [long pause] Ben de büyüyünce dev sayıları okuyacağım."
+ },
+ "ayse": {
+  "ids": [
+   "k01-bub0",
+   "k12-bub0",
+   "k24-bub0",
+   "k27-bub0",
+   "k28-bub0"
+  ],
+  "script": "[warmly] [curious] Her grup bir merak standı kuracak. Sizin konunuz ne olacak? [long pause] [curious] Milyonlardan sonra hangi bölük gelir? [long pause] [curious] Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi? [long pause] Yani sayıları okumak ve yazmak bir örüntüye dayanıyor. [long pause] [curious] Peki şu afişi okuyabilir misiniz?"
+ },
+ "nene": {
+  "ids": [
+   "k05-bub0",
+   "k20-bub0",
+   "k29-bub0"
+  ],
+  "script": "[elderly voice] [warmly] Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak. [long pause] [excited] Bir de benden: on iki milyar üç bin! [long pause] [curious] Bugün kaç sayı okudunuz acaba?"
+ },
+ "ziyaretci": {
+  "ids": [
+   "k21-bub0"
+  ],
+  "script": "[curious] Beynimizde bu kadar hücre mi var?"
+ }
+}

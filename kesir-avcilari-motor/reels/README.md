@@ -33,6 +33,16 @@ Replik kimlikleri: `k07-bub1` = 7. karenin 2. balonu, `k09-tag` = kavram notu, `
   Piper ses dosyaları `~/piper-voices/` içinde aranır (`tr_TR-fahrettin-medium`, `tr_TR-fettah-medium`).
 - `seslendirme_metni.csv` seslendirmenin okuyacağı listedir: dosya adı, kim, okunacak metin, taslak süre.
 
+## ElevenLabs ile karakter sesleri
+
+1. `python reels/reel_elevenlabs.py senaryo <bölüm>`: her karakterin replikleri tek metinde toplanır (`elevenlabs_senaryo.json`).
+2. Her karakter metni, dosyadaki ses kimliğiyle eleven_v4 modelinde bir kez seslendirilir (ElevenLabs bağlantısı üzerinden).
+3. `python reels/reel_elevenlabs.py bol <bölüm> elif=elif.mp3 deniz=deniz.mp3 ...`: kayıtlar repliklere bölünür.
+4. `reel_audio.py` ve `reel_render.py` yeniden çalıştırılır. Anlatıcı şimdilik taslak sesle kalır.
+
+Ücretsiz ElevenLabs planı: ayda 10 000 kredi (bir bölümün karakter sesleri ≈ 3 100), ticari kullanım yok,
+paylaşımda açıklamaya "elevenlabs.io" yazılmalı. Instagram'da paylaşırken yapay zekâ etiketi açılmalı (gerçekçi ses).
+
 ## Kare yerleşimi
 
 Kare penceresi platform düğmelerinden uzak tutulur (sol 60 px, üst 372 px, 960 × 1090).
