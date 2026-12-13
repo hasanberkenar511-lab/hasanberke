@@ -1,0 +1,157 @@
+[
+{
+"t0": 0,
+"t1": 3.889,
+"kare": "k17",
+"n": 0,
+"lid": "kisim3-acilis",
+"who": "elif",
+"kart": "acilis"
+},
+{
+"t0": 3.889,
+"t1": 4.939,
+"kare": "k17",
+"n": 1,
+"lid": "k17-cap",
+"who": null,
+"sessiz": true
+},
+{
+"t0": 4.939,
+"t1": 8.689,
+"kare": "k17",
+"n": 2,
+"lid": "k17-bub0",
+"who": "ayse",
+"ek_kutu": "k17-cap"
+},
+{
+"t0": 8.689,
+"t1": 19.464,
+"kare": "k18",
+"n": 1,
+"lid": "k18-bub0",
+"who": "elif",
+"ek_kutu": null
+},
+{
+"t0": 19.464,
+"t1": 23.651,
+"kare": "k18",
+"n": 2,
+"lid": "k18-tag",
+"who": "ayse",
+"ek_kutu": null
+},
+{
+"t0": 23.651,
+"t1": 30.314,
+"kare": "k19",
+"n": 1,
+"lid": "k19-bub0",
+"who": "deniz",
+"ek_kutu": null
+},
+{
+"t0": 30.314,
+"t1": 33.878,
+"kare": "k19",
+"n": 2,
+"lid": "k19-bub1",
+"who": "can",
+"ek_kutu": null
+},
+{
+"t0": 33.878,
+"t1": 41.284,
+"kare": "k20",
+"n": 1,
+"lid": "k20-bub0",
+"who": "elif",
+"ek_kutu": null
+},
+{
+"t0": 41.284,
+"t1": 47.735,
+"kare": "k20",
+"n": 2,
+"lid": "k20-tag",
+"who": "ayse",
+"ek_kutu": null
+},
+{
+"t0": 47.735,
+"t1": 52.315,
+"kare": "k21",
+"n": 1,
+"lid": "k21-bub0",
+"who": "deniz",
+"ek_kutu": null
+},
+{
+"t0": 52.315,
+"t1": 55.977,
+"kare": "k22",
+"n": 1,
+"lid": "k22-bub0",
+"who": "ayse",
+"ek_kutu": null
+},
+{
+"t0": 55.977,
+"t1": 59.456999999999994,
+"kare": "k22",
+"n": 2,
+"lid": "k22-bub1",
+"who": "elif",
+"ek_kutu": null
+},
+{
+"t0": 59.456999999999994,
+"t1": 67.335,
+"kare": "k23",
+"n": 1,
+"lid": "k23-bub0",
+"who": "deniz",
+"ek_kutu": null
+},
+{
+"t0": 67.335,
+"t1": 69.035,
+"kare": "k24",
+"n": 1,
+"lid": "k24-cap",
+"who": null,
+"sessiz": true
+},
+{
+"t0": 69.035,
+"t1": 77.473,
+"kare": "k24",
+"n": 2,
+"lid": "k24-bub0",
+"who": "elif",
+"ek_kutu": "k24-cap"
+},
+{
+"t0": 77.473,
+"t1": 83.003,
+"kare": "k24",
+"n": 3,
+"lid": "k24-tag",
+"who": "ayse",
+"ek_kutu": null
+},
+{
+"t0": 83.003,
+"t1": 88.605,
+"kare": "k24",
+"n": 99,
+"lid": "kisim3-kapanis",
+"who": "nene",
+"kart": "son",
+"lead": 0.3,
+"kart_t": 3.252
+}
+]

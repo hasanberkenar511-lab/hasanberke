@@ -43,7 +43,7 @@ def header(k):
 <div style="position:absolute;left:0;right:0;top:0;height:18px;background:#4F46E5"></div>
 <div style="position:absolute;left:{VX}px;top:128px;display:flex;align-items:center;gap:14px">
   <span style="background:#4F46E5;color:#fff;font-weight:900;font-size:26px;letter-spacing:3px;padding:6px 18px;border-radius:999px;border:3px solid #1F1B2E">KESİR AVCILARI</span>
-  <span style="font-weight:800;font-size:26px;color:#475569">{CFG['sinif']}. sınıf · Matematik</span></div>
+</div>
 <div class="disp" style="position:absolute;left:{VX}px;top:176px;font-size:84px;line-height:1;color:#EA580C;text-shadow:4px 4px 0 #1F1B2E">{CFG['baslik']}</div>
 <div style="position:absolute;left:{VX}px;top:284px;display:flex;gap:12px">
   <span style="background:#fff;border:3px solid #1F1B2E;border-radius:999px;padding:4px 18px;font-weight:900;font-size:26px">Bölüm {CFG['bolum_no']}</span>
@@ -63,6 +63,12 @@ box-shadow:10px 10px 0 #1F1B2E;padding:34px 40px;text-align:center">
 
 def endcard(p):
     k = p["kapanis"]; last = p["no"] == N_KISIM
+    if "baslik" in k:                                   # heyecanlı kapanış: soru yok, merak bırakan cümle
+        nxt = "" if last else f"""<div style="margin-top:30px;display:inline-block;background:#4F46E5;color:#fff;font-weight:900;font-size:38px;padding:10px 34px;border-radius:999px;border:4px solid #1F1B2E">Kısım {p['no']+1} ▶</div>"""
+        return f"""<div style="position:absolute;left:{VX}px;top:{VY}px;width:{VW}px;height:{VH}px;background:rgba(31,27,46,.55);border-radius:10px"></div>
+<div style="position:absolute;left:{VX+34}px;width:{VW-68}px;top:{VY+200}px;background:#FFF7ED;border:6px solid #1F1B2E;border-radius:32px;box-shadow:12px 12px 0 #EA580C;padding:50px 40px;text-align:center;transform:rotate(-2deg)">
+<div class="disp" style="font-size:96px;line-height:1;color:#EA580C;text-shadow:5px 5px 0 #1F1B2E">{k['baslik']}</div>
+<div class="disp" style="margin-top:22px;font-size:54px;line-height:1.12">{k['alt']}</div>{nxt}</div>"""
     nxt = "" if last else f"""<div style="margin-top:34px;display:inline-block;background:#EA580C;color:#fff;font-weight:900;font-size:40px;padding:10px 34px;border-radius:999px;border:4px solid #1F1B2E">Sıradaki: Kısım {p['no']+1} ▶</div>"""
     return f"""<div style="position:absolute;left:{VX}px;top:{VY}px;width:{VW}px;height:{VH}px;background:rgba(255,247,236,.82);border-radius:10px"></div>
 <div style="position:absolute;left:{VX+40}px;width:{VW-80}px;top:{VY+170}px;background:#fff;border:6px solid #1F1B2E;border-radius:32px;box-shadow:12px 12px 0 #4F46E5;padding:54px 46px;text-align:center">
@@ -86,7 +92,7 @@ def tagbox(text):
 box-shadow:6px 6px 0 #1F1B2E;padding:18px 26px 20px;font-weight:800;font-size:38px;line-height:1.28">
 <div style="font-weight:900;font-size:26px;letter-spacing:2px;color:#4F46E5;margin-bottom:6px">KAVRAM NOTU</div>{text}</div>"""
 for L in LINES.values():
-    if L["kim"] == "anlatici" and L["kare"]:
+    if L["kare"] and L["id"].split("-")[1] in ("cap", "tag"):
         it = next((i for i in KARE_ITEMS.get(L["kare"], []) if i["kind"] == L["id"].split("-")[1]), None)
         if not KARE_ITEMS.get(L["kare"]) and L["id"].endswith("-cap"):      # etkinlik karesi: metin büyük kutuda
             metin = CFG.get("gosterim", {}).get(L["id"], L["metin"])
@@ -166,20 +172,45 @@ def build_timeline(p):
     ev, t = [], 0.0            # (başlangıç, bitiş, kare, durum, replik id, konuşan)
     if p.get("acilis"):
         L = LINES[f"kisim{p['no']}-acilis"]
-        ev.append(dict(t0=0, t1=LEAD + L["sure"] + GAP, kare=kids[0], n=0, lid=L["id"], who="anlatici", kart="acilis"))
+        ev.append(dict(t0=0, t1=LEAD + L["sure"] + GAP, kare=kids[0], n=0, lid=L["id"], who=L["kim"], kart="acilis"))
         t = ev[-1]["t1"]
     for kid in kids:
         ls = [L for L in LINES.values() if L["kare"] == kid]
         ls.sort(key=lambda L: L["durum"])
         if not ls:
             ev.append(dict(t0=t, t1=t + 2.0, kare=kid, n=0, lid=None, who=None)); t += 2.0
+        tasinan = None
         for L in ls:
+            if L["kim"] == "sessiz":                      # yazı kutusu: kısa bekleme, sonraki replikte de görünür
+                d = L["sure"]
+                ev.append(dict(t0=t, t1=t + d, kare=kid, n=L["durum"], lid=L["id"], who=None, sessiz=True)); t += d
+                tasinan = L["id"]; continue
             d = LEAD + L["sure"] + GAP
-            ev.append(dict(t0=t, t1=t + d, kare=kid, n=L["durum"], lid=L["id"], who=L["kim"])); t += d
+            ev.append(dict(t0=t, t1=t + d, kare=kid, n=L["durum"], lid=L["id"], who=L["kim"], ek_kutu=tasinan)); t += d
+            tasinan = None
         ev[-1]["t1"] += TRANS; t += TRANS
     L = LINES[f"kisim{p['no']}-kapanis"]
-    ev.append(dict(t0=t, t1=t + 0.5 + L["sure"] + 1.2, kare=kids[-1], n=99, lid=L["id"], who="anlatici", kart="son", lead=0.5))
+    if "baslik" in p["kapanis"]:                         # önce karakter konuşur, kart repliğin sonunda patlar
+        ev.append(dict(t0=t, t1=t + 0.3 + L["sure"] + 2.2, kare=kids[-1], n=99, lid=L["id"], who=L["kim"], kart="son", lead=0.3,
+                       kart_t=0.3 + L["sure"] - 0.15))
+    else:
+        ev.append(dict(t0=t, t1=t + 0.5 + L["sure"] + 1.2, kare=kids[-1], n=99, lid=L["id"], who=L["kim"], kart="son", lead=0.5, kart_t=0))
     return ev
+
+def chime():
+    """Kapanış kartı için kısa, parlak bir 'ta-da' sesi (sentez)."""
+    path = os.path.join(GR, "kapanis_sesi.wav")
+    if os.path.exists(path): return path
+    import wave
+    sr = 48000; out = np.zeros(int(sr * 1.6))
+    for j, f0 in enumerate([523.25, 659.25, 783.99, 1046.5]):
+        st = int(sr * 0.07 * j); n = len(out) - st; tt = np.arange(n) / sr
+        tone = sum(a * np.sin(2 * np.pi * f0 * h * tt) for h, a in ((1, 1), (2, .35), (3, .12)))
+        out[st:] += tone * np.exp(-tt * (3.2 if j < 3 else 2.2)) * (0.9 if j < 3 else 1.1)
+    out *= 0.8 / np.abs(out).max()
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return path
 
 def render(p):
     ev = build_timeline(p)
@@ -246,6 +277,8 @@ def render(p):
             nv[:, :VW - shift] = v[:, shift:] if shift else v
             v = cv2.addWeighted(nv, u, pv, 1 - u, 0)
         frame[VY:VY + VH, VX:VX + VW] = v
+        if e.get("ek_kutu") and kutu(e["ek_kutu"]) is not None:
+            over(frame, kutu(e["ek_kutu"]), 1.0)
         if e["lid"] and kutu(e["lid"]) is not None:
             a = ease(lt / 0.2)
             if prev and prev["lid"] and prev["kare"] == e["kare"] and kutu(prev["lid"]) is not None and lt < 0.2:
@@ -253,8 +286,14 @@ def render(p):
             over(frame, kutu(e["lid"]), a)
         if e.get("kart") == "acilis" and acilis is not None:
             over(frame, acilis, ease(lt / 0.25) * (1 - ease((lt - (e["t1"] - e["t0"] - 0.25)) / 0.25)))
-        if e.get("kart") == "son":
-            over(frame, son, ease(lt / 0.35))
+        if e.get("kart") == "son" and lt >= e.get("kart_t", 0):
+            u = (lt - e.get("kart_t", 0)) / 0.3
+            if "baslik" in p["kapanis"] and u < 1:          # kart küçükten büyüyerek gelir
+                sc = 0.6 + 0.4 * ease(u) + 0.06 * math.sin(math.pi * min(u, 1))
+                M = cv2.getRotationMatrix2D((W / 2, VY + 520), 0, sc)
+                over(frame, cv2.warpAffine(son, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0)), ease(u))
+            else:
+                over(frame, son, ease(u))
         elif e["who"] and e["who"] in cips:
             a = ease(lt / 0.15)
             if prev and prev.get("who") == e["who"]: a = 1.0
@@ -271,10 +310,15 @@ def render(p):
     ff.stdin.close(); ff.wait()
     # ses: her replik kendi başlangıcına
     inputs, filt = [], []
-    for i, e in enumerate([e for e in ev if e["lid"]]):
+    for i, e in enumerate([e for e in ev if e["lid"] and not e.get("sessiz")]):
         inputs += ["-i", os.path.join(OUT, "ses", e["lid"] + ".wav")]
         d = int((e["t0"] + e.get("lead", LEAD)) * 1000)
         filt.append(f"[{i+1}:a]adelay={d}|{d}[a{i}]")
+    if "baslik" in p["kapanis"]:
+        e = ev[-1]; i = len(filt)
+        inputs += ["-i", chime()]
+        d = int((e["t0"] + e["kart_t"]) * 1000)
+        filt.append(f"[{i+1}:a]adelay={d}|{d},volume=0.55[a{i}]")
     na = len(filt)
     filt.append("".join(f"[a{i}]" for i in range(na)) + f"amix=inputs={na}:normalize=0,apad,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5[aout]")
     final = os.path.join(OUT, f"{SUB} kisim {p['no']}.mp4")

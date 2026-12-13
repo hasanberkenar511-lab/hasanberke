@@ -1,0 +1,59 @@
+﻿dosya_adi;kisim;kim;okunacak_metin;balondaki_metin;taslak_sure_sn
+k01-bub0.wav;1;Ayşe Öğretmen;Sınıfımız bilim müzesine gidiyor!;Sınıfımız bilim müzesine gidiyor!;1.912
+k02-bub0.wav;1;Elif;Biz! Deniz'le ben!;Biz! Deniz'le ben!;1.729
+k02-bub1.wav;1;Ayşe Öğretmen;Planı yapacak bir ekip lazım. Gönüllü var mı?;Planı yapacak bir ekip lazım. Gönüllü var mı?;2.646
+k03-bub0.wav;1;Elif;Kaç minibüs tutacağız, ne kadar para gerekecek...;Kaç minibüs tutacağız, ne kadar para gerekecek…;3.01
+k03-bub1.wav;1;Deniz;Bir sürü soru var!;Bir sürü soru var!;1.188
+k04-bub0.wav;1;Can;Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!;Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!;3.245
+k04-bub1.wav;1;Deniz;Sen ikinci sınıfsın Can. Ama planı birlikte yapabiliriz!;Sen 2. sınıfsın Can. Ama planı birlikte yapabiliriz!;3.36
+k05-bub0.wav;1;Nene;Önce ne bildiğinizi yazın. Sonra ne aradığınızı.;Önce ne bildiğinizi yazın. Sonra ne aradığınızı.;3.549
+k06-bub0.wav;1;Deniz;Verilenler: otuz bir öğrenci, iki öğretmen. Bir minibüs on altı kişilik.;Verilenler: 31 öğrenci, 2 öğretmen. Bir minibüs 16 kişilik.;5.28
+k06-tag.wav;1;Ayşe Öğretmen;Verilenler: bildiklerimiz. İstenen: bulmamız gereken.;Verilenler: bildiklerimiz. İstenen: bulmamız gereken.;4.132
+k07-bub0.wav;1;Elif;İstenen: kaç minibüs lazım?;İstenen: kaç minibüs lazım?;2.022
+k07-bub1.wav;1;Can;Önce kaç kişi olduğunuzu bulmalısınız!;Önce kaç kişi olduğunuzu bulmalısınız!;2.243
+k08-bub0.wav;1;Deniz;Toplam otuz üç kişi. Şimdi otuz üç kişiyi on altışar kişilik minibüslere ayıracağız.;Toplam 33 kişi. Şimdi 33 kişiyi 16'şar kişilik minibüslere ayıracağız.;5.32
+k08-tag.wav;1;Ayşe Öğretmen;Hangi işlem? Kaç tane on altılık grup, sorusu bölmeyi gösterir.;Hangi işlem? “Kaç tane 16'lık grup?” sorusu bölmeyi gösterir.;4.327
+k09-bub0.wav;2;Deniz;Yani soru şu: otuz üç kişiyi on altı kişilik minibüslere yerleştirirsek kaç minibüs gerekir?;Yani soru şu: 33 kişiyi 16 kişilik minibüslere yerleştirirsek kaç minibüs gerekir?;5.782
+k10-bub0.wav;2;Elif;Tahmin edelim: iki minibüs otuz iki kişi, üç minibüs kırk sekiz kişi alır. Otuz üç, otuz ikiye çok yakın!;Tahmin edelim: 2 minibüs 32 kişi, 3 minibüs 48 kişi alır. 33, 32'ye çok yakın!;7.127
+k10-tag.wav;2;Ayşe Öğretmen;Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.;Tahmin: Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.;4.884
+k11-bub0.wav;2;Deniz;Her minibüsü on altı kutucukla çizelim. Böylece görebiliriz.;Her minibüsü 16 kutucukla çizelim. Böylece görebiliriz.;3.425
+k11-tag.wav;2;Ayşe Öğretmen;Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.;Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.;5.063
+k12-bub0.wav;2;Elif;Şekil uzun sürer. Ben bölme yaparım, daha hızlı!;Şekil uzun sürer. Ben bölme yaparım, daha hızlı!;3.12
+k13-bub0.wav;2;Elif;Otuz üç bölü on altı, bölüm iki. İki minibüs yeter!;33 bölü 16, bölüm 2. 2 minibüs yeter!;3.468
+k14-bub0.wav;2;Can;Abla, kalan bir kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?;Abla, kalan 1 kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?;4.295
+k15-bub0.wav;2;Elif;Bir kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.;1 kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.;4.053
+k16-bub0.wav;2;Elif;Kalan bir kişi için bir minibüs daha lazım: üç minibüs.;Kalan 1 kişi için bir minibüs daha lazım: 3 minibüs.;3.375
+k16-bub1.wav;2;Deniz;Tek kişi bile kalsa yeni bir minibüs gerekiyor!;Tek kişi bile kalsa yeni bir minibüs gerekiyor!;2.47
+k16-tag.wav;2;Ayşe Öğretmen;Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa, kalan bir bile olsa bir grup daha gerekir.;Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa kalan 1 bile olsa bir grup daha gerekir.;6.463
+k17-bub0.wav;3;Ayşe Öğretmen;Fiyatlar burada. Toplam masrafı siz bulun bakalım.;Fiyatlar burada. Toplam masrafı siz bulun bakalım.;2.92
+k18-bub0.wav;3;Elif;Öğrenci biletleri: otuz bir çarpı yüz altmış, dört bin dokuz yüz altmış. Tahminim dört bin sekiz yüzdü, yakın! Öğretmenlerle beş bin sekiz yüz altmış lira.;Öğrenci biletleri 31 × 160 = 4 960. Tahminim 4 800'dü, yakın! Öğretmenlerle 5 860 TL.;10.245
+k18-tag.wav;3;Ayşe Öğretmen;Sonucu tahminle karşılaştırmak hatayı erken yakalar.;Sonucu tahminle karşılaştırmak hatayı erken yakalar.;3.357
+k19-bub0.wav;3;Deniz;Üç minibüs: on dört bin, artı on dört bin, artı on dört bin, eşittir kırk iki bin.;Üç minibüs: 14 000 + 14 000 + 14 000 = 42 000.;6.133
+k19-bub1.wav;3;Can;Aynı sayıyı üç kere mi yazdın? Çarpsana!;Aynı sayıyı üç kere mi yazdın? Çarpsana!;2.734
+k20-bub0.wav;3;Elif;Can haklı. On dört bin, on dört tane bin demek. On dört çarpı üç, kırk iki. Yani kırk iki bin.;Can haklı. 14 000, 14 tane bin demek. 14 × 3 = 42, yani 42 bin.;6.876
+k20-tag.wav;3;Ayşe Öğretmen;Kısa yol: tekrar eden toplama yerine çarpma. Binlikleri gruplayarak zihinden hesapla.;"Kısa yol: Tekrar eden toplama yerine çarpma; binlikleri gruplayarak zihinden hesap.";5.621
+k21-bub0.wav;3;Deniz;Biletler ve minibüsler birlikte kırk yedi bin sekiz yüz altmış lira.;Biletler ve minibüsler birlikte 47 860 TL.;3.75
+k22-bub0.wav;3;Ayşe Öğretmen;Okul aile birliği elli bin lira ayırdı. Yetiyor mu?;Okul aile birliği 50 000 TL ayırdı. Yetiyor mu?;3.132
+k22-bub1.wav;3;Elif;Yetiyor, iki bin yüz kırk lira da artıyor!;Yetiyor, 2 140 TL de artıyor!;2.65
+k23-bub0.wav;3;Deniz;Herkese yemek: otuz üç çarpı iki yüz kırk beş, sekiz bin seksen beş lira. Artan paranın üç katından fazla!;Herkese yemek: 33 × 245 = 8 085 TL. Artan paranın üç katından fazla!;7.048
+k24-bub0.wav;3;Elif;Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam elli bin.;Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam 50 000.;7.908
+k24-tag.wav;3;Ayşe Öğretmen;Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.;Kontrol: Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.;4.7
+k25-bub0.wav;4;Nene;Otuz üç kişiye birer şişe su. Kolide on iki şişe var. Kaç koli alalım?;33 kişiye birer şişe su. Kolide 12 şişe var. Kaç koli alalım?;5.043
+k26-bub0.wav;4;Deniz;İki koli yirmi dört şişe eder, dokuz kişi susuz kalır. Bu yüzden üç koli! Otuz altı çarpı on beş, beş yüz kırk lira. Artan paramız yetiyor.;2 koli 24 şişe eder, 9 kişi susuz kalır. Bu yüzden 3 koli! 36 × 15 = 540 TL, artan paramız yetiyor.;8.973
+k27-bub0.wav;4;Nene;Otuz üç poğaça, tepside on iki yer. Kaç tepsi tam dolar?;33 poğaça, tepside 12 yer. Kaç tepsi tam dolar?;4.01
+k27-bub1.wav;4;Elif;Burada soru farklı: kaç tepsi tam dolar? İki tepsi. Kalan dokuz poğaça bir tepsiyi doldurmaz.;Burada soru farklı: kaç tepsi tam dolar? 2 tepsi. Kalan 9 poğaça bir tepsiyi doldurmaz.;6.684
+k27-tag.wav;4;Ayşe Öğretmen;Kalanı, sorunun ne istediğine göre yorumlarız. Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.;Kalanı sorunun ne istediğine göre yorumlarız: Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.;8.856
+k28-bub0.wav;4;Deniz;Sinemada bir sırada sekiz koltuk var. Otuz üç bölü sekiz, dört, kalan bir. Bu bir kişi de oturacak, yani beş sıra. Kural tuttu!;Sinemada bir sırada 8 koltuk var. 33 ÷ 8 = 4, kalan 1. Bu 1 kişi de oturacak, yani 5 sıra. Kural tuttu!;8.798
+k29-bub0.wav;4;Ayşe Öğretmen;Herkes yerinde mi? Planlama ekibi, harika iş!;Herkes yerinde mi? Planlama ekibi, harika iş!;3.29
+k30-bub0.wav;4;Deniz;Öğretmenimiz herkesi eşit dağıttı: otuz üç bölü üç, on bir. Her minibüste on bir kişi!;Öğretmenimiz herkesi eşit dağıttı: 33 ÷ 3 = 11. Her minibüste 11 kişi!;5.906
+k30-bub1.wav;4;Elif;İyi ki kalanı unutmadık!;İyi ki kalanı unutmadık!;1.364
+k31-bub0.wav;4;Can;Ben de büyüyünce gezi planlayacağım!;Ben de büyüyünce gezi planlayacağım!;1.931
+k31-bub1.wav;4;Nene;O zaman kalanları unutma!;O zaman kalanları unutma!;1.566
+k32-cap.wav;4;Elif;Sıra sende, gezi planlayıcısı! Sınıfınla bir gezi planla. Sınıfındaki öğrenci ve öğretmen sayısını yaz. Bir minibüs on altı kişilik. Kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla. Bonus: bir minibüs günlük on dört bin lira ise toplam ne tutar?;Sıra sende, gezi planlayıcısı! Sınıfınla bir gezi planla. Sınıfındaki öğrenci ve öğretmen sayısını yaz. Bir minibüs on altı kişilik. Kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla. Bonus: bir minibüs günlük on dört bin lira ise toplam ne tutar?;16.869
+kisim1-kapanis.wav;1;Can;[excited] Eyvah! Bu minibüs işi göründüğü kadar kolay değil!;Elif'in hızlı çözümü büyük bir sürpriz getirecek!;3.351
+kisim2-acilis.wav;2;Deniz;[excited] Otuz üç kişi, on altı kişilik minibüsler. Hadi çözelim!;33 kişi, 16 kişilik minibüsler!;3.349
+kisim2-kapanis.wav;2;Elif;[excited] Minibüsler tamam. Ama asıl zor kısım şimdi başlıyor: para!;50 000 TL'lik bütçe tehlikede!;4.273
+kisim3-acilis.wav;3;Elif;[excited] Sıra paraya geldi. Elli bin lira, kuruşu kuruşuna!;Sıra paraya geldi!;3.359
+kisim3-kapanis.wav;3;Nene;[mischievously] Durun bakalım çocuklar, benim de bir bilmecem var!;Nene'nin şişe bilmecesi geliyor!;3.102
+kisim4-acilis.wav;4;Nene;[warmly] Otuz üç kişiye otuz üç şişe su. Bakalım kaç koli lazım!;Nene'nin bilmecesi!;3.95
+kisim4-kapanis.wav;4;Can;[excited] Gezi harikaydı! Sıradaki maceraya hazır olun!;Yeni macera çok yakında!;3.439

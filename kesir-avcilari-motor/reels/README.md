@@ -16,6 +16,12 @@ python reels/reel_render.py  5-1-1-dev-sayilar      # 3. videolar (tek kısım: 
 
 ## Bölüm ayarı
 
+Yeni bölümlerde anlatıcı sesi yok (`"anlatim": "sessiz"`): anlatıcı kutuları yalnızca yazı olarak görünür,
+kavram notlarını Ayşe Öğretmen (`kavram_notu_sesi`), "Sıra sende" etkinliğini Elif (`etkinlik_sesi`) okur.
+Açılış ve kapanış cümlelerini bir karakter söyler (`"kim"`). Kapanış izleyiciye soru sormaz: karakterin heyecanlı
+cümlesinden sonra "DEVAMI GELECEK!" kartı kısa bir zil sesiyle açılır (`"baslik"`, `"alt"`). Üst başlıkta sınıf yazılmaz.
+
+
 `reels/bolumler/<bölüm>.json`:
 - `kisimlar`: her kısmın kare aralığı, açılış kartı (önceki kısmı bağlayan soru) ve kapanış kartı (sıradaki kısma merak sorusu).
 - `konusma`: seslendirmede balondan farklı okunacak satırlar (sayıların okunuşu, karakterin henüz okuyamadığı sayılar vb.).

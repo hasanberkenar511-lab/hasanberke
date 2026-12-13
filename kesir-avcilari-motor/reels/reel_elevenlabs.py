@@ -33,7 +33,7 @@ if cmd == "senaryo":
         parts = []
         for i, x in enumerate(ls):
             t = x["konusma"]
-            tag = "[excited] " if t.endswith("!") else "[curious] " if t.endswith("?") else ""
+            tag = "" if t.startswith("[") else "[excited] " if t.endswith("!") else "[curious] " if t.endswith("?") else ""
             parts.append((ILK.get(who, "") if i == 0 else "") + tag + t)
         out[who] = {"voice_id": SESLER[who], "ids": [x["id"] for x in ls], "script": " [long pause] ".join(parts)}
     json.dump(out, open(os.path.join(OUT, "elevenlabs_senaryo.json"), "w"), ensure_ascii=False, indent=1)

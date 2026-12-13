@@ -1,0 +1,672 @@
+[
+ {
+  "id": "k01-cap",
+  "kare": "k01",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Şenlikten bir hafta sonra güzel bir haber geldi.",
+  "konusma": "Şenlikten bir hafta sonra güzel bir haber geldi.",
+  "sure": 1.8,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k01-bub0",
+  "kare": "k01",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Sınıfımız bilim müzesine gidiyor!",
+  "konusma": "Sınıfımız bilim müzesine gidiyor!",
+  "kaynak": "kayıt",
+  "sure": 1.912
+ },
+ {
+  "id": "k02-bub0",
+  "kare": "k02",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Biz! Deniz'le ben!",
+  "konusma": "Biz! Deniz'le ben!",
+  "kaynak": "kayıt",
+  "sure": 1.729
+ },
+ {
+  "id": "k02-bub1",
+  "kare": "k02",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Planı yapacak bir ekip lazım. Gönüllü var mı?",
+  "konusma": "Planı yapacak bir ekip lazım. Gönüllü var mı?",
+  "kaynak": "kayıt",
+  "sure": 2.646
+ },
+ {
+  "id": "k03-bub0",
+  "kare": "k03",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Kaç minibüs tutacağız, ne kadar para gerekecek…",
+  "konusma": "Kaç minibüs tutacağız, ne kadar para gerekecek...",
+  "kaynak": "kayıt",
+  "sure": 3.01
+ },
+ {
+  "id": "k03-bub1",
+  "kare": "k03",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Bir sürü soru var!",
+  "konusma": "Bir sürü soru var!",
+  "kaynak": "kayıt",
+  "sure": 1.188
+ },
+ {
+  "id": "k04-cap",
+  "kare": "k04",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Ekip ilk toplantısını teneffüste yaptı.",
+  "konusma": "Ekip ilk toplantısını teneffüste yaptı.",
+  "sure": 1.58,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k04-bub0",
+  "kare": "k04",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!",
+  "konusma": "Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!",
+  "kaynak": "kayıt",
+  "sure": 3.245
+ },
+ {
+  "id": "k04-bub1",
+  "kare": "k04",
+  "durum": 3,
+  "kim": "deniz",
+  "metin": "Sen 2. sınıfsın Can. Ama planı birlikte yapabiliriz!",
+  "konusma": "Sen ikinci sınıfsın Can. Ama planı birlikte yapabiliriz!",
+  "kaynak": "kayıt",
+  "sure": 3.36
+ },
+ {
+  "id": "k05-cap",
+  "kare": "k05",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Akşam, Nene'nin evinde plan masası kuruldu.",
+  "konusma": "Akşam, Nene'nin evinde plan masası kuruldu.",
+  "sure": 1.67,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k05-bub0",
+  "kare": "k05",
+  "durum": 2,
+  "kim": "nene",
+  "metin": "Önce ne bildiğinizi yazın. Sonra ne aradığınızı.",
+  "konusma": "Önce ne bildiğinizi yazın. Sonra ne aradığınızı.",
+  "kaynak": "kayıt",
+  "sure": 3.549
+ },
+ {
+  "id": "k06-bub0",
+  "kare": "k06",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Verilenler: 31 öğrenci, 2 öğretmen. Bir minibüs 16 kişilik.",
+  "konusma": "Verilenler: otuz bir öğrenci, iki öğretmen. Bir minibüs on altı kişilik.",
+  "kaynak": "kayıt",
+  "sure": 5.28
+ },
+ {
+  "id": "k06-tag",
+  "kare": "k06",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Verilenler: bildiklerimiz. İstenen: bulmamız gereken.",
+  "konusma": "Verilenler: bildiklerimiz. İstenen: bulmamız gereken.",
+  "kaynak": "kayıt",
+  "sure": 4.132
+ },
+ {
+  "id": "k07-bub0",
+  "kare": "k07",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "İstenen: kaç minibüs lazım?",
+  "konusma": "İstenen: kaç minibüs lazım?",
+  "kaynak": "kayıt",
+  "sure": 2.022
+ },
+ {
+  "id": "k07-bub1",
+  "kare": "k07",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Önce kaç kişi olduğunuzu bulmalısınız!",
+  "konusma": "Önce kaç kişi olduğunuzu bulmalısınız!",
+  "kaynak": "kayıt",
+  "sure": 2.243
+ },
+ {
+  "id": "k08-bub0",
+  "kare": "k08",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Toplam 33 kişi. Şimdi 33 kişiyi 16'şar kişilik minibüslere ayıracağız.",
+  "konusma": "Toplam otuz üç kişi. Şimdi otuz üç kişiyi on altışar kişilik minibüslere ayıracağız.",
+  "kaynak": "kayıt",
+  "sure": 5.32
+ },
+ {
+  "id": "k08-tag",
+  "kare": "k08",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Hangi işlem? “Kaç tane 16'lık grup?” sorusu bölmeyi gösterir.",
+  "konusma": "Hangi işlem? Kaç tane on altılık grup, sorusu bölmeyi gösterir.",
+  "kaynak": "kayıt",
+  "sure": 4.327
+ },
+ {
+  "id": "k09-bub0",
+  "kare": "k09",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Yani soru şu: 33 kişiyi 16 kişilik minibüslere yerleştirirsek kaç minibüs gerekir?",
+  "konusma": "Yani soru şu: otuz üç kişiyi on altı kişilik minibüslere yerleştirirsek kaç minibüs gerekir?",
+  "kaynak": "kayıt",
+  "sure": 5.782
+ },
+ {
+  "id": "k10-bub0",
+  "kare": "k10",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Tahmin edelim: 2 minibüs 32 kişi, 3 minibüs 48 kişi alır. 33, 32'ye çok yakın!",
+  "konusma": "Tahmin edelim: iki minibüs otuz iki kişi, üç minibüs kırk sekiz kişi alır. Otuz üç, otuz ikiye çok yakın!",
+  "kaynak": "kayıt",
+  "sure": 7.127
+ },
+ {
+  "id": "k10-tag",
+  "kare": "k10",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Tahmin: Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.",
+  "konusma": "Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.",
+  "kaynak": "kayıt",
+  "sure": 4.884
+ },
+ {
+  "id": "k11-bub0",
+  "kare": "k11",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Her minibüsü 16 kutucukla çizelim. Böylece görebiliriz.",
+  "konusma": "Her minibüsü on altı kutucukla çizelim. Böylece görebiliriz.",
+  "kaynak": "kayıt",
+  "sure": 3.425
+ },
+ {
+  "id": "k11-tag",
+  "kare": "k11",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.",
+  "konusma": "Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.",
+  "kaynak": "kayıt",
+  "sure": 5.063
+ },
+ {
+  "id": "k12-cap",
+  "kare": "k12",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Elif işlemi kendisi yapmak istedi.",
+  "konusma": "Elif işlemi kendisi yapmak istedi.",
+  "sure": 1.45,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k12-bub0",
+  "kare": "k12",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Şekil uzun sürer. Ben bölme yaparım, daha hızlı!",
+  "konusma": "Şekil uzun sürer. Ben bölme yaparım, daha hızlı!",
+  "kaynak": "kayıt",
+  "sure": 3.12
+ },
+ {
+  "id": "k13-bub0",
+  "kare": "k13",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "33 bölü 16, bölüm 2. 2 minibüs yeter!",
+  "konusma": "Otuz üç bölü on altı, bölüm iki. İki minibüs yeter!",
+  "kaynak": "kayıt",
+  "sure": 3.468
+ },
+ {
+  "id": "k14-bub0",
+  "kare": "k14",
+  "durum": 1,
+  "kim": "can",
+  "metin": "Abla, kalan 1 kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?",
+  "konusma": "Abla, kalan bir kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?",
+  "kaynak": "kayıt",
+  "sure": 4.295
+ },
+ {
+  "id": "k15-cap",
+  "kare": "k15",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Şema, işlemin söylemediğini gösteriyor.",
+  "konusma": "Şema, işlemin söylemediğini gösteriyor.",
+  "sure": 1.58,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k15-bub0",
+  "kare": "k15",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "1 kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.",
+  "konusma": "Bir kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.",
+  "kaynak": "kayıt",
+  "sure": 4.053
+ },
+ {
+  "id": "k16-bub0",
+  "kare": "k16",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Kalan 1 kişi için bir minibüs daha lazım: 3 minibüs.",
+  "konusma": "Kalan bir kişi için bir minibüs daha lazım: üç minibüs.",
+  "kaynak": "kayıt",
+  "sure": 3.375
+ },
+ {
+  "id": "k16-bub1",
+  "kare": "k16",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Tek kişi bile kalsa yeni bir minibüs gerekiyor!",
+  "konusma": "Tek kişi bile kalsa yeni bir minibüs gerekiyor!",
+  "kaynak": "kayıt",
+  "sure": 2.47
+ },
+ {
+  "id": "k16-tag",
+  "kare": "k16",
+  "durum": 3,
+  "kim": "ayse",
+  "metin": "Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa kalan 1 bile olsa bir grup daha gerekir.",
+  "konusma": "Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa, kalan bir bile olsa bir grup daha gerekir.",
+  "kaynak": "kayıt",
+  "sure": 6.463
+ },
+ {
+  "id": "k17-cap",
+  "kare": "k17",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Sıra paraya geldi.",
+  "konusma": "Sıra paraya geldi.",
+  "sure": 1.05,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k17-bub0",
+  "kare": "k17",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Fiyatlar burada. Toplam masrafı siz bulun bakalım.",
+  "konusma": "Fiyatlar burada. Toplam masrafı siz bulun bakalım.",
+  "kaynak": "kayıt",
+  "sure": 2.92
+ },
+ {
+  "id": "k18-bub0",
+  "kare": "k18",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Öğrenci biletleri 31 × 160 = 4 960. Tahminim 4 800'dü, yakın! Öğretmenlerle 5 860 TL.",
+  "konusma": "Öğrenci biletleri: otuz bir çarpı yüz altmış, dört bin dokuz yüz altmış. Tahminim dört bin sekiz yüzdü, yakın! Öğretmenlerle beş bin sekiz yüz altmış lira.",
+  "kaynak": "kayıt",
+  "sure": 10.245
+ },
+ {
+  "id": "k18-tag",
+  "kare": "k18",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Sonucu tahminle karşılaştırmak hatayı erken yakalar.",
+  "konusma": "Sonucu tahminle karşılaştırmak hatayı erken yakalar.",
+  "kaynak": "kayıt",
+  "sure": 3.357
+ },
+ {
+  "id": "k19-bub0",
+  "kare": "k19",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Üç minibüs: 14 000 + 14 000 + 14 000 = 42 000.",
+  "konusma": "Üç minibüs: on dört bin, artı on dört bin, artı on dört bin, eşittir kırk iki bin.",
+  "kaynak": "kayıt",
+  "sure": 6.133
+ },
+ {
+  "id": "k19-bub1",
+  "kare": "k19",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Aynı sayıyı üç kere mi yazdın? Çarpsana!",
+  "konusma": "Aynı sayıyı üç kere mi yazdın? Çarpsana!",
+  "kaynak": "kayıt",
+  "sure": 2.734
+ },
+ {
+  "id": "k20-bub0",
+  "kare": "k20",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Can haklı. 14 000, 14 tane bin demek. 14 × 3 = 42, yani 42 bin.",
+  "konusma": "Can haklı. On dört bin, on dört tane bin demek. On dört çarpı üç, kırk iki. Yani kırk iki bin.",
+  "kaynak": "kayıt",
+  "sure": 6.876
+ },
+ {
+  "id": "k20-tag",
+  "kare": "k20",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Kısa yol: Tekrar eden toplama yerine çarpma; binlikleri gruplayarak zihinden hesap.",
+  "konusma": "Kısa yol: tekrar eden toplama yerine çarpma. Binlikleri gruplayarak zihinden hesapla.",
+  "kaynak": "kayıt",
+  "sure": 5.621
+ },
+ {
+  "id": "k21-bub0",
+  "kare": "k21",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Biletler ve minibüsler birlikte 47 860 TL.",
+  "konusma": "Biletler ve minibüsler birlikte kırk yedi bin sekiz yüz altmış lira.",
+  "kaynak": "kayıt",
+  "sure": 3.75
+ },
+ {
+  "id": "k22-bub0",
+  "kare": "k22",
+  "durum": 1,
+  "kim": "ayse",
+  "metin": "Okul aile birliği 50 000 TL ayırdı. Yetiyor mu?",
+  "konusma": "Okul aile birliği elli bin lira ayırdı. Yetiyor mu?",
+  "kaynak": "kayıt",
+  "sure": 3.132
+ },
+ {
+  "id": "k22-bub1",
+  "kare": "k22",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Yetiyor, 2 140 TL de artıyor!",
+  "konusma": "Yetiyor, iki bin yüz kırk lira da artıyor!",
+  "kaynak": "kayıt",
+  "sure": 2.65
+ },
+ {
+  "id": "k23-bub0",
+  "kare": "k23",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Herkese yemek: 33 × 245 = 8 085 TL. Artan paranın üç katından fazla!",
+  "konusma": "Herkese yemek: otuz üç çarpı iki yüz kırk beş, sekiz bin seksen beş lira. Artan paranın üç katından fazla!",
+  "kaynak": "kayıt",
+  "sure": 7.048
+ },
+ {
+  "id": "k24-cap",
+  "kare": "k24",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Ekip bir yol işe yaramayınca yenisini aradı.",
+  "konusma": "Ekip bir yol işe yaramayınca yenisini aradı.",
+  "sure": 1.7,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k24-bub0",
+  "kare": "k24",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam 50 000.",
+  "konusma": "Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam elli bin.",
+  "kaynak": "kayıt",
+  "sure": 7.908
+ },
+ {
+  "id": "k24-tag",
+  "kare": "k24",
+  "durum": 3,
+  "kim": "ayse",
+  "metin": "Kontrol: Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.",
+  "konusma": "Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.",
+  "kaynak": "kayıt",
+  "sure": 4.7
+ },
+ {
+  "id": "k25-cap",
+  "kare": "k25",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Akşam Nene bir soru daha sordu.",
+  "konusma": "Akşam Nene bir soru daha sordu.",
+  "sure": 1.38,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k25-bub0",
+  "kare": "k25",
+  "durum": 2,
+  "kim": "nene",
+  "metin": "33 kişiye birer şişe su. Kolide 12 şişe var. Kaç koli alalım?",
+  "konusma": "Otuz üç kişiye birer şişe su. Kolide on iki şişe var. Kaç koli alalım?",
+  "kaynak": "kayıt",
+  "sure": 5.043
+ },
+ {
+  "id": "k26-bub0",
+  "kare": "k26",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "2 koli 24 şişe eder, 9 kişi susuz kalır. Bu yüzden 3 koli! 36 × 15 = 540 TL, artan paramız yetiyor.",
+  "konusma": "İki koli yirmi dört şişe eder, dokuz kişi susuz kalır. Bu yüzden üç koli! Otuz altı çarpı on beş, beş yüz kırk lira. Artan paramız yetiyor.",
+  "kaynak": "kayıt",
+  "sure": 8.973
+ },
+ {
+  "id": "k27-bub0",
+  "kare": "k27",
+  "durum": 1,
+  "kim": "nene",
+  "metin": "33 poğaça, tepside 12 yer. Kaç tepsi tam dolar?",
+  "konusma": "Otuz üç poğaça, tepside on iki yer. Kaç tepsi tam dolar?",
+  "kaynak": "kayıt",
+  "sure": 4.01
+ },
+ {
+  "id": "k27-bub1",
+  "kare": "k27",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Burada soru farklı: kaç tepsi tam dolar? 2 tepsi. Kalan 9 poğaça bir tepsiyi doldurmaz.",
+  "konusma": "Burada soru farklı: kaç tepsi tam dolar? İki tepsi. Kalan dokuz poğaça bir tepsiyi doldurmaz.",
+  "kaynak": "kayıt",
+  "sure": 6.684
+ },
+ {
+  "id": "k27-tag",
+  "kare": "k27",
+  "durum": 3,
+  "kim": "ayse",
+  "metin": "Kalanı sorunun ne istediğine göre yorumlarız: Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.",
+  "konusma": "Kalanı, sorunun ne istediğine göre yorumlarız. Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.",
+  "kaynak": "kayıt",
+  "sure": 8.856
+ },
+ {
+  "id": "k28-bub0",
+  "kare": "k28",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Sinemada bir sırada 8 koltuk var. 33 ÷ 8 = 4, kalan 1. Bu 1 kişi de oturacak, yani 5 sıra. Kural tuttu!",
+  "konusma": "Sinemada bir sırada sekiz koltuk var. Otuz üç bölü sekiz, dört, kalan bir. Bu bir kişi de oturacak, yani beş sıra. Kural tuttu!",
+  "kaynak": "kayıt",
+  "sure": 8.798
+ },
+ {
+  "id": "k29-cap",
+  "kare": "k29",
+  "durum": 1,
+  "kim": "sessiz",
+  "metin": "Gezi sabahı okul önünde tam 3 minibüs vardı.",
+  "konusma": "Gezi sabahı okul önünde tam üç minibüs vardı.",
+  "sure": 1.7,
+  "kaynak": "sessiz"
+ },
+ {
+  "id": "k29-bub0",
+  "kare": "k29",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Herkes yerinde mi? Planlama ekibi, harika iş!",
+  "konusma": "Herkes yerinde mi? Planlama ekibi, harika iş!",
+  "kaynak": "kayıt",
+  "sure": 3.29
+ },
+ {
+  "id": "k30-bub0",
+  "kare": "k30",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Öğretmenimiz herkesi eşit dağıttı: 33 ÷ 3 = 11. Her minibüste 11 kişi!",
+  "konusma": "Öğretmenimiz herkesi eşit dağıttı: otuz üç bölü üç, on bir. Her minibüste on bir kişi!",
+  "kaynak": "kayıt",
+  "sure": 5.906
+ },
+ {
+  "id": "k30-bub1",
+  "kare": "k30",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "İyi ki kalanı unutmadık!",
+  "konusma": "İyi ki kalanı unutmadık!",
+  "kaynak": "kayıt",
+  "sure": 1.364
+ },
+ {
+  "id": "k31-bub0",
+  "kare": "k31",
+  "durum": 1,
+  "kim": "can",
+  "metin": "Ben de büyüyünce gezi planlayacağım!",
+  "konusma": "Ben de büyüyünce gezi planlayacağım!",
+  "kaynak": "kayıt",
+  "sure": 1.931
+ },
+ {
+  "id": "k31-bub1",
+  "kare": "k31",
+  "durum": 2,
+  "kim": "nene",
+  "metin": "O zaman kalanları unutma!",
+  "konusma": "O zaman kalanları unutma!",
+  "kaynak": "kayıt",
+  "sure": 1.566
+ },
+ {
+  "id": "k32-cap",
+  "kare": "k32",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Sıra sende, gezi planlayıcısı! Sınıfınla bir gezi planla. Sınıfındaki öğrenci ve öğretmen sayısını yaz. Bir minibüs on altı kişilik. Kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla. Bonus: bir minibüs günlük on dört bin lira ise toplam ne tutar?",
+  "konusma": "Sıra sende, gezi planlayıcısı! Sınıfınla bir gezi planla. Sınıfındaki öğrenci ve öğretmen sayısını yaz. Bir minibüs on altı kişilik. Kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla. Bonus: bir minibüs günlük on dört bin lira ise toplam ne tutar?",
+  "kaynak": "kayıt",
+  "sure": 16.869
+ },
+ {
+  "id": "kisim1-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "can",
+  "metin": "Elif'in hızlı çözümü büyük bir sürpriz getirecek!",
+  "konusma": "[excited] Eyvah! Bu minibüs işi göründüğü kadar kolay değil!",
+  "kaynak": "kayıt",
+  "sure": 3.351
+ },
+ {
+  "id": "kisim2-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "deniz",
+  "metin": "33 kişi, 16 kişilik minibüsler!",
+  "konusma": "[excited] Otuz üç kişi, on altı kişilik minibüsler. Hadi çözelim!",
+  "kaynak": "kayıt",
+  "sure": 3.349
+ },
+ {
+  "id": "kisim2-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "elif",
+  "metin": "50 000 TL'lik bütçe tehlikede!",
+  "konusma": "[excited] Minibüsler tamam. Ama asıl zor kısım şimdi başlıyor: para!",
+  "kaynak": "kayıt",
+  "sure": 4.273
+ },
+ {
+  "id": "kisim3-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "elif",
+  "metin": "Sıra paraya geldi!",
+  "konusma": "[excited] Sıra paraya geldi. Elli bin lira, kuruşu kuruşuna!",
+  "kaynak": "kayıt",
+  "sure": 3.359
+ },
+ {
+  "id": "kisim3-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "nene",
+  "metin": "Nene'nin şişe bilmecesi geliyor!",
+  "konusma": "[mischievously] Durun bakalım çocuklar, benim de bir bilmecem var!",
+  "kaynak": "kayıt",
+  "sure": 3.102
+ },
+ {
+  "id": "kisim4-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "nene",
+  "metin": "Nene'nin bilmecesi!",
+  "konusma": "[warmly] Otuz üç kişiye otuz üç şişe su. Bakalım kaç koli lazım!",
+  "kaynak": "kayıt",
+  "sure": 3.95
+ },
+ {
+  "id": "kisim4-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "can",
+  "metin": "Yeni macera çok yakında!",
+  "konusma": "[excited] Gezi harikaydı! Sıradaki maceraya hazır olun!",
+  "kaynak": "kayıt",
+  "sure": 3.439
+ }
+]

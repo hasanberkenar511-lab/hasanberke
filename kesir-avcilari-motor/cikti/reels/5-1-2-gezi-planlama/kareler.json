@@ -1,0 +1,1207 @@
+{
+ "bolum": "5-1-2-gezi-planlama",
+ "scale": 3.0,
+ "kareler": [
+  {
+   "num": "1",
+   "W": 820,
+   "H": 470,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Şenlikten bir hafta sonra güzel bir haber geldi.",
+     "text": "Şenlikten bir hafta sonra güzel bir haber geldi.",
+     "x": 2,
+     "y": 431.90625,
+     "w": 400.3125,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g1-0",
+     "who": "ayse",
+     "html": "Sınıfımız bilim müzesine gidiyor!",
+     "text": "Sınıfımız bilim müzesine gidiyor!",
+     "x": 602,
+     "y": 24,
+     "w": 210,
+     "h": 73.25,
+     "tail": {
+      "x": 407,
+      "y": 85.9000015258789,
+      "w": 230.0999755859375,
+      "h": 164.20001220703125
+     }
+    }
+   ],
+   "id": "k01",
+   "sayfa": "Main"
+  },
+  {
+   "num": "2",
+   "W": 403,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g2-0",
+     "who": "elif",
+     "html": "Biz! Deniz'le ben!",
+     "text": "Biz! Deniz'le ben!",
+     "x": 10,
+     "y": 10,
+     "w": 158,
+     "h": 73.25,
+     "tail": {
+      "x": 65.30000305175781,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 77.20001220703125
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g2-1",
+     "who": "ayse",
+     "html": "Planı yapacak bir ekip lazım. Gönüllü var mı?",
+     "text": "Planı yapacak bir ekip lazım. Gönüllü var mı?",
+     "x": 182,
+     "y": 10,
+     "w": 215,
+     "h": 98.875,
+     "tail": {
+      "x": 304.1000061035156,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 43
+     }
+    }
+   ],
+   "id": "k02",
+   "sayfa": "Main"
+  },
+  {
+   "num": "3",
+   "W": 403,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g3-0",
+     "who": "elif",
+     "html": "Kaç minibüs tutacağız, ne kadar para gerekecek…",
+     "text": "Kaç minibüs tutacağız, ne kadar para gerekecek…",
+     "x": 10,
+     "y": 10,
+     "w": 222,
+     "h": 98.875,
+     "tail": {
+      "x": 72.0999755859375,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 69.39996337890625
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g3-1",
+     "who": "deniz",
+     "html": "Bir sürü soru var!",
+     "text": "Bir sürü soru var!",
+     "x": 239,
+     "y": 32,
+     "w": 158,
+     "h": 73.25,
+     "tail": {
+      "x": 328,
+      "y": 101.20001220703125,
+      "w": 18,
+      "h": 63.5
+     }
+    }
+   ],
+   "id": "k03",
+   "sayfa": "Main"
+  },
+  {
+   "num": "4",
+   "W": 820,
+   "H": 326,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Ekip ilk toplantısını teneffüste yaptı.",
+     "text": "Ekip ilk toplantısını teneffüste yaptı.",
+     "x": 2,
+     "y": 2,
+     "w": 317.765625,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g4-0",
+     "who": "can",
+     "html": "Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!",
+     "text": "Ben de gelebilir miyim? Minibüse binmeyi çok seviyorum!",
+     "x": 212,
+     "y": 58,
+     "w": 290,
+     "h": 98.875,
+     "tail": {
+      "x": 205,
+      "y": 143.9000244140625,
+      "w": 37.70001220703125,
+      "h": 18
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g4-1",
+     "who": "deniz",
+     "html": "Sen 2. sınıfsın Can. Ama planı birlikte yapabiliriz!",
+     "text": "Sen 2. sınıfsın Can. Ama planı birlikte yapabiliriz!",
+     "x": 522,
+     "y": 10,
+     "w": 290,
+     "h": 73.25,
+     "tail": {
+      "x": 691.5,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 37.79998779296875
+     }
+    }
+   ],
+   "id": "k04",
+   "sayfa": "Main"
+  },
+  {
+   "num": "5",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Akşam, Nene'nin evinde plan masası kuruldu.",
+     "text": "Akşam, Nene'nin evinde plan masası kuruldu.",
+     "x": 2,
+     "y": 2,
+     "w": 390.515625,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g5-0",
+     "who": "nene",
+     "html": "Önce ne bildiğinizi yazın. Sonra ne aradığınızı.",
+     "text": "Önce ne bildiğinizi yazın. Sonra ne aradığınızı.",
+     "x": 252,
+     "y": 46,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 230.20001220703125,
+      "y": 108.5,
+      "w": 57.79998779296875,
+      "h": 52.600006103515625
+     }
+    }
+   ],
+   "id": "k05",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "6",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g6-0",
+     "who": "deniz",
+     "html": "Verilenler: 31 öğrenci, 2 öğretmen. Bir minibüs 16 kişilik.",
+     "text": "Verilenler: 31 öğrenci, 2 öğretmen. Bir minibüs 16 kişilik.",
+     "x": 10,
+     "y": 10,
+     "w": 300,
+     "h": 98.875,
+     "tail": {
+      "x": 272,
+      "y": 100.70001220703125,
+      "w": 48.899993896484375,
+      "h": 82.20001220703125
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Verilenler:</b> bildiklerimiz. <b>İstenen:</b> bulmamız gereken.",
+     "text": "Verilenler: bildiklerimiz. İstenen: bulmamız gereken.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 351.109375,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k06",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "7",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g7-0",
+     "who": "elif",
+     "html": "İstenen: kaç minibüs lazım?",
+     "text": "İstenen: kaç minibüs lazım?",
+     "x": 10,
+     "y": 10,
+     "w": 180,
+     "h": 73.25,
+     "tail": {
+      "x": 63.4000244140625,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 83.70001220703125
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g7-1",
+     "who": "can",
+     "html": "Önce kaç kişi olduğunuzu bulmalısınız!",
+     "text": "Önce kaç kişi olduğunuzu bulmalısınız!",
+     "x": 201,
+     "y": 56,
+     "w": 196,
+     "h": 98.875,
+     "tail": {
+      "x": 339.4000244140625,
+      "y": 150.9000244140625,
+      "w": 18,
+      "h": 54.29998779296875
+     }
+    }
+   ],
+   "id": "k07",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "8",
+   "W": 820,
+   "H": 392,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g8-0",
+     "who": "deniz",
+     "html": "Toplam 33 kişi. Şimdi 33 kişiyi 16'şar kişilik minibüslere ayıracağız.",
+     "text": "Toplam 33 kişi. Şimdi 33 kişiyi 16'şar kişilik minibüslere ayıracağız.",
+     "x": 222,
+     "y": 16,
+     "w": 400,
+     "h": 73.25,
+     "tail": {
+      "x": 163.60000610351562,
+      "y": 79.0999755859375,
+      "w": 95,
+      "h": 100.10003662109375
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Hangi işlem? “Kaç tane 16'lık grup?” sorusu <b>bölmeyi</b> gösterir.",
+     "text": "Hangi işlem? “Kaç tane 16'lık grup?” sorusu bölmeyi gösterir.",
+     "x": 2,
+     "y": 351.90625,
+     "w": 509.515625,
+     "h": 38.09375,
+     "tail": null
+    }
+   ],
+   "id": "k08",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "9",
+   "W": 820,
+   "H": 400,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g9-0",
+     "who": "deniz",
+     "html": "Yani soru şu: 33 kişiyi 16 kişilik minibüslere yerleştirirsek kaç minibüs gerekir?",
+     "text": "Yani soru şu: 33 kişiyi 16 kişilik minibüslere yerleştirirsek kaç minibüs gerekir?",
+     "x": 262,
+     "y": 22,
+     "w": 420,
+     "h": 98.875,
+     "tail": {
+      "x": 199.8000030517578,
+      "y": 109,
+      "w": 96.59999084472656,
+      "h": 59.19999694824219
+     }
+    }
+   ],
+   "id": "k09",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "10",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g10-0",
+     "who": "elif",
+     "html": "Tahmin edelim: 2 minibüs 32 kişi, 3 minibüs 48 kişi alır. 33, 32'ye çok yakın!",
+     "text": "Tahmin edelim: 2 minibüs 32 kişi, 3 minibüs 48 kişi alır. 33, 32'ye çok yakın!",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 98.875,
+     "tail": {
+      "x": 92.19999694824219,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 60.5
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Tahmin:</b> Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.",
+     "text": "Tahmin: Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.",
+     "x": 2,
+     "y": 295.71875,
+     "w": 351.109375,
+     "h": 82.28125,
+     "tail": null
+    }
+   ],
+   "id": "k10",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "11",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g11-0",
+     "who": "deniz",
+     "html": "Her minibüsü 16 kutucukla çizelim. Böylece görebiliriz.",
+     "text": "Her minibüsü 16 kutucukla çizelim. Böylece görebiliriz.",
+     "x": 10,
+     "y": 10,
+     "w": 290,
+     "h": 73.25,
+     "tail": {
+      "x": 261.70001220703125,
+      "y": 75.79998779296875,
+      "w": 49.0999755859375,
+      "h": 102.4000244140625
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Problemi <b>şekil, tablo ya da sayı doğrusuyla</b> göstermek çözümü kolaylaştırır.",
+     "text": "Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.",
+     "x": 2,
+     "y": 295.71875,
+     "w": 351.109375,
+     "h": 82.28125,
+     "tail": null
+    }
+   ],
+   "id": "k11",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "12",
+   "W": 820,
+   "H": 356,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Elif işlemi kendisi yapmak istedi.",
+     "text": "Elif işlemi kendisi yapmak istedi.",
+     "x": 2,
+     "y": 2,
+     "w": 287.203125,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g12-0",
+     "who": "elif",
+     "html": "Şekil uzun sürer. Ben bölme yaparım, daha hızlı!",
+     "text": "Şekil uzun sürer. Ben bölme yaparım, daha hızlı!",
+     "x": 322,
+     "y": 42,
+     "w": 250,
+     "h": 98.875,
+     "tail": {
+      "x": 559.2000122070312,
+      "y": 120.79998779296875,
+      "w": 17.5999755859375,
+      "h": 15.9000244140625
+     }
+    }
+   ],
+   "id": "k12",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "13",
+   "W": 820,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g13-0",
+     "who": "elif",
+     "html": "33 bölü 16, bölüm 2. <b>2 minibüs</b> yeter!",
+     "text": "33 bölü 16, bölüm 2. 2 minibüs yeter!",
+     "x": 222,
+     "y": 24,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 186.10000610351562,
+      "y": 86.5,
+      "w": 71.79998779296875,
+      "h": 64.60000610351562
+     }
+    }
+   ],
+   "id": "k13",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "14",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g14-0",
+     "who": "can",
+     "html": "Abla, kalan 1 kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?",
+     "text": "Abla, kalan 1 kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?",
+     "x": 10,
+     "y": 10,
+     "w": 250,
+     "h": 124.5,
+     "tail": {
+      "x": 91.10000610351562,
+      "y": 130.5,
+      "w": 18,
+      "h": 62.70001220703125
+     }
+    }
+   ],
+   "id": "k14",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "15",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Şema, işlemin söylemediğini gösteriyor.",
+     "text": "Şema, işlemin söylemediğini gösteriyor.",
+     "x": 2,
+     "y": 2,
+     "w": 279.296875,
+     "h": 58.1875,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g15-0",
+     "who": "elif",
+     "html": "1 kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.",
+     "text": "1 kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.",
+     "x": 14,
+     "y": 66,
+     "w": 250,
+     "h": 124.5,
+     "tail": {
+      "x": 232.0999755859375,
+      "y": 177.70001220703125,
+      "w": 63.70001220703125,
+      "h": 21.79998779296875
+     }
+    }
+   ],
+   "id": "k15",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "16",
+   "W": 820,
+   "H": 416,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g16-0",
+     "who": "elif",
+     "html": "Kalan 1 kişi için bir minibüs daha lazım: <b>3 minibüs</b>.",
+     "text": "Kalan 1 kişi için bir minibüs daha lazım: 3 minibüs.",
+     "x": 222,
+     "y": 18,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 165.5,
+      "y": 80.20001220703125,
+      "w": 92,
+      "h": 74.5
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g16-1",
+     "who": "deniz",
+     "html": "Tek kişi bile kalsa yeni bir minibüs gerekiyor!",
+     "text": "Tek kişi bile kalsa yeni bir minibüs gerekiyor!",
+     "x": 538,
+     "y": 18,
+     "w": 230,
+     "h": 98.875,
+     "tail": {
+      "x": 689,
+      "y": 112.9000244140625,
+      "w": 18,
+      "h": 31.5
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Bölmede <b>kalan</b> önemlidir. Herkesin binmesi gerekiyorsa kalan 1 bile olsa bir grup daha gerekir.",
+     "text": "Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa kalan 1 bile olsa bir grup daha gerekir.",
+     "x": 2,
+     "y": 353.8125,
+     "w": 718.078125,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k16",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "17",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Sıra paraya geldi.",
+     "text": "Sıra paraya geldi.",
+     "x": 2,
+     "y": 2,
+     "w": 166.546875,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g17-0",
+     "who": "ayse",
+     "html": "Fiyatlar burada. Toplam masrafı siz bulun bakalım.",
+     "text": "Fiyatlar burada. Toplam masrafı siz bulun bakalım.",
+     "x": 238,
+     "y": 46,
+     "w": 290,
+     "h": 73.25,
+     "tail": {
+      "x": 199.6999969482422,
+      "y": 107.10000610351562,
+      "w": 72.19999694824219,
+      "h": 41
+     }
+    }
+   ],
+   "id": "k17",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "18",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g18-0",
+     "who": "elif",
+     "html": "Öğrenci biletleri 31&nbsp;× 160&nbsp;= 4&nbsp;960. Tahminim 4&nbsp;800'dü, yakın! Öğretmenlerle 5&nbsp;860 TL.",
+     "text": "Öğrenci biletleri 31 × 160 = 4 960. Tahminim 4 800'dü, yakın! Öğretmenlerle 5 860 TL.",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 98.875,
+     "tail": {
+      "x": 86.0999984741211,
+      "y": 104.9000244140625,
+      "w": 18.00000762939453,
+      "h": 72.89996337890625
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Sonucu tahminle karşılaştırmak hatayı erken yakalar.",
+     "text": "Sonucu tahminle karşılaştırmak hatayı erken yakalar.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 351.109375,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k18",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "19",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g19-0",
+     "who": "deniz",
+     "html": "Üç minibüs: 14&nbsp;000&nbsp;+ 14&nbsp;000&nbsp;+ 14&nbsp;000&nbsp;= 42&nbsp;000.",
+     "text": "Üç minibüs: 14 000 + 14 000 + 14 000 = 42 000.",
+     "x": 10,
+     "y": 10,
+     "w": 222,
+     "h": 98.875,
+     "tail": {
+      "x": 75.9000244140625,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 78.699951171875
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g19-1",
+     "who": "can",
+     "html": "Aynı sayıyı üç kere mi yazdın? Çarpsana!",
+     "text": "Aynı sayıyı üç kere mi yazdın? Çarpsana!",
+     "x": 237,
+     "y": 10,
+     "w": 160,
+     "h": 124.5,
+     "tail": {
+      "x": 335.29998779296875,
+      "y": 130.5,
+      "w": 18,
+      "h": 79.4000244140625
+     }
+    }
+   ],
+   "id": "k19",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "20",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g20-0",
+     "who": "elif",
+     "html": "Can haklı. 14&nbsp;000, 14 tane bin demek. 14&nbsp;× 3&nbsp;= 42, yani 42 bin.",
+     "text": "Can haklı. 14 000, 14 tane bin demek. 14 × 3 = 42, yani 42 bin.",
+     "x": 234,
+     "y": 16,
+     "w": 340,
+     "h": 73.25,
+     "tail": {
+      "x": 176.39999389648438,
+      "y": 78.0999755859375,
+      "w": 93.10000610351562,
+      "h": 74.60003662109375
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Kısa yol:</b> Tekrar eden toplama yerine çarpma; binlikleri gruplayarak zihinden hesap.",
+     "text": "Kısa yol: Tekrar eden toplama yerine çarpma; binlikleri gruplayarak zihinden hesap.",
+     "x": 2,
+     "y": 335.90625,
+     "w": 682.203125,
+     "h": 38.09375,
+     "tail": null
+    }
+   ],
+   "id": "k20",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "21",
+   "W": 403,
+   "H": 400,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g21-0",
+     "who": "deniz",
+     "html": "Biletler ve minibüsler birlikte 47&nbsp;860 TL.",
+     "text": "Biletler ve minibüsler birlikte 47 860 TL.",
+     "x": 10,
+     "y": 10,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 271.20001220703125,
+      "y": 77.30000305175781,
+      "w": 33.5999755859375,
+      "h": 116.19999694824219
+     }
+    }
+   ],
+   "id": "k21",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "22",
+   "W": 403,
+   "H": 400,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g22-0",
+     "who": "ayse",
+     "html": "Okul aile birliği 50&nbsp;000 TL ayırdı. Yetiyor mu?",
+     "text": "Okul aile birliği 50 000 TL ayırdı. Yetiyor mu?",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 73.25,
+     "tail": {
+      "x": 97.9000244140625,
+      "y": 79.19999694824219,
+      "w": 18,
+      "h": 78.30000305175781
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g22-1",
+     "who": "elif",
+     "html": "Yetiyor, 2&nbsp;140 TL de artıyor!",
+     "text": "Yetiyor, 2 140 TL de artıyor!",
+     "x": 187,
+     "y": 98,
+     "w": 210,
+     "h": 73.25,
+     "tail": {
+      "x": 308.9000244140625,
+      "y": 167.1999969482422,
+      "w": 18,
+      "h": 28.300003051757812
+     }
+    }
+   ],
+   "id": "k22",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "23",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g23-0",
+     "who": "deniz",
+     "html": "Herkese yemek: 33&nbsp;× 245&nbsp;= 8&nbsp;085 TL. Artan paranın üç katından fazla!",
+     "text": "Herkese yemek: 33 × 245 = 8 085 TL. Artan paranın üç katından fazla!",
+     "x": 392,
+     "y": 28,
+     "w": 240,
+     "h": 124.5,
+     "tail": {
+      "x": 620.7000122070312,
+      "y": 129.20001220703125,
+      "w": 15.29998779296875,
+      "h": 16.5
+     }
+    }
+   ],
+   "id": "k23",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "24",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Ekip bir yol işe yaramayınca yenisini aradı.",
+     "text": "Ekip bir yol işe yaramayınca yenisini aradı.",
+     "x": 2,
+     "y": 2,
+     "w": 364.078125,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g24-0",
+     "who": "elif",
+     "html": "Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam 50&nbsp;000.",
+     "text": "Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam 50 000.",
+     "x": 224,
+     "y": 42,
+     "w": 400,
+     "h": 124.5,
+     "tail": {
+      "x": 179.89999389648438,
+      "y": 139.70001220703125,
+      "w": 50.100006103515625,
+      "h": 19.79998779296875
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Kontrol:</b> Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.",
+     "text": "Kontrol: Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.",
+     "x": 2,
+     "y": 335.90625,
+     "w": 648.046875,
+     "h": 38.09375,
+     "tail": null
+    }
+   ],
+   "id": "k24",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "25",
+   "W": 403,
+   "H": 400,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Akşam Nene bir soru daha sordu.",
+     "text": "Akşam Nene bir soru daha sordu.",
+     "x": 2,
+     "y": 339.8125,
+     "w": 279.296875,
+     "h": 58.1875,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g25-0",
+     "who": "nene",
+     "html": "33 kişiye birer şişe su. Kolide 12 şişe var. Kaç koli alalım?",
+     "text": "33 kişiye birer şişe su. Kolide 12 şişe var. Kaç koli alalım?",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 73.25,
+     "tail": {
+      "x": 103.5,
+      "y": 79.19999694824219,
+      "w": 18,
+      "h": 77.69999694824219
+     }
+    }
+   ],
+   "id": "k25",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "26",
+   "W": 403,
+   "H": 400,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g26-0",
+     "who": "deniz",
+     "html": "2 koli 24 şişe eder, 9 kişi susuz kalır. Bu yüzden <b>3 koli</b>! 36&nbsp;× 15&nbsp;= 540 TL, artan paramız yetiyor.",
+     "text": "2 koli 24 şişe eder, 9 kişi susuz kalır. Bu yüzden 3 koli! 36 × 15 = 540 TL, artan paramız yetiyor.",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 98.875,
+     "tail": {
+      "x": 299.0999755859375,
+      "y": 104.89999389648438,
+      "w": 18,
+      "h": 77.90000915527344
+     }
+    }
+   ],
+   "id": "k26",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "27",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g27-0",
+     "who": "nene",
+     "html": "33 poğaça, tepside 12 yer. Kaç tepsi tam dolar?",
+     "text": "33 poğaça, tepside 12 yer. Kaç tepsi tam dolar?",
+     "x": 14,
+     "y": 14,
+     "w": 250,
+     "h": 98.875,
+     "tail": {
+      "x": 136,
+      "y": 85.9000244140625,
+      "w": 124.89999389648438,
+      "h": 21.39996337890625
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g27-1",
+     "who": "elif",
+     "html": "Burada soru farklı: kaç tepsi <b>tam</b> dolar? 2 tepsi. Kalan 9 poğaça bir tepsiyi doldurmaz.",
+     "text": "Burada soru farklı: kaç tepsi tam dolar? 2 tepsi. Kalan 9 poğaça bir tepsiyi doldurmaz.",
+     "x": 442,
+     "y": 14,
+     "w": 370,
+     "h": 98.875,
+     "tail": {
+      "x": 664.7999877929688,
+      "y": 108.9000244140625,
+      "w": 18,
+      "h": 21.0999755859375
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Kalanı sorunun ne istediğine göre yorumlarız:</b> Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.",
+     "text": "Kalanı sorunun ne istediğine göre yorumlarız: Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 718.078125,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k27",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "28",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g28-0",
+     "who": "deniz",
+     "html": "Sinemada bir sırada 8 koltuk var. 33&nbsp;÷ 8&nbsp;= 4, kalan 1. Bu 1 kişi de oturacak, yani <b>5 sıra</b>. Kural tuttu!",
+     "text": "Sinemada bir sırada 8 koltuk var. 33 ÷ 8 = 4, kalan 1. Bu 1 kişi de oturacak, yani 5 sıra. Kural tuttu!",
+     "x": 16,
+     "y": 16,
+     "w": 236,
+     "h": 150.125,
+     "tail": {
+      "x": 120.30000305175781,
+      "y": 162.0999755859375,
+      "w": 18,
+      "h": 11
+     }
+    }
+   ],
+   "id": "k28",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "29",
+   "W": 820,
+   "H": 400,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Gezi sabahı okul önünde tam 3 minibüs vardı.",
+     "text": "Gezi sabahı okul önünde tam 3 minibüs vardı.",
+     "x": 2,
+     "y": 2,
+     "w": 390.546875,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "g29-0",
+     "who": "ayse",
+     "html": "Herkes yerinde mi? Planlama ekibi, harika iş!",
+     "text": "Herkes yerinde mi? Planlama ekibi, harika iş!",
+     "x": 222,
+     "y": 72,
+     "w": 290,
+     "h": 73.25,
+     "tail": {
+      "x": 167.39999389648438,
+      "y": 133.3000030517578,
+      "w": 88.80001831054688,
+      "h": 52
+     }
+    }
+   ],
+   "id": "k29",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "30",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g30-0",
+     "who": "deniz",
+     "html": "Öğretmenimiz herkesi eşit dağıttı: 33&nbsp;÷ 3&nbsp;= 11. Her minibüste 11 kişi!",
+     "text": "Öğretmenimiz herkesi eşit dağıttı: 33 ÷ 3 = 11. Her minibüste 11 kişi!",
+     "x": 10,
+     "y": 10,
+     "w": 236,
+     "h": 124.5,
+     "tail": {
+      "x": 90,
+      "y": 130.5,
+      "w": 18,
+      "h": 56.5
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g30-1",
+     "who": "elif",
+     "html": "İyi ki kalanı unutmadık!",
+     "text": "İyi ki kalanı unutmadık!",
+     "x": 251,
+     "y": 10,
+     "w": 146,
+     "h": 73.25,
+     "tail": {
+      "x": 321,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 106.5
+     }
+    }
+   ],
+   "id": "k30",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "31",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "g31-0",
+     "who": "can",
+     "html": "Ben de büyüyünce gezi planlayacağım!",
+     "text": "Ben de büyüyünce gezi planlayacağım!",
+     "x": 10,
+     "y": 10,
+     "w": 220,
+     "h": 73.25,
+     "tail": {
+      "x": 118.5999755859375,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 112.5
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "g31-1",
+     "who": "nene",
+     "html": "O zaman kalanları unutma!",
+     "text": "O zaman kalanları unutma!",
+     "x": 237,
+     "y": 10,
+     "w": 160,
+     "h": 98.875,
+     "tail": {
+      "x": 298.4000244140625,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 41.5999755859375
+     }
+    }
+   ],
+   "id": "k31",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "32",
+   "W": 820,
+   "H": 376,
+   "items": [],
+   "id": "k32",
+   "sayfa": "Sayfa8"
+  }
+ ],
+ "seri": "GEZİ PLANLAMA EKİBİ"
+}

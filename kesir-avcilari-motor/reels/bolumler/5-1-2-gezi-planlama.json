@@ -1,0 +1,76 @@
+{
+  "baslik": "Gezi Planlama Ekibi",
+  "bolum_no": 2,
+  "sinif": 5,
+  "kod": "MAT.5.1.2",
+  "anlatim": "sessiz",
+  "kavram_notu_sesi": "ayse",
+  "etkinlik_sesi": "elif",
+  "kisimlar": [
+    {
+      "no": 1,
+      "kareler": ["k01", "k08"],
+      "acilis": null,
+      "kapanis": {"kim": "can", "ses": "[excited] Eyvah! Bu minibüs işi göründüğü kadar kolay değil!",
+                  "baslik": "DEVAMI GELECEK!", "alt": "Elif'in hızlı çözümü büyük bir sürpriz getirecek!"}
+    },
+    {
+      "no": 2,
+      "kareler": ["k09", "k16"],
+      "acilis": {"kim": "deniz", "metin": "33 kişi, 16 kişilik minibüsler!", "ses": "[excited] Otuz üç kişi, on altı kişilik minibüsler. Hadi çözelim!"},
+      "kapanis": {"kim": "elif", "ses": "[excited] Minibüsler tamam. Ama asıl zor kısım şimdi başlıyor: para!",
+                  "baslik": "DEVAMI GELECEK!", "alt": "50 000 TL'lik bütçe tehlikede!"}
+    },
+    {
+      "no": 3,
+      "kareler": ["k17", "k24"],
+      "acilis": {"kim": "elif", "metin": "Sıra paraya geldi!", "ses": "[excited] Sıra paraya geldi. Elli bin lira, kuruşu kuruşuna!"},
+      "kapanis": {"kim": "nene", "ses": "[mischievously] Durun bakalım çocuklar, benim de bir bilmecem var!",
+                  "baslik": "DEVAMI GELECEK!", "alt": "Nene'nin şişe bilmecesi geliyor!"}
+    },
+    {
+      "no": 4,
+      "kareler": ["k25", "k32"],
+      "acilis": {"kim": "nene", "metin": "Nene'nin bilmecesi!", "ses": "[warmly] Otuz üç kişiye otuz üç şişe su. Bakalım kaç koli lazım!"},
+      "kapanis": {"kim": "can", "ses": "[excited] Gezi harikaydı! Sıradaki maceraya hazır olun!",
+                  "baslik": "BÖLÜM SONU!", "alt": "Yeni macera çok yakında!"}
+    }
+  ],
+  "konusma": {
+    "k04-bub1": "Sen ikinci sınıfsın Can. Ama planı birlikte yapabiliriz!",
+    "k06-bub0": "Verilenler: otuz bir öğrenci, iki öğretmen. Bir minibüs on altı kişilik.",
+    "k08-bub0": "Toplam otuz üç kişi. Şimdi otuz üç kişiyi on altışar kişilik minibüslere ayıracağız.",
+    "k08-tag": "Hangi işlem? Kaç tane on altılık grup, sorusu bölmeyi gösterir.",
+    "k10-bub0": "Tahmin edelim: iki minibüs otuz iki kişi, üç minibüs kırk sekiz kişi alır. Otuz üç, otuz ikiye çok yakın!",
+    "k10-tag": "Önce yaklaşık sonucu bul. Sonuç tahmine uymuyorsa işlemi kontrol et.",
+    "k11-bub0": "Her minibüsü on altı kutucukla çizelim. Böylece görebiliriz.",
+    "k11-tag": "Problemi şekil, tablo ya da sayı doğrusuyla göstermek çözümü kolaylaştırır.",
+    "k13-bub0": "Otuz üç bölü on altı, bölüm iki. İki minibüs yeter!",
+    "k14-bub0": "Abla, kalan bir kişi kim olacak? Ayşe Öğretmen yürüyerek mi gelecek?",
+    "k15-bub0": "Bir kişi kaldırımda kalıyor! Minibüste herkesin bir koltuğu olmalı.",
+    "k16-bub0": "Kalan bir kişi için bir minibüs daha lazım: üç minibüs.",
+    "k16-tag": "Bölmede kalan önemlidir. Herkesin binmesi gerekiyorsa, kalan bir bile olsa bir grup daha gerekir.",
+    "k18-bub0": "Öğrenci biletleri: otuz bir çarpı yüz altmış, dört bin dokuz yüz altmış. Tahminim dört bin sekiz yüzdü, yakın! Öğretmenlerle beş bin sekiz yüz altmış lira.",
+    "k18-tag": "Sonucu tahminle karşılaştırmak hatayı erken yakalar.",
+    "k19-bub0": "Üç minibüs: on dört bin, artı on dört bin, artı on dört bin, eşittir kırk iki bin.",
+    "k20-bub0": "Can haklı. On dört bin, on dört tane bin demek. On dört çarpı üç, kırk iki. Yani kırk iki bin.",
+    "k20-tag": "Kısa yol: tekrar eden toplama yerine çarpma. Binlikleri gruplayarak zihinden hesapla.",
+    "k21-bub0": "Biletler ve minibüsler birlikte kırk yedi bin sekiz yüz altmış lira.",
+    "k22-bub0": "Okul aile birliği elli bin lira ayırdı. Yetiyor mu?",
+    "k22-bub1": "Yetiyor, iki bin yüz kırk lira da artıyor!",
+    "k23-bub0": "Herkese yemek: otuz üç çarpı iki yüz kırk beş, sekiz bin seksen beş lira. Artan paranın üç katından fazla!",
+    "k24-bub0": "Yemek bütçeyi aşıyor. Herkes beslenmesini getirsin, artan parayla su alalım. Hesap da doğru: toplamı tam elli bin.",
+    "k24-tag": "Çıkarmayı toplama ile sına. Bir plan sonuç vermezse stratejiyi değiştir.",
+    "k25-bub0": "Otuz üç kişiye birer şişe su. Kolide on iki şişe var. Kaç koli alalım?",
+    "k26-bub0": "İki koli yirmi dört şişe eder, dokuz kişi susuz kalır. Bu yüzden üç koli! Otuz altı çarpı on beş, beş yüz kırk lira. Artan paramız yetiyor.",
+    "k27-bub0": "Otuz üç poğaça, tepside on iki yer. Kaç tepsi tam dolar?",
+    "k27-bub1": "Burada soru farklı: kaç tepsi tam dolar? İki tepsi. Kalan dokuz poğaça bir tepsiyi doldurmaz.",
+    "k27-tag": "Kalanı, sorunun ne istediğine göre yorumlarız. Herkes yer bulmalıysa bir grup daha eklenir. Tam dolan grup soruluyorsa kalan sayılmaz.",
+    "k28-bub0": "Sinemada bir sırada sekiz koltuk var. Otuz üç bölü sekiz, dört, kalan bir. Bu bir kişi de oturacak, yani beş sıra. Kural tuttu!",
+    "k30-bub0": "Öğretmenimiz herkesi eşit dağıttı: otuz üç bölü üç, on bir. Her minibüste on bir kişi!",
+    "k32-cap": "Sıra sende, gezi planlayıcısı! Sınıfınla bir gezi planla. Sınıfındaki öğrenci ve öğretmen sayısını yaz. Bir minibüs on altı kişilik. Kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla. Bonus: bir minibüs günlük on dört bin lira ise toplam ne tutar?"
+  },
+  "gosterim": {
+    "k32-cap": "Sınıfınla bir gezi planla. Öğrenci ve öğretmen sayısını yaz. Bir minibüs <b>16 kişilik</b>: kaç minibüs gerekir? Kalanı nasıl yorumladığını açıkla.<div style='margin-top:14px;color:#4F46E5'><b>Bonus:</b> Bir minibüs günlük 14 000 TL ise toplam ne tutar?</div>"
+  }
+}

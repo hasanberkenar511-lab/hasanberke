@@ -24,7 +24,7 @@ CAST = {
     "can":      ("fettah",    8, 0.92),
     "ziyaretci":("fahrettin", 4, 0.95),
 }
-AD = {"anlatici": "Anlatıcı", "ayse": "Ayşe Öğretmen", "nene": "Nene", "elif": "Elif", "deniz": "Deniz", "can": "Can", "ziyaretci": "Ziyaretçi"}
+AD = {"sessiz": "(sessiz yazı)", "anlatici": "Anlatıcı", "ayse": "Ayşe Öğretmen", "nene": "Nene", "elif": "Elif", "deniz": "Deniz", "can": "Can", "ziyaretci": "Ziyaretçi"}
 
 # ---------- Türkçe sayı okuma (geçersiz kılınmayan satırlar için) ----------
 BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
@@ -44,6 +44,10 @@ def sayi_oku(n):
         n //= 1000; i += 1
     return " ".join(parts)
 def normalize(t):
+    t = re.sub(r"<[^>]+>", "", t)
+    t = t.replace("×", " çarpı ").replace("÷", " bölü ").replace("=", " eşittir ").replace(" + ", " artı ")
+    t = re.sub(r"\bTL\b", "lira", t)
+    t = re.sub(r"(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)'(\w+)", lambda m: sayi_oku(int(re.sub(r"\D", "", m.group(1)))) + m.group(2), t)
     t = re.sub(r"(\d+)/(\d+)", lambda m: f"{sayi_oku(int(m.group(2)))}de {sayi_oku(int(m.group(1)))}", t)
     t = re.sub(r"\b000\b", "üç sıfır", t)
     t = re.sub(r"\d{1,3}(?:[  ]\d{3})+|\d+", lambda m: sayi_oku(int(re.sub(r"\D", "", m.group(0)))), t)
@@ -52,6 +56,13 @@ def normalize(t):
     return re.sub(r"\s+", " ", t).strip()
 
 # ---------- replik listesi ----------
+# anlatim: "sesli" -> anlatıcı kutuları anlatıcı sesiyle okunur (eski bölümler)
+#          "sessiz" -> anlatıcı kutuları yalnızca yazı olarak görünür; kavram notunu ve etkinliği karakterler okur
+SESSIZ = CFG.get("anlatim", "sesli") == "sessiz"
+TAG_SES = CFG.get("kavram_notu_sesi", "anlatici")
+ETK_SES = CFG.get("etkinlik_sesi", "anlatici")
+def sessiz_sure(t):
+    return round(min(max(0.6 + 0.025 * len(t), 1.0), 1.8), 2)
 lines = []
 for k in MAN["kareler"]:
     bi = 0
@@ -64,13 +75,16 @@ for k in MAN["kareler"]:
             lid = f"{k['id']}-bub{bi}"; bi += 1
             who = it["who"] or "ziyaretci"
         else:
-            lid = f"{k['id']}-{it['kind']}"; who = "anlatici"
+            lid = f"{k['id']}-{it['kind']}"
+            who = ETK_SES if it.get("sentetik") else TAG_SES if it["kind"] == "tag" else ("sessiz" if SESSIZ else "anlatici")
         speech = CFG["konusma"].get(lid) or normalize(it["text"])
         lines.append(dict(id=lid, kare=k["id"], durum=n + 1, kim=who, metin=it["text"], konusma=speech))
 for p in CFG["kisimlar"]:
     for part in ("acilis", "kapanis"):
         if p.get(part):
-            lines.append(dict(id=f"kisim{p['no']}-{part}", kare="", durum=0, kim="anlatici", metin=p[part].get("metin") or p[part]["soru"], konusma=p[part]["ses"]))
+            q = p[part]
+            lines.append(dict(id=f"kisim{p['no']}-{part}", kare="", durum=0, kim=q.get("kim", "anlatici"),
+                              metin=q.get("metin") or q.get("soru") or q.get("alt", ""), konusma=q["ses"]))
 
 # ---------- ses ----------
 REC = os.path.join(OUT, "ses_kayit"); TAS = os.path.join(OUT, "ses_taslak"); FIN = os.path.join(OUT, "ses")
@@ -81,12 +95,14 @@ def piper(voice, text, path, length):
     if voice not in _models:
         _models[voice] = PiperVoice.load(os.path.join(VOICES, voice + ".onnx"), config_path=os.path.join(VOICES, voice + ".onnx.json"))
     with wave.open(path, "wb") as w:
-        _models[voice].synthesize_wav(text, w, syn_config=SynthesisConfig(length_scale=length, noise_scale=0.55, noise_w_scale=0.7))
+        _models[voice].synthesize_wav(re.sub(r"\[[^\]]*\]\s*", "", text), w, syn_config=SynthesisConfig(length_scale=length, noise_scale=0.55, noise_w_scale=0.7))
 
 def dur(path):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], capture_output=True, text=True).stdout)
 
 for L in lines:
+    if L["kim"] == "sessiz":
+        L["sure"], L["kaynak"] = sessiz_sure(L["metin"]), "sessiz"; continue
     out = os.path.join(FIN, L["id"] + ".wav")
     rec = next((os.path.join(REC, L["id"] + e) for e in (".wav", ".mp3", ".m4a", ".ogg") if os.path.exists(os.path.join(REC, L["id"] + e))), None)
     if rec:
@@ -109,6 +125,7 @@ with open(os.path.join(OUT, "seslendirme_metni.csv"), "w", newline="", encoding=
     w = csv.writer(f, delimiter=";")
     w.writerow(["dosya_adi", "kisim", "kim", "okunacak_metin", "balondaki_metin", "taslak_sure_sn"])
     for L in lines:
+        if L["kim"] == "sessiz": continue
         kno = next((p["no"] for p in CFG["kisimlar"] if L["kare"] and p["kareler"][0] <= L["kare"] <= p["kareler"][1]), L["id"][5] if L["id"].startswith("kisim") else "")
         w.writerow([L["id"] + ".wav", kno, AD[L["kim"]], L["konusma"], L["metin"], L["sure"]])
-print(len(lines), "replik;", sum(L["kaynak"] == "kayıt" for L in lines), "kayıt,", sum(L["kaynak"] == "taslak" for L in lines), "taslak")
+print(len(lines), "replik;", sum(L["kaynak"] == "sessiz" for L in lines), "sessiz,", sum(L["kaynak"] == "kayıt" for L in lines), "kayıt,", sum(L["kaynak"] == "taslak" for L in lines), "taslak")
