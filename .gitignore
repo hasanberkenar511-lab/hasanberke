@@ -1,2 +1,9 @@
 __pycache__/
 *.pyc
+# Reels ara dosyaları ve videolar (büyük)
+kesir-avcilari-motor/cikti/reels/*/kareler/
+kesir-avcilari-motor/cikti/reels/*/ses/
+kesir-avcilari-motor/cikti/reels/*/ses_taslak/
+kesir-avcilari-motor/cikti/reels/*/grafik/
+kesir-avcilari-motor/cikti/reels/*/_*
+kesir-avcilari-motor/cikti/reels/*/*.mp4

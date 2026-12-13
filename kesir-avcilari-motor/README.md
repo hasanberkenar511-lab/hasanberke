@@ -14,6 +14,7 @@ TYMM matematik çizgi roman serisinin (1–7. sınıf) karakterlerini ve sayfala
 | `bolum_5_1_2.py` | 5. sınıf Tema 1, Bölüm 2: **Gezi Planlama Ekibi** (MAT.5.1.2), 32 kare / 8 sayfa. Çıktısı `cikti/tuval/5-1-2-gezi-planlama/`. Temanın ortak tuval dizini: `cikti/tuval/5-tema1-canvas.json`. |
 | `preview.py` | Sayfaları tarayıcıda açar, balon yüksekliklerini ölçüp `heights.json`'a yazar ve önizleme görsellerini (`cikti/onizleme`) üretir. |
 | `pdf.py` | 4 sayfayı 17 × 24 cm boyutunda tek bir PDF'te birleştirir (`cikti/pdf`). |
+| `reels/` | Bölümleri dikey Reels/Shorts videolarına çevirir (kareler, seslendirme, video). Ayrıntı: `reels/README.md`. |
 | `plan_calc.py` | Seri planındaki bölüm, kare ve sayfa hesapları. |
 | `fonts/` | Nunito ve Baloo 2 yazı tipleri (SIL Open Font License). Türkçe karakterleri destekler. |
 | `cikti/tuval/` | Claude tasarım tuvaline yüklenen `.dc.html` sayfaları ve `canvas.json`. |

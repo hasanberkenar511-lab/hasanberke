@@ -1,0 +1,90 @@
+{
+  "baslik": "Dev Sayılar Standı",
+  "bolum_no": 1,
+  "sinif": 5,
+  "kod": "MAT.5.1.1",
+  "kisimlar": [
+    {
+      "no": 1,
+      "kareler": [
+        "k01",
+        "k08"
+      ],
+      "acilis": null,
+      "kapanis": {
+        "soru": "149 600 000 sayısını sen okuyabilir misin?",
+        "alt": "Cevap 2. kısımda!",
+        "ses": "Yüz kırk dokuz, altı yüz, sıfır sıfır sıfır... Bu sayıyı sen okuyabilir misin? Cevap ikinci kısımda!"
+      }
+    },
+    {
+      "no": 2,
+      "kareler": [
+        "k09",
+        "k16"
+      ],
+      "acilis": {
+        "metin": "Güneş'e uzaklık dokuz basamaklı. Peki nasıl okunur?",
+        "ses": "Güneş'e uzaklık dokuz basamaklı bir sayı. Peki nasıl okunur?"
+      },
+      "kapanis": {
+        "soru": "Yedi milyar on iki nasıl yazılır?",
+        "alt": "Can'ın bilmece kartı 3. kısımda!",
+        "ses": "Yedi milyar on iki nasıl yazılır? Can'ın bilmece kartı üçüncü kısımda!"
+      }
+    },
+    {
+      "no": 3,
+      "kareler": [
+        "k17",
+        "k24"
+      ],
+      "acilis": {
+        "metin": "Sıfırlar yer tutar. Şimdi bilmece zamanı!",
+        "ses": "Sıfırlar yer tutar. Şimdi bilmece zamanı!"
+      },
+      "kapanis": {
+        "soru": "Sen bir kural bulabildin mi?",
+        "alt": "Tahminini 4. kısımla karşılaştır!",
+        "ses": "Sen bir kural bulabildin mi? Tahminini dördüncü kısımla karşılaştır!"
+      }
+    },
+    {
+      "no": 4,
+      "kareler": [
+        "k25",
+        "k32"
+      ],
+      "acilis": {
+        "metin": "Kuralı bulma zamanı!",
+        "ses": "Ve şimdi, kuralı bulma zamanı!"
+      },
+      "kapanis": {
+        "soru": "Yeni bölümde görüşmek üzere!",
+        "alt": "Kesir Avcıları",
+        "ses": "Yeni bölümde görüşmek üzere!"
+      }
+    }
+  ],
+  "konusma": {
+    "k01-cap": "Bilim şenliğine bir hafta var. Beş-Be sınıfının standı henüz bomboş.",
+    "k04-cap": "Altı basamağa kadar okuyabiliyorlar. Peki ya ötesi?",
+    "k06-bub0": "Aya uzaklık, üç yüz seksen dört bin dört yüz kilometre. Bunu biliyorum!",
+    "k07-bub0": "Güneş'e uzaklık... şu kocaman sayı kadar kilometre!",
+    "k09-bub0": "Sağdan üçer üçer ayırıyoruz: üç yüz seksen dört ve dört yüz. Soldaki bölüğün adı, bin.",
+    "k12-tag": "Birler, binler, milyonlar, milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.",
+    "k13-bub0": "Dört milyar beş yüz milyon. Kolay, yazdım bile!",
+    "k16-bub0": "Boş kalan bölüğü üç sıfırla doldurmalıymışım.",
+    "k16-tag": "Bir bölükte değer yoksa bile, o bölük üç sıfır diye yazılır. Sıfırlar, bölüğün yerini tutar.",
+    "k19-bub0": "O bölükler üç sıfır. Okurken adları söylenmiyor.",
+    "k19-tag": "Okunuşta, üç sıfır olan bölüğün adı söylenmez. Yazılışta ise üç sıfır yazılır.",
+    "k20-bub1": "Milyon bölüğü boş, bin bölüğü sıfır sıfır üç!",
+    "k26-bub0": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. Üç sıfır olan bölüğün adı söylenmez, yazarken yerine üç sıfır konur.",
+    "k32-cap": "Sıra sende, sayı avcısı! Evde, gazetede ya da internette yedi ile on iki basamak arası üç sayı bul. Her birini bölük tablosuna yerleştir ve okunuşunu yaz. Bonus: içinde üç sıfır bölüğü olan bir sayı bulabilir misin?",
+    "k05-cap": "Akşam, Nenenin evinde.",
+    "k07-bub1": "Ben saydım: tam tamına dokuz basamak!"
+  },
+  "gosterim": {
+    "k32-cap": "Evde, gazetede ya da internette <b>7 ile 12 basamak</b> arası üç sayı bul: nüfus, uzaklık, bütçe… Her birini bölük tablosuna yerleştir ve okunuşunu yaz.<div style='margin-top:14px;color:#4F46E5'><b>Bonus:</b> İçinde 000 bölüğü olan bir sayı bulabilir misin?</div>"
+  }
+}

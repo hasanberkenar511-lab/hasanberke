@@ -176,8 +176,9 @@ def panel(pid, x, y, w, h, scene, bubbles=(), cap=None, tag=None, extra_html="",
         key = f"{pid}-{i}"
         bh = HEIGHTS.get(key, est_h(b["t"], b["w"]))
         if b.get("to"):
-            tails += tail(b, bh, b["to"])
-        bh_html += f'<div class="bub" data-k="{key}" style="left: {b["x"]}px; top: {b["y"]}px; width: {b["w"]}px">{b["t"]}</div>'
+            tails += tail(b, bh, b["to"]).replace('<path ', f'<path data-tk="{key}" ', 1)
+        spk = getattr(b.get("to"), "name", "") or ""
+        bh_html += f'<div class="bub" data-k="{key}" data-who="{spk}" style="left: {b["x"]}px; top: {b["y"]}px; width: {b["w"]}px">{b["t"]}</div>'
     o = f'<div class="pn" style="left: {x}px; top: {y}px; width: {w}px; height: {h}px">'
     o += f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" aria-hidden="true">{scene}{tails}</svg>'
     o += bh_html + extra_html
@@ -193,8 +194,13 @@ def panel(pid, x, y, w, h, scene, bubbles=(), cap=None, tag=None, extra_html="",
 def b(t, x, y, w, to=None):
     return dict(t=t, x=x, y=y, w=w, to=to)
 
+class Who(tuple):
+    """Balon kuyruğunun hedefi; .name konuşan karakter (Reels seslendirmesi için)."""
+    def __new__(cls, items, name=""):
+        o = super().__new__(cls, items); o.name = name; return o
+
 def who(c):
-    return (c[1], c[2], c[3])
+    return Who((c[1], c[2], c[3]), getattr(c, "name", ""))
 
 DEFS = f'''<pattern id="tiles" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#FFF8EE"></rect><path d="M0 0.5 H22 M0.5 0 V22" stroke="#E8D3B5" stroke-width="1.5"></path></pattern>
 {char_symbols()}'''

@@ -1,0 +1,74 @@
+﻿dosya_adi;kisim;kim;okunacak_metin;balondaki_metin;taslak_sure_sn
+k01-cap.wav;1;Anlatıcı;Bilim şenliğine bir hafta var. Beş-Be sınıfının standı henüz bomboş.;Bilim şenliğine bir hafta var. 5-B'nin standı henüz bomboş.;3.541
+k01-bub0.wav;1;Ayşe Öğretmen;Her grup bir merak standı kuracak. Sizin konunuz ne olacak?;Her grup bir merak standı kuracak. Sizin konunuz ne olacak?;3.971
+k02-bub0.wav;1;Deniz;Uzay! Gezegenler, uzaklıklar, her şey!;Uzay! Gezegenler, uzaklıklar, her şey!;2.647
+k02-bub1.wav;1;Elif;Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?;Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?;3.39
+k03-bub0.wav;1;Can;Abla, sıfıra basmaya devam ettim, ekran doldu!;Abla, sıfıra basmaya devam ettim, ekran doldu!;3.181
+k03-bub1.wav;1;Elif;Bu kaç ki şimdi?;Bu kaç ki şimdi?;1.219
+k04-cap.wav;1;Anlatıcı;Altı basamağa kadar okuyabiliyorlar. Peki ya ötesi?;Altı basamağa kadar okuyabiliyorlar. Peki ötesi?;2.821
+k04-bub0.wav;1;Deniz;Altı basamaktan büyük sayılar nasıl okunur?;Altı basamaktan büyük sayılar nasıl okunur?;2.322
+k05-cap.wav;1;Anlatıcı;Akşam, Nenenin evinde.;Akşam, Nene'nin evinde.;1.533
+k05-bub0.wav;1;Nene;Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.;Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.;4.667
+k06-bub0.wav;1;Elif;Aya uzaklık, üç yüz seksen dört bin dört yüz kilometre. Bunu biliyorum!;Ay'a uzaklık 384 400 km. Bunu biliyorum: üç yüz seksen dört bin dört yüz.;4.537
+k07-bub0.wav;1;Deniz;Güneş'e uzaklık... şu kocaman sayı kadar kilometre!;Güneş'e uzaklık 149 600 000 km!;2.635
+k07-bub1.wav;1;Can;Ben saydım: tam tamına dokuz basamak!;Ben saydım, tam dokuz basamak!;2.318
+k08-cap.wav;1;Anlatıcı;Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.;Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.;3.587
+k08-bub0.wav;1;Elif;Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.;Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.;3.193
+k09-bub0.wav;2;Elif;Sağdan üçer üçer ayırıyoruz: üç yüz seksen dört ve dört yüz. Soldaki bölüğün adı, bin.;Sağdan üçer üçer ayırıyoruz: 384 ve 400. Soldaki bölüğün adı bin.;5.654
+k09-tag.wav;2;Anlatıcı;Bölük: sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.;Bölük: sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.;4.458
+k10-bub0.wav;2;Deniz;Güneş'in sayısı üç bölük oldu.;Güneş'in sayısı üç bölük oldu.;1.8
+k10-bub1.wav;2;Can;Tabloya yeni bir oda açıldı!;Tabloya yeni bir oda açıldı!;1.753
+k11-bub0.wav;2;Elif;Yüz kırk dokuz milyon altı yüz bin.;Yüz kırk dokuz milyon altı yüz bin.;2.252
+k11-bub1.wav;2;Deniz;Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!;Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!;2.937
+k11-tag.wav;2;Anlatıcı;Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün adı söylenir.;Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün adı söylenir.;3.599
+k12-cap.wav;2;Anlatıcı;Ertesi gün sınıfta.;Ertesi gün sınıfta.;1.544
+k12-bub0.wav;2;Ayşe Öğretmen;Milyonlardan sonra hangi bölük gelir?;Milyonlardan sonra hangi bölük gelir?;2.368
+k12-bub1.wav;2;Deniz;Milyar!;Milyar!;0.813
+k12-tag.wav;2;Anlatıcı;Birler, binler, milyonlar, milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.;Birler → binler → milyonlar → milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.;5.375
+k13-bub0.wav;2;Deniz;Dört milyar beş yüz milyon. Kolay, yazdım bile!;Dört milyar beş yüz milyon. Kolay: 4 500 000!;2.763
+k14-bub0.wav;2;Can;Güneş'inki daha uzun ama!;Güneş'inki daha uzun ama!;1.474
+k14-bub1.wav;2;Elif;Neptün, Güneş'ten çok daha uzakta değil miydi?;Neptün, Güneş'ten çok daha uzakta değil miydi?;2.891
+k15-cap.wav;2;Anlatıcı;Tablo, sayının gerçekte ne olduğunu gösteriyor.;Tablo, sayının gerçekte ne olduğunu gösteriyor.;2.763
+k15-bub0.wav;2;Deniz;Benim yazdığım sayı dört milyon beş yüz bin okunuyor!;Benim yazdığım sayı “dört milyon beş yüz bin” okunuyor!;2.577
+k16-bub0.wav;2;Deniz;Boş kalan bölüğü üç sıfırla doldurmalıymışım.;Boş kalan bölüğü 000 ile doldurmalıymışım.;2.322
+k16-bub1.wav;2;Can;Sıfırlar yer tutuyor!;Sıfırlar yer tutuyor!;1.347
+k16-tag.wav;2;Anlatıcı;Bir bölükte değer yoksa bile, o bölük üç sıfır diye yazılır. Sıfırlar, bölüğün yerini tutar.;Bir bölükte değer yoksa bile o bölük 000 diye yazılır. Sıfırlar bölüğün yerini tutar.;5.12
+k17-cap.wav;3;Anlatıcı;Şenlik günü sabahı. Stand neredeyse hazır.;Şenlik günü sabahı. Stand neredeyse hazır.;2.601
+k17-bub0.wav;3;Can;Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!;Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!;3.286
+k18-bub0.wav;3;Elif;Yedi milyar on iki.;Yedi milyar on iki.;1.393
+k18-bub1.wav;3;Deniz;Milyon ve bin nereye gitti?;Milyon ve bin nereye gitti?;1.602
+k19-bub0.wav;3;Elif;O bölükler üç sıfır. Okurken adları söylenmiyor.;O bölükler 000. Okurken adları söylenmiyor.;3.286
+k19-bub1.wav;3;Deniz;Okurken kaybolan, yazarken kalıyor!;Okurken kaybolan, yazarken kalıyor!;2.299
+k19-tag.wav;3;Anlatıcı;Okunuşta, üç sıfır olan bölüğün adı söylenmez. Yazılışta ise üç sıfır yazılır.;"Okunuşta 000 bölüğünün adı söylenmez; yazılışta 000 yazılır.";5.039
+k20-bub0.wav;3;Nene;Bir de benden: on iki milyar üç bin!;Bir de benden: on iki milyar üç bin!;2.531
+k20-bub1.wav;3;Deniz;Milyon bölüğü boş, bin bölüğü sıfır sıfır üç!;Milyon bölüğü boş, bin bölüğü 003!;2.601
+k21-cap.wav;3;Anlatıcı;Kapılar açıldı. İlk ziyaretçiler standda.;Kapılar açıldı. İlk ziyaretçiler standda.;2.531
+k21-bub0.wav;3;Ziyaretçi;Beynimizde bu kadar hücre mi var?;Beynimizde bu kadar hücre mi var?;1.869
+k21-bub1.wav;3;Elif;Yaklaşık seksen altı milyar!;Yaklaşık seksen altı milyar!;1.765
+k22-bub0.wav;3;Deniz;Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı?;Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı?;4.203
+k22-tag.wav;3;Anlatıcı;Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.;Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.;3.274
+k23-bub0.wav;3;Can;En büyük on iki basamaklı sayı bu!;En büyük on iki basamaklı sayı bu!;2.113
+k23-bub1.wav;3;Deniz;Dokuz yüz doksan dokuz milyar... dur, nefes alayım!;Dokuz yüz doksan dokuz milyar… dur, nefes alayım!;2.902
+k24-cap.wav;3;Anlatıcı;Öğretmenleri bir süredir onları izliyordu.;Öğretmenleri bir süredir onları izliyordu.;2.345
+k24-bub0.wav;3;Ayşe Öğretmen;Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi?;Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi?;4.064
+k25-bub0.wav;4;Elif;Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.;Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.;5.782
+k26-bub0.wav;4;Deniz;Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. Üç sıfır olan bölüğün adı söylenmez, yazarken yerine üç sıfır konur.;Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. 000 olan bölüğün adı söylenmez, yazarken yerine 000 konur.;6.548
+k27-bub0.wav;4;Ayşe Öğretmen;Yani sayıları okumak ve yazmak bir örüntüye dayanıyor.;Yani sayıları okumak ve yazmak bir örüntüye dayanıyor.;3.286
+k27-tag.wav;4;Anlatıcı;Genelleme: Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.;Genelleme: Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.;5.608
+k28-bub0.wav;4;Ayşe Öğretmen;Peki şu afişi okuyabilir misiniz?;Peki şu afişi okuyabilir misiniz?;2.032
+k28-bub1.wav;4;Elif;Bir milyon iki yüz elli bin kitap!;Bir milyon iki yüz elli bin kitap!;2.032
+k29-cap.wav;4;Anlatıcı;Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.;Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.;2.972
+k29-bub0.wav;4;Nene;Bugün kaç sayı okudunuz acaba?;Bugün kaç sayı okudunuz acaba?;2.218
+k29-bub1.wav;4;Can;Milyarlarca!;Milyarlarca!;0.917
+k30-bub0.wav;4;Deniz;Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!;Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!;2.926
+k30-bub1.wav;4;Elif;Tablo olmasa fark etmezdik.;Tablo olmasa fark etmezdik.;1.776
+k31-bub0.wav;4;Can;Ben de büyüyünce dev sayıları okuyacağım.;Ben de büyüyünce dev sayıları okuyacağım.;2.218
+k31-bub1.wav;4;Deniz;Önce üçer üçer ayırmayı öğren!;Önce üçer üçer ayırmayı öğren!;1.834
+k32-cap.wav;4;Anlatıcı;Sıra sende, sayı avcısı! Evde, gazetede ya da internette yedi ile on iki basamak arası üç sayı bul. Her birini bölük tablosuna yerleştir ve okunuşunu yaz. Bonus: içinde üç sıfır bölüğü olan bir sayı bulabilir misin?;Sıra sende, sayı avcısı! Evde, gazetede ya da internette yedi ile on iki basamak arası üç sayı bul. Her birini bölük tablosuna yerleştir ve okunuşunu yaz. Bonus: içinde üç sıfır bölüğü olan bir sayı bulabilir misin?;12.005
+kisim1-kapanis.wav;1;Anlatıcı;Yüz kırk dokuz, altı yüz, sıfır sıfır sıfır... Bu sayıyı sen okuyabilir misin? Cevap ikinci kısımda!;149 600 000 sayısını sen okuyabilir misin?;5.596
+kisim2-acilis.wav;2;Anlatıcı;Güneş'e uzaklık dokuz basamaklı bir sayı. Peki nasıl okunur?;Güneş'e uzaklık dokuz basamaklı. Peki nasıl okunur?;3.367
+kisim2-kapanis.wav;2;Anlatıcı;Yedi milyar on iki nasıl yazılır? Can'ın bilmece kartı üçüncü kısımda!;Yedi milyar on iki nasıl yazılır?;4.04
+kisim3-acilis.wav;3;Anlatıcı;Sıfırlar yer tutar. Şimdi bilmece zamanı!;Sıfırlar yer tutar. Şimdi bilmece zamanı!;2.554
+kisim3-kapanis.wav;3;Anlatıcı;Sen bir kural bulabildin mi? Tahminini dördüncü kısımla karşılaştır!;Sen bir kural bulabildin mi?;3.913
+kisim4-acilis.wav;4;Anlatıcı;Ve şimdi, kuralı bulma zamanı!;Kuralı bulma zamanı!;1.753
+kisim4-kapanis.wav;4;Anlatıcı;Yeni bölümde görüşmek üzere!;Yeni bölümde görüşmek üzere!;1.637

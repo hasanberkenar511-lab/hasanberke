@@ -1,0 +1,732 @@
+[
+ {
+  "id": "k01-cap",
+  "kare": "k01",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Bilim şenliğine bir hafta var. 5-B'nin standı henüz bomboş.",
+  "konusma": "Bilim şenliğine bir hafta var. Beş-Be sınıfının standı henüz bomboş.",
+  "kaynak": "taslak",
+  "sure": 3.541
+ },
+ {
+  "id": "k01-bub0",
+  "kare": "k01",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Her grup bir merak standı kuracak. Sizin konunuz ne olacak?",
+  "konusma": "Her grup bir merak standı kuracak. Sizin konunuz ne olacak?",
+  "kaynak": "taslak",
+  "sure": 3.971
+ },
+ {
+  "id": "k02-bub0",
+  "kare": "k02",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Uzay! Gezegenler, uzaklıklar, her şey!",
+  "konusma": "Uzay! Gezegenler, uzaklıklar, her şey!",
+  "kaynak": "taslak",
+  "sure": 2.647
+ },
+ {
+  "id": "k02-bub1",
+  "kare": "k02",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?",
+  "konusma": "Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?",
+  "kaynak": "taslak",
+  "sure": 3.39
+ },
+ {
+  "id": "k03-bub0",
+  "kare": "k03",
+  "durum": 1,
+  "kim": "can",
+  "metin": "Abla, sıfıra basmaya devam ettim, ekran doldu!",
+  "konusma": "Abla, sıfıra basmaya devam ettim, ekran doldu!",
+  "kaynak": "taslak",
+  "sure": 3.181
+ },
+ {
+  "id": "k03-bub1",
+  "kare": "k03",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Bu kaç ki şimdi?",
+  "konusma": "Bu kaç ki şimdi?",
+  "kaynak": "taslak",
+  "sure": 1.219
+ },
+ {
+  "id": "k04-cap",
+  "kare": "k04",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Altı basamağa kadar okuyabiliyorlar. Peki ötesi?",
+  "konusma": "Altı basamağa kadar okuyabiliyorlar. Peki ya ötesi?",
+  "kaynak": "taslak",
+  "sure": 2.821
+ },
+ {
+  "id": "k04-bub0",
+  "kare": "k04",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Altı basamaktan büyük sayılar nasıl okunur?",
+  "konusma": "Altı basamaktan büyük sayılar nasıl okunur?",
+  "kaynak": "taslak",
+  "sure": 2.322
+ },
+ {
+  "id": "k05-cap",
+  "kare": "k05",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Akşam, Nene'nin evinde.",
+  "konusma": "Akşam, Nenenin evinde.",
+  "kaynak": "taslak",
+  "sure": 1.533
+ },
+ {
+  "id": "k05-bub0",
+  "kare": "k05",
+  "durum": 2,
+  "kim": "nene",
+  "metin": "Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.",
+  "konusma": "Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.",
+  "kaynak": "taslak",
+  "sure": 4.667
+ },
+ {
+  "id": "k06-bub0",
+  "kare": "k06",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Ay'a uzaklık 384 400 km. Bunu biliyorum: üç yüz seksen dört bin dört yüz.",
+  "konusma": "Aya uzaklık, üç yüz seksen dört bin dört yüz kilometre. Bunu biliyorum!",
+  "kaynak": "taslak",
+  "sure": 4.537
+ },
+ {
+  "id": "k07-bub0",
+  "kare": "k07",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Güneş'e uzaklık 149 600 000 km!",
+  "konusma": "Güneş'e uzaklık... şu kocaman sayı kadar kilometre!",
+  "kaynak": "taslak",
+  "sure": 2.635
+ },
+ {
+  "id": "k07-bub1",
+  "kare": "k07",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Ben saydım, tam dokuz basamak!",
+  "konusma": "Ben saydım: tam tamına dokuz basamak!",
+  "kaynak": "taslak",
+  "sure": 2.318
+ },
+ {
+  "id": "k08-cap",
+  "kare": "k08",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.",
+  "konusma": "Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.",
+  "kaynak": "taslak",
+  "sure": 3.587
+ },
+ {
+  "id": "k08-bub0",
+  "kare": "k08",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.",
+  "konusma": "Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.",
+  "kaynak": "taslak",
+  "sure": 3.193
+ },
+ {
+  "id": "k09-bub0",
+  "kare": "k09",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Sağdan üçer üçer ayırıyoruz: 384 ve 400. Soldaki bölüğün adı bin.",
+  "konusma": "Sağdan üçer üçer ayırıyoruz: üç yüz seksen dört ve dört yüz. Soldaki bölüğün adı, bin.",
+  "kaynak": "taslak",
+  "sure": 5.654
+ },
+ {
+  "id": "k09-tag",
+  "kare": "k09",
+  "durum": 2,
+  "kim": "anlatici",
+  "metin": "Bölük: sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.",
+  "konusma": "Bölük: sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.",
+  "kaynak": "taslak",
+  "sure": 4.458
+ },
+ {
+  "id": "k10-bub0",
+  "kare": "k10",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Güneş'in sayısı üç bölük oldu.",
+  "konusma": "Güneş'in sayısı üç bölük oldu.",
+  "kaynak": "taslak",
+  "sure": 1.8
+ },
+ {
+  "id": "k10-bub1",
+  "kare": "k10",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Tabloya yeni bir oda açıldı!",
+  "konusma": "Tabloya yeni bir oda açıldı!",
+  "kaynak": "taslak",
+  "sure": 1.753
+ },
+ {
+  "id": "k11-bub0",
+  "kare": "k11",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Yüz kırk dokuz milyon altı yüz bin.",
+  "konusma": "Yüz kırk dokuz milyon altı yüz bin.",
+  "kaynak": "taslak",
+  "sure": 2.252
+ },
+ {
+  "id": "k11-bub1",
+  "kare": "k11",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!",
+  "konusma": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!",
+  "kaynak": "taslak",
+  "sure": 2.937
+ },
+ {
+  "id": "k11-tag",
+  "kare": "k11",
+  "durum": 3,
+  "kim": "anlatici",
+  "metin": "Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün adı söylenir.",
+  "konusma": "Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün adı söylenir.",
+  "kaynak": "taslak",
+  "sure": 3.599
+ },
+ {
+  "id": "k12-cap",
+  "kare": "k12",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Ertesi gün sınıfta.",
+  "konusma": "Ertesi gün sınıfta.",
+  "kaynak": "taslak",
+  "sure": 1.544
+ },
+ {
+  "id": "k12-bub0",
+  "kare": "k12",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Milyonlardan sonra hangi bölük gelir?",
+  "konusma": "Milyonlardan sonra hangi bölük gelir?",
+  "kaynak": "taslak",
+  "sure": 2.368
+ },
+ {
+  "id": "k12-bub1",
+  "kare": "k12",
+  "durum": 3,
+  "kim": "deniz",
+  "metin": "Milyar!",
+  "konusma": "Milyar!",
+  "kaynak": "taslak",
+  "sure": 0.813
+ },
+ {
+  "id": "k12-tag",
+  "kare": "k12",
+  "durum": 4,
+  "kim": "anlatici",
+  "metin": "Birler → binler → milyonlar → milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.",
+  "konusma": "Birler, binler, milyonlar, milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.",
+  "kaynak": "taslak",
+  "sure": 5.375
+ },
+ {
+  "id": "k13-bub0",
+  "kare": "k13",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Dört milyar beş yüz milyon. Kolay: 4 500 000!",
+  "konusma": "Dört milyar beş yüz milyon. Kolay, yazdım bile!",
+  "kaynak": "taslak",
+  "sure": 2.763
+ },
+ {
+  "id": "k14-bub0",
+  "kare": "k14",
+  "durum": 1,
+  "kim": "can",
+  "metin": "Güneş'inki daha uzun ama!",
+  "konusma": "Güneş'inki daha uzun ama!",
+  "kaynak": "taslak",
+  "sure": 1.474
+ },
+ {
+  "id": "k14-bub1",
+  "kare": "k14",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Neptün, Güneş'ten çok daha uzakta değil miydi?",
+  "konusma": "Neptün, Güneş'ten çok daha uzakta değil miydi?",
+  "kaynak": "taslak",
+  "sure": 2.891
+ },
+ {
+  "id": "k15-cap",
+  "kare": "k15",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Tablo, sayının gerçekte ne olduğunu gösteriyor.",
+  "konusma": "Tablo, sayının gerçekte ne olduğunu gösteriyor.",
+  "kaynak": "taslak",
+  "sure": 2.763
+ },
+ {
+  "id": "k15-bub0",
+  "kare": "k15",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Benim yazdığım sayı “dört milyon beş yüz bin” okunuyor!",
+  "konusma": "Benim yazdığım sayı dört milyon beş yüz bin okunuyor!",
+  "kaynak": "taslak",
+  "sure": 2.577
+ },
+ {
+  "id": "k16-bub0",
+  "kare": "k16",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Boş kalan bölüğü 000 ile doldurmalıymışım.",
+  "konusma": "Boş kalan bölüğü üç sıfırla doldurmalıymışım.",
+  "kaynak": "taslak",
+  "sure": 2.322
+ },
+ {
+  "id": "k16-bub1",
+  "kare": "k16",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Sıfırlar yer tutuyor!",
+  "konusma": "Sıfırlar yer tutuyor!",
+  "kaynak": "taslak",
+  "sure": 1.347
+ },
+ {
+  "id": "k16-tag",
+  "kare": "k16",
+  "durum": 3,
+  "kim": "anlatici",
+  "metin": "Bir bölükte değer yoksa bile o bölük 000 diye yazılır. Sıfırlar bölüğün yerini tutar.",
+  "konusma": "Bir bölükte değer yoksa bile, o bölük üç sıfır diye yazılır. Sıfırlar, bölüğün yerini tutar.",
+  "kaynak": "taslak",
+  "sure": 5.12
+ },
+ {
+  "id": "k17-cap",
+  "kare": "k17",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Şenlik günü sabahı. Stand neredeyse hazır.",
+  "konusma": "Şenlik günü sabahı. Stand neredeyse hazır.",
+  "kaynak": "taslak",
+  "sure": 2.601
+ },
+ {
+  "id": "k17-bub0",
+  "kare": "k17",
+  "durum": 2,
+  "kim": "can",
+  "metin": "Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!",
+  "konusma": "Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!",
+  "kaynak": "taslak",
+  "sure": 3.286
+ },
+ {
+  "id": "k18-bub0",
+  "kare": "k18",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Yedi milyar on iki.",
+  "konusma": "Yedi milyar on iki.",
+  "kaynak": "taslak",
+  "sure": 1.393
+ },
+ {
+  "id": "k18-bub1",
+  "kare": "k18",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Milyon ve bin nereye gitti?",
+  "konusma": "Milyon ve bin nereye gitti?",
+  "kaynak": "taslak",
+  "sure": 1.602
+ },
+ {
+  "id": "k19-bub0",
+  "kare": "k19",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "O bölükler 000. Okurken adları söylenmiyor.",
+  "konusma": "O bölükler üç sıfır. Okurken adları söylenmiyor.",
+  "kaynak": "taslak",
+  "sure": 3.286
+ },
+ {
+  "id": "k19-bub1",
+  "kare": "k19",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Okurken kaybolan, yazarken kalıyor!",
+  "konusma": "Okurken kaybolan, yazarken kalıyor!",
+  "kaynak": "taslak",
+  "sure": 2.299
+ },
+ {
+  "id": "k19-tag",
+  "kare": "k19",
+  "durum": 3,
+  "kim": "anlatici",
+  "metin": "Okunuşta 000 bölüğünün adı söylenmez; yazılışta 000 yazılır.",
+  "konusma": "Okunuşta, üç sıfır olan bölüğün adı söylenmez. Yazılışta ise üç sıfır yazılır.",
+  "kaynak": "taslak",
+  "sure": 5.039
+ },
+ {
+  "id": "k20-bub0",
+  "kare": "k20",
+  "durum": 1,
+  "kim": "nene",
+  "metin": "Bir de benden: on iki milyar üç bin!",
+  "konusma": "Bir de benden: on iki milyar üç bin!",
+  "kaynak": "taslak",
+  "sure": 2.531
+ },
+ {
+  "id": "k20-bub1",
+  "kare": "k20",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Milyon bölüğü boş, bin bölüğü 003!",
+  "konusma": "Milyon bölüğü boş, bin bölüğü sıfır sıfır üç!",
+  "kaynak": "taslak",
+  "sure": 2.601
+ },
+ {
+  "id": "k21-cap",
+  "kare": "k21",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Kapılar açıldı. İlk ziyaretçiler standda.",
+  "konusma": "Kapılar açıldı. İlk ziyaretçiler standda.",
+  "kaynak": "taslak",
+  "sure": 2.531
+ },
+ {
+  "id": "k21-bub0",
+  "kare": "k21",
+  "durum": 2,
+  "kim": "ziyaretci",
+  "metin": "Beynimizde bu kadar hücre mi var?",
+  "konusma": "Beynimizde bu kadar hücre mi var?",
+  "kaynak": "taslak",
+  "sure": 1.869
+ },
+ {
+  "id": "k21-bub1",
+  "kare": "k21",
+  "durum": 3,
+  "kim": "elif",
+  "metin": "Yaklaşık seksen altı milyar!",
+  "konusma": "Yaklaşık seksen altı milyar!",
+  "kaynak": "taslak",
+  "sure": 1.765
+ },
+ {
+  "id": "k22-bub0",
+  "kare": "k22",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı?",
+  "konusma": "Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı?",
+  "kaynak": "taslak",
+  "sure": 4.203
+ },
+ {
+  "id": "k22-tag",
+  "kare": "k22",
+  "durum": 2,
+  "kim": "anlatici",
+  "metin": "Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.",
+  "konusma": "Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.",
+  "kaynak": "taslak",
+  "sure": 3.274
+ },
+ {
+  "id": "k23-bub0",
+  "kare": "k23",
+  "durum": 1,
+  "kim": "can",
+  "metin": "En büyük on iki basamaklı sayı bu!",
+  "konusma": "En büyük on iki basamaklı sayı bu!",
+  "kaynak": "taslak",
+  "sure": 2.113
+ },
+ {
+  "id": "k23-bub1",
+  "kare": "k23",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Dokuz yüz doksan dokuz milyar… dur, nefes alayım!",
+  "konusma": "Dokuz yüz doksan dokuz milyar... dur, nefes alayım!",
+  "kaynak": "taslak",
+  "sure": 2.902
+ },
+ {
+  "id": "k24-cap",
+  "kare": "k24",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Öğretmenleri bir süredir onları izliyordu.",
+  "konusma": "Öğretmenleri bir süredir onları izliyordu.",
+  "kaynak": "taslak",
+  "sure": 2.345
+ },
+ {
+  "id": "k24-bub0",
+  "kare": "k24",
+  "durum": 2,
+  "kim": "ayse",
+  "metin": "Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi?",
+  "konusma": "Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi?",
+  "kaynak": "taslak",
+  "sure": 4.064
+ },
+ {
+  "id": "k25-bub0",
+  "kare": "k25",
+  "durum": 1,
+  "kim": "elif",
+  "metin": "Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.",
+  "konusma": "Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.",
+  "kaynak": "taslak",
+  "sure": 5.782
+ },
+ {
+  "id": "k26-bub0",
+  "kare": "k26",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. 000 olan bölüğün adı söylenmez, yazarken yerine 000 konur.",
+  "konusma": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. Üç sıfır olan bölüğün adı söylenmez, yazarken yerine üç sıfır konur.",
+  "kaynak": "taslak",
+  "sure": 6.548
+ },
+ {
+  "id": "k27-bub0",
+  "kare": "k27",
+  "durum": 1,
+  "kim": "ayse",
+  "metin": "Yani sayıları okumak ve yazmak bir örüntüye dayanıyor.",
+  "konusma": "Yani sayıları okumak ve yazmak bir örüntüye dayanıyor.",
+  "kaynak": "taslak",
+  "sure": 3.286
+ },
+ {
+  "id": "k27-tag",
+  "kare": "k27",
+  "durum": 2,
+  "kim": "anlatici",
+  "metin": "Genelleme: Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.",
+  "konusma": "Genelleme: Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.",
+  "kaynak": "taslak",
+  "sure": 5.608
+ },
+ {
+  "id": "k28-bub0",
+  "kare": "k28",
+  "durum": 1,
+  "kim": "ayse",
+  "metin": "Peki şu afişi okuyabilir misiniz?",
+  "konusma": "Peki şu afişi okuyabilir misiniz?",
+  "kaynak": "taslak",
+  "sure": 2.032
+ },
+ {
+  "id": "k28-bub1",
+  "kare": "k28",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Bir milyon iki yüz elli bin kitap!",
+  "konusma": "Bir milyon iki yüz elli bin kitap!",
+  "kaynak": "taslak",
+  "sure": 2.032
+ },
+ {
+  "id": "k29-cap",
+  "kare": "k29",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.",
+  "konusma": "Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.",
+  "kaynak": "taslak",
+  "sure": 2.972
+ },
+ {
+  "id": "k29-bub0",
+  "kare": "k29",
+  "durum": 2,
+  "kim": "nene",
+  "metin": "Bugün kaç sayı okudunuz acaba?",
+  "konusma": "Bugün kaç sayı okudunuz acaba?",
+  "kaynak": "taslak",
+  "sure": 2.218
+ },
+ {
+  "id": "k29-bub1",
+  "kare": "k29",
+  "durum": 3,
+  "kim": "can",
+  "metin": "Milyarlarca!",
+  "konusma": "Milyarlarca!",
+  "kaynak": "taslak",
+  "sure": 0.917
+ },
+ {
+  "id": "k30-bub0",
+  "kare": "k30",
+  "durum": 1,
+  "kim": "deniz",
+  "metin": "Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!",
+  "konusma": "Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!",
+  "kaynak": "taslak",
+  "sure": 2.926
+ },
+ {
+  "id": "k30-bub1",
+  "kare": "k30",
+  "durum": 2,
+  "kim": "elif",
+  "metin": "Tablo olmasa fark etmezdik.",
+  "konusma": "Tablo olmasa fark etmezdik.",
+  "kaynak": "taslak",
+  "sure": 1.776
+ },
+ {
+  "id": "k31-bub0",
+  "kare": "k31",
+  "durum": 1,
+  "kim": "can",
+  "metin": "Ben de büyüyünce dev sayıları okuyacağım.",
+  "konusma": "Ben de büyüyünce dev sayıları okuyacağım.",
+  "kaynak": "taslak",
+  "sure": 2.218
+ },
+ {
+  "id": "k31-bub1",
+  "kare": "k31",
+  "durum": 2,
+  "kim": "deniz",
+  "metin": "Önce üçer üçer ayırmayı öğren!",
+  "konusma": "Önce üçer üçer ayırmayı öğren!",
+  "kaynak": "taslak",
+  "sure": 1.834
+ },
+ {
+  "id": "k32-cap",
+  "kare": "k32",
+  "durum": 1,
+  "kim": "anlatici",
+  "metin": "Sıra sende, sayı avcısı! Evde, gazetede ya da internette yedi ile on iki basamak arası üç sayı bul. Her birini bölük tablosuna yerleştir ve okunuşunu yaz. Bonus: içinde üç sıfır bölüğü olan bir sayı bulabilir misin?",
+  "konusma": "Sıra sende, sayı avcısı! Evde, gazetede ya da internette yedi ile on iki basamak arası üç sayı bul. Her birini bölük tablosuna yerleştir ve okunuşunu yaz. Bonus: içinde üç sıfır bölüğü olan bir sayı bulabilir misin?",
+  "kaynak": "taslak",
+  "sure": 12.005
+ },
+ {
+  "id": "kisim1-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "149 600 000 sayısını sen okuyabilir misin?",
+  "konusma": "Yüz kırk dokuz, altı yüz, sıfır sıfır sıfır... Bu sayıyı sen okuyabilir misin? Cevap ikinci kısımda!",
+  "kaynak": "taslak",
+  "sure": 5.596
+ },
+ {
+  "id": "kisim2-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Güneş'e uzaklık dokuz basamaklı. Peki nasıl okunur?",
+  "konusma": "Güneş'e uzaklık dokuz basamaklı bir sayı. Peki nasıl okunur?",
+  "kaynak": "taslak",
+  "sure": 3.367
+ },
+ {
+  "id": "kisim2-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Yedi milyar on iki nasıl yazılır?",
+  "konusma": "Yedi milyar on iki nasıl yazılır? Can'ın bilmece kartı üçüncü kısımda!",
+  "kaynak": "taslak",
+  "sure": 4.04
+ },
+ {
+  "id": "kisim3-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Sıfırlar yer tutar. Şimdi bilmece zamanı!",
+  "konusma": "Sıfırlar yer tutar. Şimdi bilmece zamanı!",
+  "kaynak": "taslak",
+  "sure": 2.554
+ },
+ {
+  "id": "kisim3-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Sen bir kural bulabildin mi?",
+  "konusma": "Sen bir kural bulabildin mi? Tahminini dördüncü kısımla karşılaştır!",
+  "kaynak": "taslak",
+  "sure": 3.913
+ },
+ {
+  "id": "kisim4-acilis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Kuralı bulma zamanı!",
+  "konusma": "Ve şimdi, kuralı bulma zamanı!",
+  "kaynak": "taslak",
+  "sure": 1.753
+ },
+ {
+  "id": "kisim4-kapanis",
+  "kare": "",
+  "durum": 0,
+  "kim": "anlatici",
+  "metin": "Yeni bölümde görüşmek üzere!",
+  "konusma": "Yeni bölümde görüşmek üzere!",
+  "kaynak": "taslak",
+  "sure": 1.637
+ }
+]

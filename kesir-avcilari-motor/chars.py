@@ -200,4 +200,9 @@ def char(cid, cx, top, s, expr="neutral", look=0, arms="down", flip=False):
            + u("face") + expression(expr, look, c["eye"]) + u(f"{cid}-front") + '</g>')
     mouth = (cx, y0 + 86 * s)
     headc = (cx, y0 + 62 * s)
-    return svg, mouth, headc, 38 * s
+    return Char((svg, mouth, headc, 38 * s), cid)
+
+class Char(tuple):
+    """char() sonucu; ilk dört öğe eskisi gibi, .name karakter kimliği (Reels seslendirmesi için)."""
+    def __new__(cls, items, name=""):
+        o = super().__new__(cls, items); o.name = name; return o

@@ -1,0 +1,1314 @@
+{
+ "bolum": "5-1-1-dev-sayilar",
+ "scale": 3.0,
+ "kareler": [
+  {
+   "num": "1",
+   "W": 820,
+   "H": 470,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Bilim şenliğine bir hafta var. 5-B'nin standı henüz bomboş.",
+     "text": "Bilim şenliğine bir hafta var. 5-B'nin standı henüz bomboş.",
+     "x": 2,
+     "y": 431.90625,
+     "w": 495.984375,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d1-0",
+     "who": "ayse",
+     "html": "Her grup bir merak standı kuracak. Sizin konunuz ne olacak?",
+     "text": "Her grup bir merak standı kuracak. Sizin konunuz ne olacak?",
+     "x": 600,
+     "y": 24,
+     "w": 214,
+     "h": 124.5,
+     "tail": {
+      "x": 687.9000244140625,
+      "y": 144.5,
+      "w": 18,
+      "h": 79.70001220703125
+     }
+    }
+   ],
+   "id": "k01",
+   "sayfa": "Main"
+  },
+  {
+   "num": "2",
+   "W": 403,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d2-0",
+     "who": "deniz",
+     "html": "Uzay! Gezegenler, uzaklıklar, her şey!",
+     "text": "Uzay! Gezegenler, uzaklıklar, her şey!",
+     "x": 10,
+     "y": 10,
+     "w": 186,
+     "h": 124.5,
+     "tail": {
+      "x": 91.10000610351562,
+      "y": 130.5,
+      "w": 18,
+      "h": 16
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d2-1",
+     "who": "elif",
+     "html": "Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?",
+     "text": "Ama uzaklıklar dev sayılar. Okuyabilecek miyiz ki?",
+     "x": 201,
+     "y": 10,
+     "w": 196,
+     "h": 124.5,
+     "tail": {
+      "x": 299.29998779296875,
+      "y": 130.5,
+      "w": 18,
+      "h": 26.29998779296875
+     }
+    }
+   ],
+   "id": "k02",
+   "sayfa": "Main"
+  },
+  {
+   "num": "3",
+   "W": 403,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d3-0",
+     "who": "can",
+     "html": "Abla, sıfıra basmaya devam ettim, ekran doldu!",
+     "text": "Abla, sıfıra basmaya devam ettim, ekran doldu!",
+     "x": 10,
+     "y": 10,
+     "w": 222,
+     "h": 98.875,
+     "tail": {
+      "x": 107.29998779296875,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 59.5
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d3-1",
+     "who": "elif",
+     "html": "Bu kaç ki şimdi?",
+     "text": "Bu kaç ki şimdi?",
+     "x": 240,
+     "y": 42,
+     "w": 156,
+     "h": 73.25,
+     "tail": {
+      "x": 310.0999755859375,
+      "y": 111.20001220703125,
+      "w": 18,
+      "h": 35.29998779296875
+     }
+    }
+   ],
+   "id": "k03",
+   "sayfa": "Main"
+  },
+  {
+   "num": "4",
+   "W": 820,
+   "H": 326,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Altı basamağa kadar okuyabiliyorlar. Peki ötesi?",
+     "text": "Altı basamağa kadar okuyabiliyorlar. Peki ötesi?",
+     "x": 2,
+     "y": 2,
+     "w": 413.4375,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d4-0",
+     "who": "deniz",
+     "html": "Altı basamaktan büyük sayılar <b>nasıl okunur?</b>",
+     "text": "Altı basamaktan büyük sayılar nasıl okunur?",
+     "x": 562,
+     "y": 212,
+     "w": 250,
+     "h": 98.875,
+     "tail": {
+      "x": 662.2000122070312,
+      "y": 207.300048828125,
+      "w": 18,
+      "h": 8.699951171875
+     }
+    }
+   ],
+   "id": "k04",
+   "sayfa": "Main"
+  },
+  {
+   "num": "5",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Akşam, Nene'nin evinde.",
+     "text": "Akşam, Nene'nin evinde.",
+     "x": 2,
+     "y": 2,
+     "w": 222.796875,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d5-0",
+     "who": "nene",
+     "html": "Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.",
+     "text": "Benim ansiklopedi burada. Bakalım sayılar size neler anlatacak.",
+     "x": 252,
+     "y": 26,
+     "w": 300,
+     "h": 98.875,
+     "tail": {
+      "x": 239,
+      "y": 114.10000610351562,
+      "w": 48.899993896484375,
+      "h": 44.5
+     }
+    }
+   ],
+   "id": "k05",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "6",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d6-0",
+     "who": "elif",
+     "html": "Ay'a uzaklık <b>384&nbsp;400 km</b>. Bunu biliyorum: üç yüz seksen dört bin dört yüz.",
+     "text": "Ay'a uzaklık 384 400 km. Bunu biliyorum: üç yüz seksen dört bin dört yüz.",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 98.875,
+     "tail": {
+      "x": 117.30000305175781,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 52.699951171875
+     }
+    }
+   ],
+   "id": "k06",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "7",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d7-0",
+     "who": "deniz",
+     "html": "Güneş'e uzaklık <b>149&nbsp;600&nbsp;000 km</b>!",
+     "text": "Güneş'e uzaklık 149 600 000 km!",
+     "x": 10,
+     "y": 10,
+     "w": 250,
+     "h": 73.25,
+     "tail": {
+      "x": 101.4000244140625,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 68.79998779296875
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d7-1",
+     "who": "can",
+     "html": "Ben saydım, tam <b>dokuz</b> basamak!",
+     "text": "Ben saydım, tam dokuz basamak!",
+     "x": 187,
+     "y": 102,
+     "w": 210,
+     "h": 73.25,
+     "tail": {
+      "x": 306,
+      "y": 171.20001220703125,
+      "w": 18,
+      "h": 23.79998779296875
+     }
+    }
+   ],
+   "id": "k07",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "8",
+   "W": 820,
+   "H": 392,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.",
+     "text": "Kartlar çoğaldı: dokuz, on, on bir basamaklı sayılar.",
+     "x": 2,
+     "y": 353.90625,
+     "w": 438.5,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d8-0",
+     "who": "elif",
+     "html": "Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.",
+     "text": "Önce altı basamaklıyı nasıl okuduğumuzu hatırlayalım.",
+     "x": 18,
+     "y": 16,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 113.10000610351562,
+      "y": 85.20001220703125,
+      "w": 18,
+      "h": 67.0999755859375
+     }
+    }
+   ],
+   "id": "k08",
+   "sayfa": "Sayfa2"
+  },
+  {
+   "num": "9",
+   "W": 820,
+   "H": 400,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d9-0",
+     "who": "elif",
+     "html": "Sağdan üçer üçer ayırıyoruz: 384 ve 400. Soldaki bölüğün adı <b>bin</b>.",
+     "text": "Sağdan üçer üçer ayırıyoruz: 384 ve 400. Soldaki bölüğün adı bin.",
+     "x": 232,
+     "y": 16,
+     "w": 340,
+     "h": 98.875,
+     "tail": {
+      "x": 198.5,
+      "y": 103.80000305175781,
+      "w": 69.10000610351562,
+      "h": 57.5
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Bölük:</b> sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.",
+     "text": "Bölük: sağdan başlayarak üçerli gruplanan basamaklar. Her bölüğün bir adı vardır.",
+     "x": 2,
+     "y": 359.90625,
+     "w": 676.515625,
+     "h": 38.09375,
+     "tail": null
+    }
+   ],
+   "id": "k09",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "10",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d10-0",
+     "who": "deniz",
+     "html": "Güneş'in sayısı <b>üç bölük</b> oldu.",
+     "text": "Güneş'in sayısı üç bölük oldu.",
+     "x": 10,
+     "y": 10,
+     "w": 190,
+     "h": 73.25,
+     "tail": {
+      "x": 76.5,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 46.20001220703125
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d10-1",
+     "who": "can",
+     "html": "Tabloya yeni bir oda açıldı!",
+     "text": "Tabloya yeni bir oda açıldı!",
+     "x": 204,
+     "y": 60,
+     "w": 190,
+     "h": 73.25,
+     "tail": {
+      "x": 316.1000061035156,
+      "y": 129.20001220703125,
+      "w": 18,
+      "h": 27.70001220703125
+     }
+    }
+   ],
+   "id": "k10",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "11",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d11-0",
+     "who": "elif",
+     "html": "Yüz kırk dokuz <b>milyon</b> altı yüz <b>bin</b>.",
+     "text": "Yüz kırk dokuz milyon altı yüz bin.",
+     "x": 10,
+     "y": 10,
+     "w": 196,
+     "h": 98.875,
+     "tail": {
+      "x": 76.9000244140625,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 40.5999755859375
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d11-1",
+     "who": "deniz",
+     "html": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!",
+     "text": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekliyoruz!",
+     "x": 211,
+     "y": 10,
+     "w": 186,
+     "h": 124.5,
+     "tail": {
+      "x": 316.70001220703125,
+      "y": 130.5,
+      "w": 18,
+      "h": 23.0999755859375
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün <b>adı</b> söylenir.",
+     "text": "Her bölük üç basamaklı sayı gibi okunur, sonra bölüğün adı söylenir.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 351.109375,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k11",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "12",
+   "W": 820,
+   "H": 356,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Ertesi gün sınıfta.",
+     "text": "Ertesi gün sınıfta.",
+     "x": 2,
+     "y": 2,
+     "w": 167.234375,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d12-0",
+     "who": "ayse",
+     "html": "Milyonlardan sonra hangi bölük gelir?",
+     "text": "Milyonlardan sonra hangi bölük gelir?",
+     "x": 230,
+     "y": 190,
+     "w": 250,
+     "h": 73.25,
+     "tail": {
+      "x": 187.6999969482422,
+      "y": 157.699951171875,
+      "w": 76.30000305175781,
+      "h": 44.300048828125
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d12-1",
+     "who": "deniz",
+     "html": "<b>Milyar!</b>",
+     "text": "Milyar!",
+     "x": 678,
+     "y": 26,
+     "w": 130,
+     "h": 47.625,
+     "tail": {
+      "x": 719.4000244140625,
+      "y": 69.5999755859375,
+      "w": 18,
+      "h": 39.4000244140625
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Birler → binler → milyonlar → milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.",
+     "text": "Birler → binler → milyonlar → milyarlar. Sola doğru her üç basamakta yeni bir bölük adı gelir.",
+     "x": 2,
+     "y": 293.8125,
+     "w": 718.078125,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k12",
+   "sayfa": "Sayfa3"
+  },
+  {
+   "num": "13",
+   "W": 820,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d13-0",
+     "who": "deniz",
+     "html": "Dört milyar beş yüz milyon. Kolay: <b>4&nbsp;500&nbsp;000</b>!",
+     "text": "Dört milyar beş yüz milyon. Kolay: 4 500 000!",
+     "x": 262,
+     "y": 20,
+     "w": 300,
+     "h": 73.25,
+     "tail": {
+      "x": 229.10000610351562,
+      "y": 82.4000015258789,
+      "w": 68.79998779296875,
+      "h": 61.20000457763672
+     }
+    }
+   ],
+   "id": "k13",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "14",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d14-0",
+     "who": "can",
+     "html": "Güneş'inki daha uzun ama!",
+     "text": "Güneş'inki daha uzun ama!",
+     "x": 10,
+     "y": 10,
+     "w": 176,
+     "h": 98.875,
+     "tail": {
+      "x": 73.5,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 63.39996337890625
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d14-1",
+     "who": "elif",
+     "html": "Neptün, Güneş'ten çok daha uzakta değil miydi?",
+     "text": "Neptün, Güneş'ten çok daha uzakta değil miydi?",
+     "x": 191,
+     "y": 10,
+     "w": 206,
+     "h": 124.5,
+     "tail": {
+      "x": 312.79998779296875,
+      "y": 130.5,
+      "w": 18,
+      "h": 20.4000244140625
+     }
+    }
+   ],
+   "id": "k14",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "15",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Tablo, sayının gerçekte ne olduğunu gösteriyor.",
+     "text": "Tablo, sayının gerçekte ne olduğunu gösteriyor.",
+     "x": 2,
+     "y": 2,
+     "w": 279.296875,
+     "h": 58.1875,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d15-0",
+     "who": "deniz",
+     "html": "Benim yazdığım sayı “dört <b>milyon</b> beş yüz bin” okunuyor!",
+     "text": "Benim yazdığım sayı “dört milyon beş yüz bin” okunuyor!",
+     "x": 12,
+     "y": 76,
+     "w": 222,
+     "h": 124.5,
+     "tail": {
+      "x": 230,
+      "y": 117.20001220703125,
+      "w": 45.20001220703125,
+      "h": 18
+     }
+    }
+   ],
+   "id": "k15",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "16",
+   "W": 820,
+   "H": 416,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d16-0",
+     "who": "deniz",
+     "html": "Boş kalan bölüğü <b>000</b> ile doldurmalıymışım.",
+     "text": "Boş kalan bölüğü 000 ile doldurmalıymışım.",
+     "x": 252,
+     "y": 22,
+     "w": 270,
+     "h": 73.25,
+     "tail": {
+      "x": 208.3000030517578,
+      "y": 84.20001220703125,
+      "w": 79.30000305175781,
+      "h": 65.79998779296875
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d16-1",
+     "who": "can",
+     "html": "Sıfırlar yer tutuyor!",
+     "text": "Sıfırlar yer tutuyor!",
+     "x": 562,
+     "y": 58,
+     "w": 170,
+     "h": 73.25,
+     "tail": {
+      "x": 693.5,
+      "y": 124.20001220703125,
+      "w": 26.29998779296875,
+      "h": 53.0999755859375
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Bir bölükte değer yoksa bile o bölük <b>000</b> diye yazılır. Sıfırlar bölüğün yerini tutar.",
+     "text": "Bir bölükte değer yoksa bile o bölük 000 diye yazılır. Sıfırlar bölüğün yerini tutar.",
+     "x": 2,
+     "y": 375.90625,
+     "w": 661.0625,
+     "h": 38.09375,
+     "tail": null
+    }
+   ],
+   "id": "k16",
+   "sayfa": "Sayfa4"
+  },
+  {
+   "num": "17",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Şenlik günü sabahı. Stand neredeyse hazır.",
+     "text": "Şenlik günü sabahı. Stand neredeyse hazır.",
+     "x": 2,
+     "y": 2,
+     "w": 369.875,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d17-0",
+     "who": "can",
+     "html": "Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!",
+     "text": "Size bir bilmece kartı yaptım. Bunu kimse okuyamaz!",
+     "x": 252,
+     "y": 152,
+     "w": 280,
+     "h": 98.875,
+     "tail": {
+      "x": 217.60000610351562,
+      "y": 193.1999969482422,
+      "w": 38.399993896484375,
+      "h": 18
+     }
+    }
+   ],
+   "id": "k17",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "18",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d18-0",
+     "who": "elif",
+     "html": "Yedi milyar on&nbsp;iki.",
+     "text": "Yedi milyar on iki.",
+     "x": 10,
+     "y": 10,
+     "w": 176,
+     "h": 73.25,
+     "tail": {
+      "x": 73.9000015258789,
+      "y": 79.20001220703125,
+      "w": 17.99999237060547,
+      "h": 47.5999755859375
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d18-1",
+     "who": "deniz",
+     "html": "Milyon ve bin nereye gitti?",
+     "text": "Milyon ve bin nereye gitti?",
+     "x": 197,
+     "y": 10,
+     "w": 200,
+     "h": 73.25,
+     "tail": {
+      "x": 312.8999938964844,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 48.89996337890625
+     }
+    }
+   ],
+   "id": "k18",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "19",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d19-0",
+     "who": "elif",
+     "html": "O bölükler 000. Okurken adları söylenmiyor.",
+     "text": "O bölükler 000. Okurken adları söylenmiyor.",
+     "x": 10,
+     "y": 10,
+     "w": 200,
+     "h": 98.875,
+     "tail": {
+      "x": 78.70001220703125,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 29.0999755859375
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d19-1",
+     "who": "deniz",
+     "html": "Okurken kaybolan, yazarken kalıyor!",
+     "text": "Okurken kaybolan, yazarken kalıyor!",
+     "x": 215,
+     "y": 10,
+     "w": 182,
+     "h": 124.5,
+     "tail": {
+      "x": 314.0999755859375,
+      "y": 130.5,
+      "w": 18,
+      "h": 3.29998779296875
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Okunuşta <b>000</b> bölüğünün adı söylenmez; yazılışta <b>000</b> yazılır.",
+     "text": "Okunuşta 000 bölüğünün adı söylenmez; yazılışta 000 yazılır.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 351.109375,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k19",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "20",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d20-0",
+     "who": "nene",
+     "html": "Bir de benden: <b>on iki milyar üç bin!</b>",
+     "text": "Bir de benden: on iki milyar üç bin!",
+     "x": 238,
+     "y": 28,
+     "w": 250,
+     "h": 73.25,
+     "tail": {
+      "x": 207,
+      "y": 90,
+      "w": 66.29998779296875,
+      "h": 51.5999755859375
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d20-1",
+     "who": "deniz",
+     "html": "Milyon bölüğü boş, bin bölüğü <b>003</b>!",
+     "text": "Milyon bölüğü boş, bin bölüğü 003!",
+     "x": 542,
+     "y": 16,
+     "w": 270,
+     "h": 73.25,
+     "tail": {
+      "x": 675.5999755859375,
+      "y": 85.20001220703125,
+      "w": 18,
+      "h": 28.5
+     }
+    }
+   ],
+   "id": "k20",
+   "sayfa": "Sayfa5"
+  },
+  {
+   "num": "21",
+   "W": 820,
+   "H": 380,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Kapılar açıldı. İlk ziyaretçiler standda.",
+     "text": "Kapılar açıldı. İlk ziyaretçiler standda.",
+     "x": 2,
+     "y": 2,
+     "w": 328.421875,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d21-0",
+     "who": "",
+     "html": "Beynimizde bu kadar hücre mi var?",
+     "text": "Beynimizde bu kadar hücre mi var?",
+     "x": 32,
+     "y": 142,
+     "w": 220,
+     "h": 73.25,
+     "tail": {
+      "x": 127.19999694824219,
+      "y": 211.1999969482422,
+      "w": 18,
+      "h": 35.00001525878906
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d21-1",
+     "who": "elif",
+     "html": "Yaklaşık <b>seksen altı milyar</b>!",
+     "text": "Yaklaşık seksen altı milyar!",
+     "x": 562,
+     "y": 152,
+     "w": 240,
+     "h": 73.25,
+     "tail": {
+      "x": 492.0999755859375,
+      "y": 169.60000610351562,
+      "w": 73.9000244140625,
+      "h": 18
+     }
+    }
+   ],
+   "id": "k21",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "22",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d22-0",
+     "who": "deniz",
+     "html": "Kartı açmadan tahmin et: <b>dört bölüklü</b> sayı milyonlarda mı, milyarlarda mı?",
+     "text": "Kartı açmadan tahmin et: dört bölüklü sayı milyonlarda mı, milyarlarda mı?",
+     "x": 10,
+     "y": 10,
+     "w": 248,
+     "h": 124.5,
+     "tail": {
+      "x": 222.70001220703125,
+      "y": 123.20001220703125,
+      "w": 69.29998779296875,
+      "h": 54.20001220703125
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.",
+     "text": "Bölük sayısı, bir sayının büyüklüğünü tahmin etmeye yarar.",
+     "x": 2,
+     "y": 317.8125,
+     "w": 351.109375,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k22",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "23",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d23-0",
+     "who": "can",
+     "html": "En büyük on iki basamaklı sayı bu!",
+     "text": "En büyük on iki basamaklı sayı bu!",
+     "x": 10,
+     "y": 10,
+     "w": 200,
+     "h": 98.875,
+     "tail": {
+      "x": 92.70001220703125,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 61.199951171875
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d23-1",
+     "who": "deniz",
+     "html": "Dokuz yüz doksan dokuz milyar… dur, nefes alayım!",
+     "text": "Dokuz yüz doksan dokuz milyar… dur, nefes alayım!",
+     "x": 215,
+     "y": 10,
+     "w": 182,
+     "h": 124.5,
+     "tail": {
+      "x": 318,
+      "y": 130.5,
+      "w": 18,
+      "h": 52.29998779296875
+     }
+    }
+   ],
+   "id": "k23",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "24",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Öğretmenleri bir süredir onları izliyordu.",
+     "text": "Öğretmenleri bir süredir onları izliyordu.",
+     "x": 2,
+     "y": 337.90625,
+     "w": 351.75,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d24-0",
+     "who": "ayse",
+     "html": "Bu standda epey keşif yapılmış. Bakalım bir <b>kural</b> bulabildiniz mi?",
+     "text": "Bu standda epey keşif yapılmış. Bakalım bir kural bulabildiniz mi?",
+     "x": 238,
+     "y": 42,
+     "w": 290,
+     "h": 98.875,
+     "tail": {
+      "x": 202,
+      "y": 128.0999755859375,
+      "w": 67.89999389648438,
+      "h": 22.9000244140625
+     }
+    }
+   ],
+   "id": "k24",
+   "sayfa": "Sayfa6"
+  },
+  {
+   "num": "25",
+   "W": 403,
+   "H": 420,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d25-0",
+     "who": "elif",
+     "html": "Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.",
+     "text": "Sayıyı sağdan üçerli bölüklere ayırırız. Sola doğru her üç basamakta yeni bölük adı gelir.",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 98.875,
+     "tail": {
+      "x": 90,
+      "y": 104.89999389648438,
+      "w": 18,
+      "h": 64.30000305175781
+     }
+    }
+   ],
+   "id": "k25",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "26",
+   "W": 403,
+   "H": 420,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d26-0",
+     "who": "deniz",
+     "html": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. <b>000</b> olan bölüğün adı söylenmez, yazarken yerine <b>000</b> konur.",
+     "text": "Her bölüğü üç basamaklı sayı gibi okuyup adını ekleriz. 000 olan bölüğün adı söylenmez, yazarken yerine 000 konur.",
+     "x": 10,
+     "y": 10,
+     "w": 386,
+     "h": 124.5,
+     "tail": {
+      "x": 316.79998779296875,
+      "y": 130.5,
+      "w": 18,
+      "h": 73
+     }
+    }
+   ],
+   "id": "k26",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "27",
+   "W": 820,
+   "H": 360,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d27-0",
+     "who": "ayse",
+     "html": "Yani sayıları okumak ve yazmak bir <b>örüntüye</b> dayanıyor.",
+     "text": "Yani sayıları okumak ve yazmak bir örüntüye dayanıyor.",
+     "x": 242,
+     "y": 198,
+     "w": 290,
+     "h": 98.875,
+     "tail": {
+      "x": 211,
+      "y": 179.5,
+      "w": 64.10000610351562,
+      "h": 30.9000244140625
+     }
+    },
+    {
+     "kind": "tag",
+     "key": "",
+     "who": "",
+     "html": "<b>Genelleme:</b> Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.",
+     "text": "Genelleme: Sayıların yazılışı ve okunuşu, basamak değeri ve bölük kavramına dayalı bir örüntü içerir.",
+     "x": 2,
+     "y": 297.8125,
+     "w": 718.078125,
+     "h": 60.1875,
+     "tail": null
+    }
+   ],
+   "id": "k27",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "28",
+   "W": 820,
+   "H": 376,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d28-0",
+     "who": "ayse",
+     "html": "Peki şu afişi okuyabilir misiniz?",
+     "text": "Peki şu afişi okuyabilir misiniz?",
+     "x": 16,
+     "y": 16,
+     "w": 220,
+     "h": 73.25,
+     "tail": {
+      "x": 115.10000610351562,
+      "y": 85.20001220703125,
+      "w": 18,
+      "h": 22.39996337890625
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d28-1",
+     "who": "elif",
+     "html": "Bir milyon iki yüz elli bin kitap!",
+     "text": "Bir milyon iki yüz elli bin kitap!",
+     "x": 558,
+     "y": 16,
+     "w": 250,
+     "h": 73.25,
+     "tail": {
+      "x": 652.7999877929688,
+      "y": 85.20001220703125,
+      "w": 18,
+      "h": 27.39996337890625
+     }
+    }
+   ],
+   "id": "k28",
+   "sayfa": "Sayfa7"
+  },
+  {
+   "num": "29",
+   "W": 820,
+   "H": 400,
+   "items": [
+    {
+     "kind": "cap",
+     "key": "",
+     "who": "",
+     "html": "Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.",
+     "text": "Günün sonunda Dev Sayılar Standı'nın kart kutusu doldu.",
+     "x": 2,
+     "y": 361.90625,
+     "w": 488.15625,
+     "h": 36.09375,
+     "tail": null
+    },
+    {
+     "kind": "bub",
+     "key": "d29-0",
+     "who": "nene",
+     "html": "Bugün kaç sayı okudunuz acaba?",
+     "text": "Bugün kaç sayı okudunuz acaba?",
+     "x": 14,
+     "y": 16,
+     "w": 230,
+     "h": 73.25,
+     "tail": {
+      "x": 116.19999694824219,
+      "y": 85.19999694824219,
+      "w": 18,
+      "h": 40.19999694824219
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d29-1",
+     "who": "can",
+     "html": "<b>Milyarlarca!</b>",
+     "text": "Milyarlarca!",
+     "x": 562,
+     "y": 82,
+     "w": 150,
+     "h": 47.625,
+     "tail": {
+      "x": 556.2000122070312,
+      "y": 121.30000305175781,
+      "w": 43.70001220703125,
+      "h": 70.39999389648438
+     }
+    }
+   ],
+   "id": "k29",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "30",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d30-0",
+     "who": "deniz",
+     "html": "Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!",
+     "text": "Üç sıfırı unutunca Neptün, Güneş'ten yakın olmuştu!",
+     "x": 10,
+     "y": 10,
+     "w": 210,
+     "h": 98.875,
+     "tail": {
+      "x": 92.60000610351562,
+      "y": 104.9000244140625,
+      "w": 18,
+      "h": 41.89996337890625
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d30-1",
+     "who": "elif",
+     "html": "Tablo olmasa fark etmezdik.",
+     "text": "Tablo olmasa fark etmezdik.",
+     "x": 227,
+     "y": 10,
+     "w": 170,
+     "h": 73.25,
+     "tail": {
+      "x": 316.3999938964844,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 67.39996337890625
+     }
+    }
+   ],
+   "id": "k30",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "31",
+   "W": 403,
+   "H": 380,
+   "items": [
+    {
+     "kind": "bub",
+     "key": "d31-0",
+     "who": "can",
+     "html": "Ben de büyüyünce dev sayıları okuyacağım.",
+     "text": "Ben de büyüyünce dev sayıları okuyacağım.",
+     "x": 10,
+     "y": 10,
+     "w": 196,
+     "h": 124.5,
+     "tail": {
+      "x": 91.9000244140625,
+      "y": 130.5,
+      "w": 18,
+      "h": 49.29998779296875
+     }
+    },
+    {
+     "kind": "bub",
+     "key": "d31-1",
+     "who": "deniz",
+     "html": "Önce üçer üçer ayırmayı öğren!",
+     "text": "Önce üçer üçer ayırmayı öğren!",
+     "x": 215,
+     "y": 10,
+     "w": 182,
+     "h": 73.25,
+     "tail": {
+      "x": 316.9000244140625,
+      "y": 79.20001220703125,
+      "w": 18,
+      "h": 64
+     }
+    }
+   ],
+   "id": "k31",
+   "sayfa": "Sayfa8"
+  },
+  {
+   "num": "32",
+   "W": 820,
+   "H": 376,
+   "items": [],
+   "id": "k32",
+   "sayfa": "Sayfa8"
+  }
+ ],
+ "seri": "DEV SAYILAR STANDI"
+}
